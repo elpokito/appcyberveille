@@ -1,5 +1,51 @@
 [
  {
+  "date": "2026-11-29",
+  "title": "CyberVeille du 29/11/2026",
+  "guid": "cyberveille-2026-11-29",
+  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-29/cyberveille-2026-11-29.mp3",
+  "bytes": 2436926,
+  "seconds": 304,
+  "pub_date": "Sun, 29 Nov 2026 08:11:08 +0000",
+  "chapters_path": "chapters/2026-11-29.json",
+  "asset": "cyberveille-2026-11-29.mp3",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer"
+     }
+    ]
+   }
+  ],
+  "memo": {
+   "fil_rouge": "Une faille d’inscription a exposé les données étudiantes ; réinitialisez les mots de passe et renforcez immédiatement les contrôles d’accès.",
+   "a_retenir": [
+    "Les plateformes d’inscription et d’aide financière de College Board ont été pénétrées.",
+    "Des informations personnelles et financières d’étudiants ont pu être volées, ouvrant la porte à la fraude.",
+    "Vérifiez toute activité suspecte, réinitialisez les mots de passe compromis et durcissez les contrôles d’accès."
+   ],
+   "concept": {
+    "nom": "Credential stuffing",
+    "explication": "Le credential stuffing consiste à réutiliser massivement des identifiants volés pour tenter de se connecter à d’autres services, comme on essaie plusieurs clés dans une serrure. Dans le cas du College Board, des mots de passe changés sans explication laissent penser que des identifiants ont été exploités de façon automatisée. Cette technique relève de la tactique MITRE ATT&CK « Accès valide » et de la catégorie OWASP « Contrôle d’accès défaillant »."
+   },
+   "quiz": [
+    {
+     "question": "Quel service de College Board a été compromis dans la fuite ?",
+     "reponse": "Les plateformes d’inscription des comptes et de demande d’aide financière."
+    },
+    {
+     "question": "Quelle action immédiate doit être faite sur les comptes affectés ?",
+     "reponse": "Réinitialiser les mots de passe et renforcer les contrôles d’accès."
+    }
+   ]
+  },
+  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Une faille d’inscription a exposé les données étudiantes ; réinitialisez les mots de passe et renforcez immédiatement les contrôles d’accès.</p>\n<p>• Les plateformes d’inscription et d’aide financière de College Board ont été pénétrées.</p>\n<p>• Des informations personnelles et financières d’étudiants ont pu être volées, ouvrant la porte à la fraude.</p>\n<p>• Vérifiez toute activité suspecte, réinitialisez les mots de passe compromis et durcissez les contrôles d’accès.</p>\n<h3>Le concept du jour</h3>\n<p>Credential stuffing : Le credential stuffing consiste à réutiliser massivement des identifiants volés pour tenter de se connecter à d’autres services, comme on essaie plusieurs clés dans une serrure. Dans le cas du College Board, des mots de passe changés sans explication laissent penser que des identifiants ont été exploités de façon automatisée. Cette technique relève de la tactique MITRE ATT&amp;CK « Accès valide » et de la catégorie OWASP « Contrôle d’accès défaillant ».</p>\n<h3>Quiz</h3>\n<p>• Quel service de College Board a été compromis dans la fuite ? → Les plateformes d’inscription des comptes et de demande d’aide financière.</p>\n<p>• Quelle action immédiate doit être faite sur les comptes affectés ? → Réinitialiser les mots de passe et renforcer les contrôles d’accès.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/\">College Board confirms data breach after unauthorized password changes</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
+ },
+ {
   "date": "2026-11-28",
   "title": "CyberVeille du 28/11/2026",
   "guid": "cyberveille-2026-11-28",
@@ -4179,191 +4225,5 @@
    ]
   },
   "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Corrigez immédiatement les failles d’autorisation critiques, elles ouvrent la porte à des compromissions totales du service.</p>\n<p>• Les boutiques Drupal Commerce Core (versions 0.0.0‑2.41 et 3.0.0‑3.3.13) sont compromises ; appliquez le correctif sans attendre.</p>\n<p>• Ivanti Connect Secure permet le dépôt de fichiers par un attaquant authentifié ; suivez les mesures d’atténuation du fabricant.</p>\n<p>• Un trojan dans l’extension Claude Code de Cursor installe un accès SSH persistant ; désinstallez l’extension et changez les clés SSH.</p>\n<h3>Le concept du jour</h3>\n<p>Broken Access Control : Le Broken Access Control désigne l’incapacité d’un système à appliquer correctement les droits d’accès, laissant un utilisateur exécuter des actions non autorisées. Imaginez une porte qui ne se verrouille jamais ; n’importe qui peut entrer et toucher ce qui ne lui appartient pas. Dans l’épisode, la faille du module Commerce Core de Drupal permet de contourner les contrôles d’accès et d’administrer le panier. Cette faiblesse correspond à la catégorie « Contrôle d’accès brisé » du cadre OWASP.</p>\n<h3>Quiz</h3>\n<p>• Quel produit Drupal doit être mis à jour immédiatement ? → Le module Commerce Core des versions 0.0.0‑2.41 et 3.0.0‑3.3.13.</p>\n<p>• Quelle technique le trojan de l’extension Claude Code utilise‑t‑il pour persister sur les machines des développeurs ? → Il installe un accès SSH persistant.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://thehackernews.com/2026/10/hackers-actively-exploit-highly.html\">Hackers Actively Exploit Highly Critical Drupal Commerce Core Authorization Bypass Flaw</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/drupal-warns-of-critical-commerce-core-flaw-exploited-in-attacks/\">Drupal warns of critical Commerce Core flaw exploited in attacks</a> — BleepingComputer</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-118527\">CVE-2026-118527 — Ivanti Connect Secure exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/critical-linux-kernel-flaw-allows-remote-root-attacks-on-mptcp-servers/\">Critical Linux kernel flaw allows remote root attacks on MPTCP servers</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/10/cisa-adds-actively-exploited-gitlab-rce.html\">CISA Adds Actively Exploited GitLab RCE and Cisco Firewall DoS Flaws to KEV</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-max-severity-gitlab-flaw-in-attacks/\">CISA says max severity GitLab flaw now exploited in the wild</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/10/wordpress-rce-flaw-draws-nearly-63000.html\">WordPress RCE Flaw Draws Nearly 63,000 Attack Attempts in Just 24 Hours</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/10/teamviewer-flaw-lets-remote-computers.html\">TeamViewer Flaw Lets Remote Computers Attack Users Who Connect to Control Them</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://thehackernews.com/2026/10/trezor-warns-of-suspected-hardware.html\">Trezor Warns of Suspected Hardware Implant in One of Its Wallets Sold by CryptoBilis</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/trezor-warns-of-suspected-crypto-theft-implant-in-hardware-wallet/\">Trezor warns of suspected crypto-theft implant in hardware wallet</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/binance-links-63-billion-crypto-theft-to-compromised-devops-laptop/\">Binance links $6.3 billion crypto theft to compromised DevOps laptop</a> — BleepingComputer</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/10/official-claude-code-vs-code-extension.html\">Official Claude Code Extension on Cursor Marketplace Trojanized with Persistent SSH Backdoor</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/\">Malicious Claude Code extension on Cursor planted SSH backdoors</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html\">Chinese Hackers Use AI-Powered ARTEX to Target Over 200 Organizations Worldwide</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/10/a-shared-chatgpt-link-could-run.html\">A Shared ChatGPT Link Could Run Attacker Code in Your Session and Read Private Chats</a> — The Hacker News</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1421/\">Multiples vulnérabilités dans les produits Apple (30 octobre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1422/\">Multiples vulnérabilités dans Google Chrome (30 octobre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1423/\">Vulnérabilité dans CPython (30 octobre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1424/\">Vulnérabilité dans Ruby on Rails trilogy (30 octobre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-finally-fixes-vpn-issues-caused-by-september-updates/\">Microsoft finally fixes VPN issues caused by September updates</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/10/cloudflare-reports-182-million-network.html\">Cloudflare Reports 18.2 Million Network-Layer DDoS Attacks in Q3, Up 38%</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/10/why-urgent-security-fixes-arent-fixed.html\">Why Urgent Security Fixes Aren&#x27;t Fixed. Observe, Prove, Act, Confirm Gets Them Moving</a> — The Hacker News</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
- },
- {
-  "date": "2026-10-30",
-  "title": "CyberVeille du 30/10/2026",
-  "guid": "cyberveille-2026-10-30",
-  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-10-30/cyberveille-2026-10-30.mp3",
-  "bytes": 4952761,
-  "seconds": 619,
-  "pub_date": "Fri, 30 Oct 2026 06:46:01 +0000",
-  "chapters_path": "chapters/2026-10-30.json",
-  "asset": "cyberveille-2026-10-30.mp3",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "CVE-2026-97229 — GitLab Community Edition and Enterprise Edition exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97229",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-76418 — Cisco Secure Firewall ASA Software and Cisco Secure FTD Software exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76418",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "Cisco Patches Actively Exploited ASA and FTD VPN Flaw That Can Crash Firewalls",
-      "url": "https://thehackernews.com/2026/10/cisco-patches-actively-exploited-asa.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "New Cisco firewall zero-day exploited to crash SSL VPN devices",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-firewall-zero-day-exploited-to-crash-ssl-vpn-devices/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "Hackers Exploited Cisco SD-WAN Flaw to Plant Malware Built to Steal Encryption Keys",
-      "url": "https://thehackernews.com/2026/10/hackers-exploited-cisco-sd-wan-flaw-to.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Hackers exploit Cisco SD-WAN flaw to deploy custom KeyDrift malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-cisco-sd-wan-flaw-to-deploy-custom-keydrift-malware/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "China-Linked Hackers Exploited VMware ESX Zero-Day to Reduce Audit Trail Visibility",
-      "url": "https://thehackernews.com/2026/10/china-linked-hackers-exploited-vmware.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Attacker Tried to Exploit Alpine Linux’s GitLab via CVSS 10.0 Flaw Its Ruby Left Open",
-      "url": "https://thehackernews.com/2026/10/attacker-tried-to-exploit-alpine-linuxs.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Telegram Android Flaw Lets Attackers Run Code When Users Answer Voice Calls",
-      "url": "https://thehackernews.com/2026/10/telegram-android-flaw-lets-attackers.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Binance Suffers Security Breach Affecting $6.3 Billion in Assets, Nearly $3 Billion Frozen",
-      "url": "https://thehackernews.com/2026/10/binance-suffers-security-breach.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Binance probes potential $5.8 billion crypto-theft hack",
-      "url": "https://www.bleepingcomputer.com/news/security/binance-probes-potential-58-billion-crypto-theft-hack/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Japan Airlines suffers third-party data breach exposing passenger info",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-airlines-suffers-third-party-data-breach-exposing-passenger-info/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Polymarket halts trading after crypto-draining script breach, $2.5M traced",
-      "url": "https://www.bleepingcomputer.com/news/security/polymarket-halts-trading-after-crypto-draining-script-breach-25m-traced/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Attackers Exploit PHP2Shell Flaws in Internet-Exposed Palo Alto Networks Management Interfaces",
-      "url": "https://thehackernews.com/2026/10/attackers-exploit-php2shell-flaws-in.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Vulnérabilité dans Mattermost Server (29 octobre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1409/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans les produits NetApp (29 octobre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1410/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans Veeam Backup for Microsoft 365 (29 octobre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1411/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans PostgreSQL Anonymizer (29 octobre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1413/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Chrome extensions with 13.4 million installs caught hijacking searches",
-      "url": "https://www.bleepingcomputer.com/news/security/chrome-extensions-with-134-million-installs-caught-hijacking-searches/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Fake crypto app on Apple App Store linked to $23K wallet theft",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-crypto-app-on-apple-app-store-linked-to-23k-wallet-theft/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Hugging Face malware campaign returns to hijack GPUs for crypto mining",
-      "url": "https://www.bleepingcomputer.com/news/security/hugging-face-malware-campaign-returns-to-hijack-gpus-for-crypto-mining/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "26,400 Valid Cloud and AI Credentials Found Exposed in Public Gitee Repositories",
-      "url": "https://thehackernews.com/2026/10/26400-valid-cloud-and-ai-credentials.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "CISA warns of Fragnesia Linux flaw chained in PHP2Shell attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-fragnesia-linux-flaw-chained-in-php2shell-attacks/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Windows 11 KB5127936 update released with 41 changes and fixes",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5127936-update-released-with-41-changes-and-fixes/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Microsoft fixes Remote Desktop failures caused by recent Windows updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-remote-desktop-failures-caused-by-recent-windows-updates/",
-      "source": "BleepingComputer"
-     }
-    ]
-   }
-  ],
-  "memo": {
-   "fil_rouge": "Appliquer immédiatement les correctifs dès qu’une faille critique est annoncée, sinon l’attaquant peut prendre le contrôle du serveur ou le faire planter.",
-   "a_retenir": [
-    "Les équipes DevOps doivent mettre à jour GitLab dès que la mitigation contre l’injection d’expression régulière est disponible.",
-    "Les administrateurs réseau doivent installer le correctif Cisco ASA/FTD pour éviter le redémarrage inattendu du VPN.",
-    "Vérifier que les interfaces de gestion exposées, comme celles de Palo Alto, sont à jour pour bloquer les exploits PHP2Shell."
-   ],
-   "concept": {
-    "nom": "Integer overflow",
-    "explication": "Un integer overflow se produit quand un calcul dépasse la capacité maximale d’un entier, provoquant un débordement qui peut être exploité pour exécuter du code. Imaginez un compteur qui « déborde » comme un odomètre qui repasse à zéro, permettant à l’attaquant d’insérer des instructions malveillantes. Dans le cas de GitLab, l’overflow dans le traitement d’une expression régulière conduit à l’exécution de code à distance. Cette technique relève de la tactique Execution du framework MITRE ATT&CK."
-   },
-   "quiz": [
-    {
-     "question": "Quel produit GitLab doit être corrigé pour bloquer l’exécution de code via une expression régulière malveillante ?",
-     "reponse": "Les éditions GitLab Community et Enterprise."
-    },
-    {
-     "question": "Quelle action immédiate les administrateurs doivent‑ils prendre face à la faille du firewall Cisco ASA/FTD ?",
-     "reponse": "Installer le correctif publié par Cisco."
-    }
-   ]
-  },
-  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Appliquer immédiatement les correctifs dès qu’une faille critique est annoncée, sinon l’attaquant peut prendre le contrôle du serveur ou le faire planter.</p>\n<p>• Les équipes DevOps doivent mettre à jour GitLab dès que la mitigation contre l’injection d’expression régulière est disponible.</p>\n<p>• Les administrateurs réseau doivent installer le correctif Cisco ASA/FTD pour éviter le redémarrage inattendu du VPN.</p>\n<p>• Vérifier que les interfaces de gestion exposées, comme celles de Palo Alto, sont à jour pour bloquer les exploits PHP2Shell.</p>\n<h3>Le concept du jour</h3>\n<p>Integer overflow : Un integer overflow se produit quand un calcul dépasse la capacité maximale d’un entier, provoquant un débordement qui peut être exploité pour exécuter du code. Imaginez un compteur qui « déborde » comme un odomètre qui repasse à zéro, permettant à l’attaquant d’insérer des instructions malveillantes. Dans le cas de GitLab, l’overflow dans le traitement d’une expression régulière conduit à l’exécution de code à distance. Cette technique relève de la tactique Execution du framework MITRE ATT&amp;CK.</p>\n<h3>Quiz</h3>\n<p>• Quel produit GitLab doit être corrigé pour bloquer l’exécution de code via une expression régulière malveillante ? → Les éditions GitLab Community et Enterprise.</p>\n<p>• Quelle action immédiate les administrateurs doivent‑ils prendre face à la faille du firewall Cisco ASA/FTD ? → Installer le correctif publié par Cisco.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-97229\">CVE-2026-97229 — GitLab Community Edition and Enterprise Edition exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-76418\">CVE-2026-76418 — Cisco Secure Firewall ASA Software and Cisco Secure FTD Software exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://thehackernews.com/2026/10/cisco-patches-actively-exploited-asa.html\">Cisco Patches Actively Exploited ASA and FTD VPN Flaw That Can Crash Firewalls</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/cisco-warns-of-firewall-zero-day-exploited-to-crash-ssl-vpn-devices/\">New Cisco firewall zero-day exploited to crash SSL VPN devices</a> — BleepingComputer</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://thehackernews.com/2026/10/hackers-exploited-cisco-sd-wan-flaw-to.html\">Hackers Exploited Cisco SD-WAN Flaw to Plant Malware Built to Steal Encryption Keys</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/hackers-exploit-cisco-sd-wan-flaw-to-deploy-custom-keydrift-malware/\">Hackers exploit Cisco SD-WAN flaw to deploy custom KeyDrift malware</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/10/china-linked-hackers-exploited-vmware.html\">China-Linked Hackers Exploited VMware ESX Zero-Day to Reduce Audit Trail Visibility</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/10/attacker-tried-to-exploit-alpine-linuxs.html\">Attacker Tried to Exploit Alpine Linux’s GitLab via CVSS 10.0 Flaw Its Ruby Left Open</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/10/telegram-android-flaw-lets-attackers.html\">Telegram Android Flaw Lets Attackers Run Code When Users Answer Voice Calls</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://thehackernews.com/2026/10/binance-suffers-security-breach.html\">Binance Suffers Security Breach Affecting $6.3 Billion in Assets, Nearly $3 Billion Frozen</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/binance-probes-potential-58-billion-crypto-theft-hack/\">Binance probes potential $5.8 billion crypto-theft hack</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/japan-airlines-suffers-third-party-data-breach-exposing-passenger-info/\">Japan Airlines suffers third-party data breach exposing passenger info</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/polymarket-halts-trading-after-crypto-draining-script-breach-25m-traced/\">Polymarket halts trading after crypto-draining script breach, $2.5M traced</a> — BleepingComputer</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/10/attackers-exploit-php2shell-flaws-in.html\">Attackers Exploit PHP2Shell Flaws in Internet-Exposed Palo Alto Networks Management Interfaces</a> — The Hacker News</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1409/\">Vulnérabilité dans Mattermost Server (29 octobre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1410/\">Vulnérabilité dans les produits NetApp (29 octobre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1411/\">Multiples vulnérabilités dans Veeam Backup for Microsoft 365 (29 octobre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1413/\">Multiples vulnérabilités dans PostgreSQL Anonymizer (29 octobre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/chrome-extensions-with-134-million-installs-caught-hijacking-searches/\">Chrome extensions with 13.4 million installs caught hijacking searches</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/fake-crypto-app-on-apple-app-store-linked-to-23k-wallet-theft/\">Fake crypto app on Apple App Store linked to $23K wallet theft</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/hugging-face-malware-campaign-returns-to-hijack-gpus-for-crypto-mining/\">Hugging Face malware campaign returns to hijack GPUs for crypto mining</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/10/26400-valid-cloud-and-ai-credentials.html\">26,400 Valid Cloud and AI Credentials Found Exposed in Public Gitee Repositories</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/cisa-warns-of-fragnesia-linux-flaw-chained-in-php2shell-attacks/\">CISA warns of Fragnesia Linux flaw chained in PHP2Shell attacks</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5127936-update-released-with-41-changes-and-fixes/\">Windows 11 KB5127936 update released with 41 changes and fixes</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-remote-desktop-failures-caused-by-recent-windows-updates/\">Microsoft fixes Remote Desktop failures caused by recent Windows updates</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
  }
 ]

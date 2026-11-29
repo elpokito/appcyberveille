@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 25.12,
+   "title": "Rappel"
+  },
+  {
+   "startTime": 75.58,
+   "title": "À la une"
+  },
+  {
+   "startTime": 139.64,
+   "title": "La semaine en bref"
+  },
+  {
+   "startTime": 207.59,
+   "title": "Le concept du jour"
+  },
+  {
+   "startTime": 233.49,
+   "title": "À retenir"
+  },
+  {
+   "startTime": 256.94,
+   "title": "Quiz"
+  },
+  {
+   "startTime": 290.96,
+   "title": "Conclusion"
+  }
+ ]
+}
