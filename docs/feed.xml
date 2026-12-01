@@ -9,12 +9,65 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 30 Nov 2026 09:20:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:00:47 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 01/12/2026</title>
+      <guid isPermaLink="false">cyberveille-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 17:00:47 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-01/cyberveille-2026-12-01.mp3" length="6206905" type="audio/mpeg"/>
+      <itunes:duration>00:12:56</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-01.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Une faiblesse du générateur aléatoire d’HFS permet de forger un cookie admin ; applique le correctif immédiatement.</p>
+<p>• Les serveurs HFS non corrigés peuvent être pris de contrôle via un cookie falsifié ; mettez à jour le correctif dès que possible.</p>
+<p>• Le plugin WP Rocket avant la version 3.24.2 exécute du code PHP à distance ; installez la mise à jour sécurisée.</p>
+<p>• Le broker RabbitMQ avec le plugin OAuth2 crée des jetons privilégiés sans authentification ; déployez les correctifs 4.4.1 ou 4.3.8.</p>
+<h3>Le concept du jour</h3>
+<p>USB2Shell : USB2Shell est une vulnérabilité du noyau Linux qui laisse un dispositif USB spécial exécuter des commandes root dès le branchement, sans aucune interaction utilisateur. Imaginez un chargeur qui, au lieu de fournir de l’énergie, lance immédiatement un script malveillant ; c’est le même principe. Cette faille a été corrigée dans les versions récentes du noyau, mais les systèmes non mis à jour restent exposés. Elle correspond à la tactique MITRE ATT&amp;CK d’Exploitation pour élévation de privilèges.</p>
+<h3>Quiz</h3>
+<p>• Quel produit doit être mis à jour pour éviter l’exécution de code PHP arbitraire sur WordPress ? → Le plugin de cache WP Rocket doit être mis à jour vers la version 3.24.2 ou supérieure.</p>
+<p>• Quelle action immédiate la CISA a‑t-elle ordonnée pour les serveurs HFS ? → Déployer le correctif du fournisseur d’ici le jeudi suivant.</p>
+<h3>À la une</h3>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-61500">CVE-2026-61500 — Rejetto HTTP File Server (HFS) exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/">CISA orders federal agencies to patch HFS servers by Thursday</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html">Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws</a> — The Hacker News</p>
+<h3>Alertes et failles critiques</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/">Hackers exploit critical WordPress WP Rocket flaw to breach sites</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html">Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html">Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html">Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html">Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers&#x27; API Keys</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html">USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html">Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot</a> — The Hacker News</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125160">CVE-2026-125160 — TYPO3 TYPO3 CMS exploitée activement</a> — CISA KEV</p>
+<h3>Incidents et fuites de données</h3>
+<p>• <a href="https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html">Hackers Breach Canada&#x27;s Military Export Permit System in Suspected AI-Assisted Attack</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html">⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/">German drugstore dm discloses Bazaarvoice customer data breach</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/">Turnitin confirms student data exposed in education platform breach</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/">Insurance provider Pacific Blue Cross investigates cyberattack</a> — BleepingComputer</p>
+<h3>Menaces et groupes d&#x27;attaquants</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/">AI-powered React2Keys campaign steals secrets from 400 organizations</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html">GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html">ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html">New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html">New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners</a> — The Hacker News</p>
+<h3>En bref</h3>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/">Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/">Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/">Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/">Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html">Google to Let Users Stop AI Training on Their Data Without Losing Search History</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/">Google lets users opt out of AI training on Search activity without disabling Search history</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/">New Google Authenticator update locks iOS 27 users out of accounts</a> — BleepingComputer</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 30/11/2026</title>
       <guid isPermaLink="false">cyberveille-2026-11-30</guid>
@@ -1196,32 +1249,6 @@
 <h3>Menaces et groupes d&#x27;attaquants</h3>
 <p>• <a href="https://thehackernews.com/2026/11/netamloader-malware-targets-government.html">NetamLoader Malware Targets Government Windows 10 Systems in Asia via .NET Injection</a> — The Hacker News</p>
 <p>• <a href="https://thehackernews.com/2026/11/new-volta-infostealer-uses-claude.html">New VOLTA Infostealer Uses Claude, Gemini, and Kimi AI to Rank Victims by Financial Value</a> — The Hacker News</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 01/11/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 07:02:14 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-01/cyberveille-2026-11-01.mp3" length="3060075" type="audio/mpeg"/>
-      <itunes:duration>00:06:22</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-11-01.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Mettre à jour immédiatement les appareils Android, c’est le moyen le plus sûr d’empêcher qu’un SMS malveillant les bloque.</p>
-<p>• Tous les smartphones Android non corrigés sont vulnérables à l’exploit « SMS of Death ».</p>
-<p>• Un SMS spécialement formaté peut faire planter le téléphone ou couper le service cellulaire sans aucune action de l’utilisateur.</p>
-<p>• Installer le correctif dès qu’il est disponible, activer les mises à jour automatiques et bloquer les SMS inconnus jusqu’à la mise à jour.</p>
-<h3>Le concept du jour</h3>
-<p>SMS‑triggered denial‑of‑service : C’est une attaque où un message texte malformé provoque le plantage du système ou l’interruption du service réseau. Imaginez envoyer un texte qui fait « surcharger » le téléphone comme on surcharge un serveur avec trop de requêtes. Dans le cas du « SMS of Death », le texte exploite une faille du système Android pour déclencher un arrêt brutal. Cette technique correspond à la catégorie « Denial‑of‑Service » du framework MITRE ATT&amp;CK.</p>
-<h3>Quiz</h3>
-<p>• Quel correctif doit être appliqué pour se protéger contre l’exploit « SMS of Death » ? → Le correctif de sécurité Android qui corrige la faille exploitable par le SMS.</p>
-<p>• Quelle mesure temporaire peut être prise en attendant la mise à jour ? → Désactiver la réception de SMS provenant de sources inconnues.</p>
-<h3>À la une</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/new-android-sms-of-death-exploit-can-remotely-crash-unpatched-phones/">New Android SMS of Death exploit can remotely crash unpatched phones</a> — BleepingComputer</p>
-<h3>Incidents et fuites de données</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/">Chainalysis discloses data breach from &quot;offensive agentic techniques&quot;</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/10/chainalysis-confirms-intrusion-into.html">Chainalysis Confirms Intrusion Into Internal Tools and Exposure of Customer Identity Data</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/northflank-security-breach-leads-to-abuse-of-customers-ai-api-keys/">Northflank security breach leads to abuse of customers&#x27; AI API keys</a> — BleepingComputer</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>

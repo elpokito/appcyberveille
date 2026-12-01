@@ -1,5 +1,204 @@
 [
  {
+  "date": "2026-12-01",
+  "title": "CyberVeille du 01/12/2026",
+  "guid": "cyberveille-2026-12-01",
+  "seconds": 776,
+  "bytes": 6206905,
+  "chapters": "chapters/2026-12-01.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "CVE-2026-61500 — Rejetto HTTP File Server (HFS) exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "CVE-2026-125160 — TYPO3 TYPO3 CMS exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+      "source": "CISA KEV"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "source": "BleepingComputer"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Une faiblesse du générateur aléatoire d’HFS permet de forger un cookie admin ; applique le correctif immédiatement.",
+   "a_retenir": [
+    "Les serveurs HFS non corrigés peuvent être pris de contrôle via un cookie falsifié ; mettez à jour le correctif dès que possible.",
+    "Le plugin WP Rocket avant la version 3.24.2 exécute du code PHP à distance ; installez la mise à jour sécurisée.",
+    "Le broker RabbitMQ avec le plugin OAuth2 crée des jetons privilégiés sans authentification ; déployez les correctifs 4.4.1 ou 4.3.8."
+   ],
+   "concept": {
+    "nom": "USB2Shell",
+    "explication": "USB2Shell est une vulnérabilité du noyau Linux qui laisse un dispositif USB spécial exécuter des commandes root dès le branchement, sans aucune interaction utilisateur. Imaginez un chargeur qui, au lieu de fournir de l’énergie, lance immédiatement un script malveillant ; c’est le même principe. Cette faille a été corrigée dans les versions récentes du noyau, mais les systèmes non mis à jour restent exposés. Elle correspond à la tactique MITRE ATT&CK d’Exploitation pour élévation de privilèges."
+   },
+   "quiz": [
+    {
+     "question": "Quel produit doit être mis à jour pour éviter l’exécution de code PHP arbitraire sur WordPress ?",
+     "reponse": "Le plugin de cache WP Rocket doit être mis à jour vers la version 3.24.2 ou supérieure."
+    },
+    {
+     "question": "Quelle action immédiate la CISA a‑t-elle ordonnée pour les serveurs HFS ?",
+     "reponse": "Déployer le correctif du fournisseur d’ici le jeudi suivant."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-01.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-01/cyberveille-2026-12-01.mp3"
+ },
+ {
   "date": "2026-11-30",
   "title": "CyberVeille du 30/11/2026",
   "guid": "cyberveille-2026-11-30",
@@ -865,7 +1064,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-11-24.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-24/cyberveille-2026-11-24.mp3"
  },
  {
@@ -4011,69 +4210,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-02/cyberveille-2026-11-02.mp3"
- },
- {
-  "date": "2026-11-01",
-  "title": "CyberVeille du 01/11/2026",
-  "guid": "cyberveille-2026-11-01",
-  "seconds": 382,
-  "bytes": 3060075,
-  "chapters": "chapters/2026-11-01.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "New Android SMS of Death exploit can remotely crash unpatched phones",
-      "url": "https://www.bleepingcomputer.com/news/security/new-android-sms-of-death-exploit-can-remotely-crash-unpatched-phones/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Chainalysis discloses data breach from \"offensive agentic techniques\"",
-      "url": "https://www.bleepingcomputer.com/news/security/chainalysis-discloses-data-breach-from-offensive-agentic-techniques/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Chainalysis Confirms Intrusion Into Internal Tools and Exposure of Customer Identity Data",
-      "url": "https://thehackernews.com/2026/10/chainalysis-confirms-intrusion-into.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Northflank security breach leads to abuse of customers' AI API keys",
-      "url": "https://www.bleepingcomputer.com/news/security/northflank-security-breach-leads-to-abuse-of-customers-ai-api-keys/",
-      "source": "BleepingComputer"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Mettre à jour immédiatement les appareils Android, c’est le moyen le plus sûr d’empêcher qu’un SMS malveillant les bloque.",
-   "a_retenir": [
-    "Tous les smartphones Android non corrigés sont vulnérables à l’exploit « SMS of Death ».",
-    "Un SMS spécialement formaté peut faire planter le téléphone ou couper le service cellulaire sans aucune action de l’utilisateur.",
-    "Installer le correctif dès qu’il est disponible, activer les mises à jour automatiques et bloquer les SMS inconnus jusqu’à la mise à jour."
-   ],
-   "concept": {
-    "nom": "SMS‑triggered denial‑of‑service",
-    "explication": "C’est une attaque où un message texte malformé provoque le plantage du système ou l’interruption du service réseau. Imaginez envoyer un texte qui fait « surcharger » le téléphone comme on surcharge un serveur avec trop de requêtes. Dans le cas du « SMS of Death », le texte exploite une faille du système Android pour déclencher un arrêt brutal. Cette technique correspond à la catégorie « Denial‑of‑Service » du framework MITRE ATT&CK."
-   },
-   "quiz": [
-    {
-     "question": "Quel correctif doit être appliqué pour se protéger contre l’exploit « SMS of Death » ?",
-     "reponse": "Le correctif de sécurité Android qui corrige la faille exploitable par le SMS."
-    },
-    {
-     "question": "Quelle mesure temporaire peut être prise en attendant la mise à jour ?",
-     "reponse": "Désactiver la réception de SMS provenant de sources inconnues."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-01/cyberveille-2026-11-01.mp3"
  }
 ]
