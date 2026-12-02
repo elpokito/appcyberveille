@@ -1,5 +1,159 @@
 [
  {
+  "date": "2026-12-02",
+  "title": "CyberVeille du 02/12/2026",
+  "guid": "cyberveille-2026-12-02",
+  "seconds": 752,
+  "bytes": 6018745,
+  "chapters": "chapters/2026-12-02.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "BDL, la vitrine d’extorsion de Silent Ransom Group",
+      "url": "https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/",
+      "source": "Zataz"
+     },
+     {
+      "title": "pCloud confirms hackers accessed encrypted password vaults",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Paramount : des pirates pakistanais revendiquent un vol de données",
+      "url": "https://www.zataz.com/paramount-des-pirates-pakistanais-revendiquent-un-vol-de-donnees/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Mattel visé par une revendication de cyberextorsion",
+      "url": "https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/",
+      "source": "Zataz"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+      "source": "CERT-FR Alertes"
+     },
+     {
+      "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "source": "BleepingComputer"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Appliquer sans délai les correctifs critiques dès qu’ils sont publiés, surtout sur les appliances réseau qui gèrent le trafic d’entreprise.",
+   "a_retenir": [
+    "Les appliances HPE Networking Central on‑premise sont compromises par des identifiants codés en dur ; il faut installer les correctifs immédiatement.",
+    "Les failles Android QPR2 permettent l’exécution de code à distance ; mettez à jour le smartphone dès que la mise à jour apparaît.",
+    "La vulnérabilité « Django4shell » donne un accès à distance via les formulaires GeoDjango ; migrez les projets vers les versions corrigées."
+   ],
+   "concept": {
+    "nom": "IA‑assisted exploit automation",
+    "explication": "Il s’agit d’une technique où des outils d’intelligence artificielle génèrent, adaptent et déploient automatiquement des exploits contre des cibles, comme le cadre de test CyberStrikeAI utilisé contre un fournisseur d’accès. Imaginez un robot qui, à chaque réponse du système, ajuste son attaque en temps réel, accélérant la compromission. Cette approche accélère la phase d’« Exploitation » du modèle MITRE ATT&CK, correspondant à la tactique Execution."
+   },
+   "quiz": [
+    {
+     "question": "Quel produit HPE doit être mis à jour immédiatement ?",
+     "reponse": "Le produit Networking Central on‑premise."
+    },
+    {
+     "question": "Quelle vulnérabilité Django a été corrigée sous le nom « Django4shell » ?",
+     "reponse": "Une exécution de code à distance via la validation des formulaires GeoDjango."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-02.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-02/cyberveille-2026-12-02.mp3"
+ },
+ {
   "date": "2026-12-01",
   "title": "CyberVeille du 01/12/2026",
   "guid": "cyberveille-2026-12-01",
@@ -895,7 +1049,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-11-25.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-25/cyberveille-2026-11-25.mp3"
  },
  {
@@ -4126,89 +4280,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-03/cyberveille-2026-11-03.mp3"
- },
- {
-  "date": "2026-11-02",
-  "title": "CyberVeille du 02/11/2026",
-  "guid": "cyberveille-2026-11-02",
-  "seconds": 428,
-  "bytes": 3427000,
-  "chapters": "chapters/2026-11-02.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "CVSS 10.0 LXD, MicroCloud Flaw Lets Attackers Impersonate Trusted Clients Without a Private Key",
-      "url": "https://thehackernews.com/2026/11/critical-lxd-and-microcloud-flaw-cvss.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "FBI Links North Korea's TraderTraitor to Record $6.43 Billion Binance Crypto Heist",
-      "url": "https://thehackernews.com/2026/11/fbi-links-north-koreas-tradertraitor-to.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "FBI links $6.3 billion Binance crypto heist to North Korean hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-links-63-billion-binance-crypto-heist-to-north-korean-hackers/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Hackers Steal About $2.7 Million From Polymarket Traders via Hijacked DebugBear Script",
-      "url": "https://thehackernews.com/2026/11/hackers-steal-about-27-million-from.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Alpine Linux rebuilds GitLab after attempted RCE attack",
-      "url": "https://www.bleepingcomputer.com/news/security/alpine-linux-rebuilds-gitlab-after-attempted-rce-attack/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "NetamLoader Malware Targets Government Windows 10 Systems in Asia via .NET Injection",
-      "url": "https://thehackernews.com/2026/11/netamloader-malware-targets-government.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "New VOLTA Infostealer Uses Claude, Gemini, and Kimi AI to Rank Victims by Financial Value",
-      "url": "https://thehackernews.com/2026/11/new-volta-infostealer-uses-claude.html",
-      "source": "The Hacker News"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Protéger le canal d’administration et la chaîne de confiance des certificats empêche un attaquant d’usurper un client et de prendre le contrôle d’un cloud privé.",
-   "a_retenir": [
-    "Les solutions LXD et MicroCloud peuvent être compromises si un attaquant intercepte le trafic et récupère le certificat public d’un client de confiance.",
-    "Un accès à l’API HTTPS avec un certificat usurpé permet de contrôler tout le cluster et les machines virtuelles hébergées.",
-    "La défense repose sur le chiffrement intégral du trafic d’administration et une gestion stricte des certificats, incluant la révocation rapide."
-   ],
-   "concept": {
-    "nom": "Usurpation d’identité par certificat",
-    "explication": "L’usurpation d’identité par certificat consiste à se faire passer pour un client légitime en présentant son certificat public sans posséder la clé privée. Imaginez un faux badge d’accès qui fonctionne parce que le système ne vérifie que la photo, pas le code secret. Dans l’incident LXD/MicroCloud, l’attaquant a intercepté le certificat public et a accédé à l’API HTTPS, contournant l’authentification. Cette technique correspond à la tactique « Impersonation » du cadre MITRE ATT&CK et à la catégorie « Authentication » d’OWASP."
-   },
-   "quiz": [
-    {
-     "question": "Quel service API a été ciblé pour usurper l’identité du client ?",
-     "reponse": "L’API HTTPS des solutions LXD et MicroCloud."
-    },
-    {
-     "question": "Quelle mesure de défense est primordiale contre ce type d’attaque ?",
-     "reponse": "Chiffrer intégralement le canal d’administration et gérer strictement les certificats, incluant la révocation."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-02/cyberveille-2026-11-02.mp3"
  }
 ]
