@@ -1,5 +1,206 @@
 [
  {
+  "date": "2026-12-04",
+  "title": "CyberVeille du 04/12/2026",
+  "guid": "cyberveille-2026-12-04",
+  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-04/cyberveille-2026-12-04.mp3",
+  "bytes": 5842716,
+  "seconds": 730,
+  "pub_date": "Fri, 04 Dec 2026 01:43:24 +0000",
+  "chapters_path": "chapters/2026-12-04.json",
+  "asset": "cyberveille-2026-12-04.mp3",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "CVE-2026-87887 — Acronis Acronis Backup exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Cyberattaque à la BRED : une fuite de données confirmée",
+      "url": "https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/",
+      "source": "Zataz"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Réglementation et institutions",
+    "links": [
+     {
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "source": "BleepingComputer"
+     }
+    ]
+   }
+  ],
+  "memo": {
+   "fil_rouge": "Appliquer sans délai les correctifs fournis dès qu’une faille critique est annoncée, quel que soit le type de produit.",
+   "a_retenir": [
+    "Acronis Backup (plugins cPanel & WHM, extension Plesk) souffre d’une mauvaise autorisation ; appliquer immédiatement les mitigations du fournisseur.",
+    "TeamCity permet à un attaquant non authentifié d’usurper des agents de build ; restreindre l’accès et mettre à jour le serveur CI/CD.",
+    "Un défaut du suivi de connexion Netfilter dans le noyau Linux laisse passer des paquets IPv6 fragmentés, contournant les pare‑feux état‑ful ; mettre à jour le noyau."
+   ],
+   "concept": {
+    "nom": "Évasion de filtrage IPv6 fragmenté",
+    "explication": "Cette vulnérabilité fait que les paquets IPv6 fragmentés traversent un pare‑feu état‑ful qui ne suit pas correctement les fragments. C’est comme un garde‑feu qui ne voit que les pièces séparées d’un puzzle et laisse passer l’image complète. Le problème vient du module Netfilter du noyau Linux et permet de contourner les règles de filtrage réseau. Il relève de la tactique d’évasion de défense, sous‑technique d’évasion des services réseau."
+   },
+   "quiz": [
+    {
+     "question": "Quel produit de sauvegarde a été signalé avec une mauvaise autorisation exposant des informations sensibles ?",
+     "reponse": "Le plugin cPanel & WHM et l’extension Plesk d’Acronis Backup."
+    },
+    {
+     "question": "Quelle faille du noyau Linux permet de contourner les pare‑feux état‑ful avec des paquets IPv6 fragmentés ?",
+     "reponse": "Un défaut du suivi de connexion Netfilter qui laisse passer ces fragments."
+    }
+   ]
+  },
+  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Appliquer sans délai les correctifs fournis dès qu’une faille critique est annoncée, quel que soit le type de produit.</p>\n<p>• Acronis Backup (plugins cPanel &amp; WHM, extension Plesk) souffre d’une mauvaise autorisation ; appliquer immédiatement les mitigations du fournisseur.</p>\n<p>• TeamCity permet à un attaquant non authentifié d’usurper des agents de build ; restreindre l’accès et mettre à jour le serveur CI/CD.</p>\n<p>• Un défaut du suivi de connexion Netfilter dans le noyau Linux laisse passer des paquets IPv6 fragmentés, contournant les pare‑feux état‑ful ; mettre à jour le noyau.</p>\n<h3>Le concept du jour</h3>\n<p>Évasion de filtrage IPv6 fragmenté : Cette vulnérabilité fait que les paquets IPv6 fragmentés traversent un pare‑feu état‑ful qui ne suit pas correctement les fragments. C’est comme un garde‑feu qui ne voit que les pièces séparées d’un puzzle et laisse passer l’image complète. Le problème vient du module Netfilter du noyau Linux et permet de contourner les règles de filtrage réseau. Il relève de la tactique d’évasion de défense, sous‑technique d’évasion des services réseau.</p>\n<h3>Quiz</h3>\n<p>• Quel produit de sauvegarde a été signalé avec une mauvaise autorisation exposant des informations sensibles ? → Le plugin cPanel &amp; WHM et l’extension Plesk d’Acronis Backup.</p>\n<p>• Quelle faille du noyau Linux permet de contourner les pare‑feux état‑ful avec des paquets IPv6 fragmentés ? → Un défaut du suivi de connexion Netfilter qui laisse passer ces fragments.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-87887\">CVE-2026-87887 — Acronis Acronis Backup exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html\">Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html\">Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html\">Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html\">Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/\">Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/\">Critical vBulletin flaw lets attackers run commands without logging in</a> — BleepingComputer</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/\">Osaic Wealth data breach impacts personal info of 3.3 million people</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/\">Port of Rotterdam Authority discloses data breach after cyberattack</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/\">DoorDash discloses data breach caused by AI-powered cyberattack</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.zataz.com/cyberattaque-a-la-bred-une-fuite-de-donnees-confirmee/\">Cyberattaque à la BRED : une fuite de données confirmée</a> — Zataz</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html\">Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/lunex-stealer-targets-european.html\">Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/\">Device-code phishing campaign plants rogue devices in 305 Entra tenants</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html\">Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html\">NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries</a> — The Hacker News</p>\n<h3>Réglementation et institutions</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/\">UK announces ransomware payment ban for public sector orgs</a> — BleepingComputer</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/\">Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/\">Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/\">Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1663/\">Multiples vulnérabilités dans Tenable Enclave Security (03 décembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html\">8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html\">ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/\">American Bar Association battles AI-powered cyberattack</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/\">Fake Meta Ads Manager apps in App Store stole Facebook accounts</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/\">Microsoft: Recent Windows updates cause boot issues on some PCs</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/\">Microsoft: November Windows updates break Autodesk cloud sync</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/\">How Attackers Are Adapting ClickFix Into Longer Attack Chains</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
+ },
+ {
   "date": "2026-12-02",
   "title": "CyberVeille du 02/12/2026",
   "guid": "cyberveille-2026-12-02",
@@ -4159,186 +4360,5 @@
    ]
   },
   "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Sécuriser chaque étape de mise à jour empêche les attaquants d’exploiter les fenêtres de temps pour prendre le contrôle.</p>\n<p>• Un site WordPress en auto‑mise à jour peut être compromis par une condition de course pendant l’upgrade.</p>\n<p>• Barracuda expose deux failles combinées qui permettent de contourner l’autorisation et d’obtenir un accès root.</p>\n<p>• Les NAS Synology non mis à jour restent vulnérables à un ransomware qui chiffre les données.</p>\n<h3>Le concept du jour</h3>\n<p>Race condition (condition de course) : Une race condition survient quand un programme vérifie une condition puis agit, mais l’état change entre les deux moments. Imaginez un guichet où le caissier regarde votre billet avant de le valider, mais un autre client le remplace entre les deux étapes. Dans le cas de WordPress, l’attaquant injecte du code pendant que le serveur vérifie puis applique les fichiers de mise à jour. Cette technique correspond à l’étape « Exploitation for Privilege Escalation » du framework MITRE ATT&amp;CK et relève de la catégorie « Security Misconfiguration » de l’OWASP Top 10.</p>\n<h3>Quiz</h3>\n<p>• Quelle vulnérabilité WordPress exploite la fenêtre de mise à jour pour injecter du code ? → Une condition de course de type time‑of‑check time‑of‑use.</p>\n<p>• Quel type d’appareil est ciblé par le ransomware qui exploite une faille non corrigée du DSM ? → Les serveurs NAS Synology.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-119977\">CVE-2026-119977 — WordPress WordPress Core exploitée activement</a> — CISA KEV</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/barracuda-warns-of-critical-flaws-allowing-root-access-to-devices/\">Barracuda warns of critical flaws allowing root access to devices</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/barracuda-flaws-could-be-chained-to.html\">Barracuda Flaws Could Be Chained to Bypass Authorization and Gain Root Access</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/synology-nas-devices-targeted-in.html\">Synology NAS Devices Targeted in Ransomware Attacks Exploiting Patched DSM Flaw</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/red-hat-patches-98-rated-linux-tcp-rce.html\">Red Hat Patches 9.8-Rated Linux TCP RCE Flaw While Ubuntu Releases Fixes for Testing</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/cpguard-update-channel-hijacked-to.html\">cPGuard Update Channel Hijacked to Backdoor Linux Servers and Collect Password Hashes</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/hackers-hijack-cpguard-autoupdate-to-deploy-backdoor-steal-data/\">Hackers hijack cPGuard autoupdate to deploy backdoor, steal data</a> — BleepingComputer</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/uk-school-estate-hit-by-3am-ransomware-in-suspected-ai-assisted-attack/\">UK school estate hit by 3AM ransomware in suspected AI-assisted attack</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/harvard-university-data-breach-exposed-info-of-851-000-accounts/\">Harvard University data breach exposed info of 851,000 accounts</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/chainstack-reports-production-systems.html\">Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/\">WorkOS says attacker used ARTEX AI to breach internal sales app</a> — BleepingComputer</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/11/russia-aligned-gorbag-hackers-exploit.html\">Russia-Aligned Gorbag Hackers Exploit WinRAR Flaw to Deploy Data-Stealing Malware</a> — The Hacker News</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1443/\">Multiples vulnérabilités dans Google Android (03 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1445/\">Multiples vulnérabilités dans PostgreSQL (03 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1446/\">Multiples vulnérabilités dans NetApp ONTAP 9 (03 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/google-warns-llmjacking-attacks-are.html\">Google Warns LLMjacking Attacks Are Costing Some Enterprises Up to $1 Million in Cloud Charges</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/google-llmjacking-attacks-rack-up-1-million-in-cloud-ai-charges/\">Google: LLMjacking attacks rack up $1 million in cloud AI charges</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/google/google-adds-new-250-000-cloud-vrp-reward-for-root-in-cloud-bugs/\">Google adds new $250,000 Cloud VRP reward for Root-in-Cloud bugs</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/the-4-elements-of-exposure.html\">The 4 Elements of Exposure Prioritization and How to Operationalize Them</a> — The Hacker News</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
- },
- {
-  "date": "2026-11-03",
-  "title": "CyberVeille du 03/11/2026",
-  "guid": "cyberveille-2026-11-03",
-  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-03/cyberveille-2026-11-03.mp3",
-  "bytes": 5347513,
-  "seconds": 668,
-  "pub_date": "Tue, 03 Nov 2026 07:31:38 +0000",
-  "chapters_path": "chapters/2026-11-03.json",
-  "asset": "cyberveille-2026-11-03.mp3",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "Ivanti patches two more Connect Secure zero-days chained in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-patches-two-more-connect-secure-zero-days-chained-in-attacks/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Multiples vulnérabilités dans Ivanti Connect Secure (02 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1442/",
-      "source": "CERT-FR Avis"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "Synology warns of C3RB3R ransomware attacks targeting NAS devices",
-      "url": "https://www.bleepingcomputer.com/news/security/synology-warns-customers-of-ongoing-c3rb3r-ransomware-attacks/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Multiples vulnérabilités dans les produits Synology (02 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1435/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Critical Langflow Flaws Could Let Unauthenticated Attackers Run Code on Servers",
-      "url": "https://thehackernews.com/2026/11/critical-langflow-flaws-could-let.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Attackers Exploit Critical Siemens IoT2050 Flaw to Plant Remote Command Backdoors",
-      "url": "https://thehackernews.com/2026/11/attackers-exploit-critical-siemens.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Microsoft fixes Smart App Control broken by October Windows update",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-smart-app-control-broken-by-october-windows-update/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Attackers Target Unpatched CryptoPayment Gateway Flaw That Can Expose Wallet Credentials",
-      "url": "https://thehackernews.com/2026/11/attackers-target-unpatched.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Over 1,000 GitLab servers vulnerable to ongoing RCE attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/over-1-000-gitlab-servers-vulnerable-to-code-execution-attacks/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "BTCPay Server warns of hot wallet crypto thefts on outdated instances",
-      "url": "https://www.bleepingcomputer.com/news/security/btcpay-server-warns-of-hot-wallet-thefts-targeting-outdated-instances/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Fintech platform Sageworks taken offline after suspected cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Google Disrupts 1.3 Million-Device Android Botnet, Says TV Box Maker Sold Criminal Access",
-      "url": "https://thehackernews.com/2026/11/google-disrupts-13-million-device.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Google disrupts million-device XCPE Android malware botnet, bans TV box maker",
-      "url": "https://www.bleepingcomputer.com/news/security/google-disrupts-million-device-xcpe-android-malware-botnet-bans-tv-box-maker/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Government Linux Servers Targeted With SysGoRAT and Suspected AI-Generated Scripts",
-      "url": "https://thehackernews.com/2026/11/government-linux-servers-targeted-with.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "DarkBlinders Compromises Israeli Target and Iraqi Kurdish Government Cloud Environment",
-      "url": "https://thehackernews.com/2026/11/darkblinders-compromises-israeli-target.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Hackers disrupt refrigeration systems at European supermarkets",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-disrupt-refrigeration-systems-at-european-supermarkets/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Attackers Pose as IT Support on Microsoft Teams, Abuse AD CS to Steal Company Data",
-      "url": "https://thehackernews.com/2026/11/attackers-pose-as-it-support-on.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Chinese hackers use ARTEX AI in automated attacks against 200 orgs",
-      "url": "https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Multiples vulnérabilités dans Redmine (02 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1434/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans Tenable Identity Exposure (02 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1436/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans Traefik (02 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1439/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans Microsoft Visual Studio (02 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1441/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Is Your SOC Ready for AI Agents? A Maturity Check Before You Deploy",
-      "url": "https://thehackernews.com/2026/11/is-your-soc-ready-for-ai-agents.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-      "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-      "source": "Krebs on Security"
-     }
-    ]
-   }
-  ],
-  "memo": {
-   "fil_rouge": "Appliquer sans délai chaque correctif de passerelle d’accès distant, car une faille non corrigée devient rapidement la porte d’entrée d’une chaîne d’attaques.",
-   "a_retenir": [
-    "Les failles de Connect Secure d’Ivanti permettent exécution de code à distance et élévation de privilèges, il faut patcher immédiatement.",
-    "Les ransomware ciblent les NAS Synology via des vulnérabilités d’exécution de code à distance, les utilisateurs doivent mettre à jour leurs appareils.",
-    "Une faille critique sur les modules IoT Siemens permet l’exécution de code sans authentification, les installations industrielles doivent appliquer le correctif."
-   ],
-   "concept": {
-    "nom": "Escalade de privilèges",
-    "explication": "L’escalade de privilèges est la technique qui permet à un attaquant d’obtenir des droits supérieurs à ceux initialement compromis, comme passer d’un compte limité à un compte administrateur. Imaginez qu’un intrus entre dans une maison par la fenêtre du sous-sol et trouve ensuite la clé du coffre-fort ; il passe alors du simple visiteur au maître des lieux. Dans les incidents d’aujourd’hui, les failles d’Ivanti et de Siemens offrent ce passage vers des privilèges plus élevés. Cette technique correspond à la catégorie « Privilege Escalation » du framework MITRE ATT&CK."
-   },
-   "quiz": [
-    {
-     "question": "Quel produit Ivanti recommande-t-il de mettre à jour immédiatement ?",
-     "reponse": "La passerelle d’accès distant Connect Secure."
-    },
-    {
-     "question": "Quelle famille d’appareils est visée par le ransomware C3RB3R ?",
-     "reponse": "Les NAS Synology."
-    }
-   ]
-  },
-  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Appliquer sans délai chaque correctif de passerelle d’accès distant, car une faille non corrigée devient rapidement la porte d’entrée d’une chaîne d’attaques.</p>\n<p>• Les failles de Connect Secure d’Ivanti permettent exécution de code à distance et élévation de privilèges, il faut patcher immédiatement.</p>\n<p>• Les ransomware ciblent les NAS Synology via des vulnérabilités d’exécution de code à distance, les utilisateurs doivent mettre à jour leurs appareils.</p>\n<p>• Une faille critique sur les modules IoT Siemens permet l’exécution de code sans authentification, les installations industrielles doivent appliquer le correctif.</p>\n<h3>Le concept du jour</h3>\n<p>Escalade de privilèges : L’escalade de privilèges est la technique qui permet à un attaquant d’obtenir des droits supérieurs à ceux initialement compromis, comme passer d’un compte limité à un compte administrateur. Imaginez qu’un intrus entre dans une maison par la fenêtre du sous-sol et trouve ensuite la clé du coffre-fort ; il passe alors du simple visiteur au maître des lieux. Dans les incidents d’aujourd’hui, les failles d’Ivanti et de Siemens offrent ce passage vers des privilèges plus élevés. Cette technique correspond à la catégorie « Privilege Escalation » du framework MITRE ATT&amp;CK.</p>\n<h3>Quiz</h3>\n<p>• Quel produit Ivanti recommande-t-il de mettre à jour immédiatement ? → La passerelle d’accès distant Connect Secure.</p>\n<p>• Quelle famille d’appareils est visée par le ransomware C3RB3R ? → Les NAS Synology.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/ivanti-patches-two-more-connect-secure-zero-days-chained-in-attacks/\">Ivanti patches two more Connect Secure zero-days chained in attacks</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1442/\">Multiples vulnérabilités dans Ivanti Connect Secure (02 novembre 2026)</a> — CERT-FR Avis</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/synology-warns-customers-of-ongoing-c3rb3r-ransomware-attacks/\">Synology warns of C3RB3R ransomware attacks targeting NAS devices</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1435/\">Multiples vulnérabilités dans les produits Synology (02 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/critical-langflow-flaws-could-let.html\">Critical Langflow Flaws Could Let Unauthenticated Attackers Run Code on Servers</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/attackers-exploit-critical-siemens.html\">Attackers Exploit Critical Siemens IoT2050 Flaw to Plant Remote Command Backdoors</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-smart-app-control-broken-by-october-windows-update/\">Microsoft fixes Smart App Control broken by October Windows update</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/attackers-target-unpatched.html\">Attackers Target Unpatched CryptoPayment Gateway Flaw That Can Expose Wallet Credentials</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/over-1-000-gitlab-servers-vulnerable-to-code-execution-attacks/\">Over 1,000 GitLab servers vulnerable to ongoing RCE attacks</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/btcpay-server-warns-of-hot-wallet-thefts-targeting-outdated-instances/\">BTCPay Server warns of hot wallet crypto thefts on outdated instances</a> — BleepingComputer</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/fintech-platform-sageworks-taken-offline-after-suspected-cyberattack/\">Fintech platform Sageworks taken offline after suspected cyberattack</a> — BleepingComputer</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/11/google-disrupts-13-million-device.html\">Google Disrupts 1.3 Million-Device Android Botnet, Says TV Box Maker Sold Criminal Access</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/google-disrupts-million-device-xcpe-android-malware-botnet-bans-tv-box-maker/\">Google disrupts million-device XCPE Android malware botnet, bans TV box maker</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/government-linux-servers-targeted-with.html\">Government Linux Servers Targeted With SysGoRAT and Suspected AI-Generated Scripts</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/darkblinders-compromises-israeli-target.html\">DarkBlinders Compromises Israeli Target and Iraqi Kurdish Government Cloud Environment</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/hackers-disrupt-refrigeration-systems-at-european-supermarkets/\">Hackers disrupt refrigeration systems at European supermarkets</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/attackers-pose-as-it-support-on.html\">Attackers Pose as IT Support on Microsoft Teams, Abuse AD CS to Steal Company Data</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs/\">Chinese hackers use ARTEX AI in automated attacks against 200 orgs</a> — BleepingComputer</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1434/\">Multiples vulnérabilités dans Redmine (02 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1436/\">Multiples vulnérabilités dans Tenable Identity Exposure (02 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1439/\">Vulnérabilité dans Traefik (02 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1441/\">Vulnérabilité dans Microsoft Visual Studio (02 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/is-your-soc-ready-for-ai-agents.html\">Is Your SOC Ready for AI Agents? A Maturity Check Before You Deploy</a> — The Hacker News</p>\n<p>• <a href=\"https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/\">Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies</a> — Krebs on Security</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
  }
 ]
