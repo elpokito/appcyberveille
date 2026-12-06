@@ -6,43 +6,47 @@
    "title": "Introduction"
   },
   {
-   "startTime": 30.98,
+   "startTime": 36.4,
    "title": "Rappel"
   },
   {
-   "startTime": 87.68,
+   "startTime": 97.98,
    "title": "À la une"
   },
   {
-   "startTime": 163.76,
-   "title": "Alertes et failles critiques"
-  },
-  {
-   "startTime": 407.61,
+   "startTime": 164.44,
    "title": "Incidents et fuites de données"
   },
   {
-   "startTime": 469.08,
+   "startTime": 201.18,
    "title": "Menaces et groupes d'attaquants"
   },
   {
-   "startTime": 583.12,
+   "startTime": 239.56,
+   "title": "Outils, recherche et divers"
+  },
+  {
+   "startTime": 271.25,
    "title": "En bref"
   },
   {
-   "startTime": 633.8,
+   "startTime": 302.3,
+   "title": "La semaine en bref"
+  },
+  {
+   "startTime": 376.39,
    "title": "Le concept du jour"
   },
   {
-   "startTime": 662.56,
+   "startTime": 410.98,
    "title": "À retenir"
   },
   {
-   "startTime": 691.36,
+   "startTime": 439.23,
    "title": "Quiz"
   },
   {
-   "startTime": 728.14,
+   "startTime": 481.24,
    "title": "Conclusion"
   }
  ]
