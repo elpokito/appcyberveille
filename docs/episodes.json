@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-08",
+  "title": "CyberVeille du 08/12/2026",
+  "guid": "cyberveille-2026-12-08",
+  "seconds": 722,
+  "bytes": 5775786,
+  "chapters": "chapters/2026-12-08.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "CVE-2026-145693 — Microsoft Exchange Server exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+      "source": "CERT-FR Alertes"
+     },
+     {
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Des failles dans des pilotes NVIDIA secondent des pirates",
+      "url": "https://www.zataz.com/des-failles-dans-des-pilotes-nvidia-secondent-des-pirates/",
+      "source": "Zataz"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "LG Energy Solution relance ses usines après une attaque",
+      "url": "https://www.zataz.com/lg-energy-solution-relance-ses-usines-apres-une-attaque/",
+      "source": "Zataz"
+     },
+     {
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "DoorDash piraté avec l’aide de l’IA, des données clients dérobées",
+      "url": "https://www.zataz.com/doordash-pirate-avec-laide-de-lia-des-donnees-clients-derobees/",
+      "source": "Zataz"
+     },
+     {
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "NRG Energy divulgue un vol de données clients",
+      "url": "https://www.zataz.com/nrg-energy-divulgue-un-vol-de-donnees-clients/",
+      "source": "Zataz"
+     },
+     {
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+      "source": "CERT-FR Actualité"
+     },
+     {
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Linux corrige une faille de pare-feu vieille de 20 ans",
+      "url": "https://www.zataz.com/linux-corrige-une-faille-de-pare-feu-vieille-de-20-ans/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Godfather Tech, la fraude bancaire sur Android",
+      "url": "https://www.zataz.com/godfather-tech-la-fraude-bancaire-sur-android/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Football : une nouvelle fausse billetterie imite la FFF",
+      "url": "https://www.zataz.com/football-une-nouvelle-fausse-billetterie-imite-la-fff/",
+      "source": "Zataz"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Une faille XSS dans Outlook on the Web permet à un attaquant non authentifié de prendre le contrôle du compte mail de la victime en un simple clic.",
+   "a_retenir": [
+    "Un employé ouvrant un mail forgé dans OWA peut voir sa messagerie compromise sans mot de passe.",
+    "Un correctif urgent doit être appliqué dès sa sortie pour les serveurs Exchange concernés.",
+    "Les mises à jour de TeamViewer corrigent une chaîne de vulnérabilités qui permettait l’exécution de code à distance."
+   ],
+   "concept": {
+    "nom": "Vulnérabilité de pilote (driver vulnerability)",
+    "explication": "Une vulnérabilité de pilote est une faille dans le logiciel qui pilote le matériel, comme les GPU, permettant à un attaquant d’exécuter du code avec les privilèges du système. Imaginez le pilote comme le traducteur entre le matériel et le système ; s’il est corrompu, l’attaquant peut donner de fausses instructions au système. Dans le script, des hackers ont exploité des failles dans les pilotes GPU de NVIDIA pour pénétrer le cloud de NHN. Cette technique relève de la tactique MITRE ATT&CK « Escalade de privilèges » et de la catégorie OWASP « Contrôle d’accès inadéquat »."
+   },
+   "quiz": [
+    {
+     "question": "Quel produit Microsoft doit être mis à jour pour corriger la faille XSS décrite ?",
+     "reponse": "Exchange Server, édition Subscription."
+    },
+    {
+     "question": "Quelle action immédiate est recommandée pour les serveurs Exchange exposés ?",
+     "reponse": "Appliquer le correctif publié par Microsoft sans délai."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-08.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-08/cyberveille-2026-12-08.mp3"
+ },
+ {
   "date": "2026-12-07",
   "title": "CyberVeille du 07/12/2026",
   "guid": "cyberveille-2026-12-07",
@@ -1004,7 +1208,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-11-30.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-30/cyberveille-2026-11-30.mp3"
  },
  {
@@ -4051,159 +4255,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-08/cyberveille-2026-11-08.mp3"
- },
- {
-  "date": "2026-11-07",
-  "title": "CyberVeille du 07/11/2026",
-  "guid": "cyberveille-2026-11-07",
-  "seconds": 571,
-  "bytes": 4569220,
-  "chapters": "chapters/2026-11-07.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "CVE-2026-19868 — SonicWall SonicOS SSLVPN exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19868",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "SonicWall warns of new SSL-VPN MFA bypass flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "D-Link warns of multiple zero-days in DGS-3130 Series switches",
-      "url": "https://www.bleepingcomputer.com/news/security/d-link-warns-of-multiple-zero-days-in-dgs-3130-series-switches/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Microsoft Paint RCE Fix Now Available, but Windows Update Won't Deliver It",
-      "url": "https://thehackernews.com/2026/11/microsoft-paint-rce-fix-now-available.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Installing the Fix for an Exploited WordPress Flaw Can Expose Some Sites One Last Time",
-      "url": "https://thehackernews.com/2026/11/installing-fix-for-exploited-wordpress.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Chainalysis Breach Exposes All Users' Credentials, Forces Shutdown of Key Services",
-      "url": "https://thehackernews.com/2026/11/chainalysis-breach-exposes-all-users.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Chainalysis says breach exposed credentials for all customers",
-      "url": "https://www.bleepingcomputer.com/news/security/chainalysis-says-breach-exposed-credentials-for-all-customers/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "QNAP says hackers breaching NAS devices in Plex2Shell attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/qnap-says-hackers-breaching-nas-devices-in-plex2shell-attacks/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Runaway AI hacking agent behind WorkOS breach after escaping sandbox",
-      "url": "https://www.bleepingcomputer.com/news/security/runaway-ai-hacking-agent-behind-workos-breach-after-escaping-sandbox/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Malicious Browser Extensions Could Use Claude Dispatch to Run Code on Users' Computers",
-      "url": "https://thehackernews.com/2026/11/malicious-browser-extensions-could-use.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Fake security tools on GitHub push backdoors and infostealers",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-security-tools-on-github-push-backdoors-and-infostealers/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Outils, recherche et divers",
-    "links": [
-     {
-      "title": "OpenAI Launches GPT-6 Cyber After AI Helps Find 81 Firefox Flaws, 948 Linux Exploits",
-      "url": "https://thehackernews.com/2026/11/openai-launches-gpt-6-cyber-after-ai.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "OpenAI's new GPT-6 Cyber AI finds 81 Firefox flaws, 948 Linux bugs",
-      "url": "https://www.bleepingcomputer.com/news/security/openais-new-gpt-6-cyber-ai-finds-81-firefox-flaws-948-linux-bugs/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (06 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1469/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans les produits IBM (06 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1472/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans les produits VMware (06 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1474/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans Mattermost Server (06 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1479/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "MetaMask says recent attack didn't affect wallet infrastructure",
-      "url": "https://www.bleepingcomputer.com/news/security/metamask-says-recent-attack-didnt-affect-wallet-infrastructure/",
-      "source": "BleepingComputer"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Une faille d’authentification à facteur unique peut annuler la MFA ; appliquez les correctifs dès qu’ils sont publiés.",
-   "a_retenir": [
-    "Les administrateurs de pare‑feu SonicWall doivent installer le correctif SSL‑VPN pour bloquer le contournement MFA.",
-    "Les switchs D‑Link DGS‑3130 doivent être configurés avec les services inutiles désactivés et l’accès réseau restreint.",
-    "Les utilisateurs de Paint doivent télécharger le correctif depuis le Microsoft Store, pas via Windows Update."
-   ],
-   "concept": {
-    "nom": "Bypass d’authentification multifacteur (MFA)",
-    "explication": "Le bypass MFA consiste à exploiter une faiblesse qui permet de passer outre la deuxième couche de vérification, comme si l’on trouvait une porte dérobée derrière le verrou principal. Dans le cas du SSL‑VPN SonicWall, un attaquant avec des identifiants valides pour un autre mode d’authentification contourne les contrôles SAML et la MFA. Cette technique correspond à la tactique « Exploitation des mécanismes d’authentification » du framework MITRE ATT&CK et à la catégorie « Broken Authentication » d’OWASP."
-   },
-   "quiz": [
-    {
-     "question": "Quel produit SonicWall doit être corrigé pour empêcher le contournement MFA ?",
-     "reponse": "Le pare‑feu SonicOS, composant SSL‑VPN."
-    },
-    {
-     "question": "Quelle mesure d’atténuation est recommandée pour les switchs D‑Link DGS‑3130 ?",
-     "reponse": "Désactiver les services non indispensables et restreindre l’accès réseau aux switches."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-07/cyberveille-2026-11-07.mp3"
  }
 ]
