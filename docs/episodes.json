@@ -1,5 +1,204 @@
 [
  {
+  "date": "2026-12-09",
+  "title": "CyberVeille du 09/12/2026",
+  "guid": "cyberveille-2026-12-09",
+  "seconds": 791,
+  "bytes": 6328249,
+  "chapters": "chapters/2026-12-09.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "Krebs on Security"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+      "source": "CERT-FR Alertes"
+     },
+     {
+      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Multiples vulnérabilités dans Microsoft Office (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1698/",
+      "source": "CERT-FR Avis"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "New macOS malware hides remote access behind virtual display",
+      "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Multiples vulnérabilités dans Apereo CAS (08 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1685/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans Elastic Cloud sur Kubernetes (08 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1686/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans Google Android (08 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1687/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans les produits Siemens (08 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1688/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "source": "The Hacker News"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Appliquez sans délai les correctifs Exchange et Outlook Web Access, sinon un attaquant peut usurper des comptes mail et exfiltrer des données.",
+   "a_retenir": [
+    "Une faille non corrigée dans Exchange Server permet de lire et d’envoyer des courriels en se faisant passer pour un utilisateur légitime ; déployez le correctif immédiatement.",
+    "La vulnérabilité NemesIIS d’ASP.NET autorise l’exécution de code à distance sans authentification ; installez le patch Microsoft dès qu’il est disponible.",
+    "Si votre organisation n’a pas d’automatisation de déploiement, planifiez une mise à jour manuelle rapide et vérifiez que tous les serveurs concernés sont à jour."
+   ],
+   "concept": {
+    "nom": "Désérialisation non sécurisée",
+    "explication": "La désérialisation non sécurisée se produit lorsqu’une application reconstruit des objets à partir de données externes sans les valider, ouvrant la porte à l’exécution de code arbitraire. Imaginez recevoir un colis où le destinataire peut glisser un explosif ; sans inspection, le colis est ouvert et l’explosion se produit. NemesIIS exploite ce mécanisme dans ASP.NET en acceptant des requêtes HTTP contenant des objets malformés. Cette technique relève de la catégorie « Exécution de code à distance » du framework MITRE ATT&CK."
+   },
+   "quiz": [
+    {
+     "question": "Quel produit Microsoft doit être corrigé en priorité pour empêcher le vol de courriels ?",
+     "reponse": "Exchange et Outlook Web Access."
+    },
+    {
+     "question": "Quelle vulnérabilité ASP.NET a permis l’exécution de code sans authentification en décembre 2026 ?",
+     "reponse": "La faille nommée NemesIIS."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-09.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-09/cyberveille-2026-12-09.mp3"
+ },
+ {
   "date": "2026-12-08",
   "title": "CyberVeille du 08/12/2026",
   "guid": "cyberveille-2026-12-08",
@@ -1129,7 +1328,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-12-01.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-01/cyberveille-2026-12-01.mp3"
  },
  {
@@ -4191,69 +4390,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-09/cyberveille-2026-11-09.mp3"
- },
- {
-  "date": "2026-11-08",
-  "title": "CyberVeille du 08/11/2026",
-  "guid": "cyberveille-2026-11-08",
-  "seconds": 345,
-  "bytes": 2763648,
-  "chapters": "chapters/2026-11-08.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "Hackers pull off $133 million French bank heist via service provider",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Claude Code's “Don't Ask Again” File Exposes Passwords and Keys in 1,122 Public Copies on GitHub",
-      "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "CTM360 Exposes Fake Gift Card Scams Exploiting Trusted Brands",
-      "url": "https://www.bleepingcomputer.com/news/security/ctm360-exposes-fake-gift-card-scams-exploiting-trusted-brands/",
-      "source": "BleepingComputer"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Sécuriser les fournisseurs et surveiller les accès externes est indispensable pour empêcher la chaîne d’approvisionnement de devenir porte d’entrée des cybercriminels.",
-   "a_retenir": [
-    "Les banques sont ciblées via leurs prestataires, ce qui peut entraîner des transactions frauduleuses massives.",
-    "Des mots de passe et clés d’API peuvent être publiés accidentellement sur des dépôts publics, exposant les systèmes.",
-    "Les escrocs usurpent l’identité de marques ou de célébrités pour vendre de fausses cartes‑cadeaux et collecter des données."
-   ],
-   "concept": {
-    "nom": "Attaque de chaîne d'approvisionnement",
-    "explication": "Une attaque de chaîne d'approvisionnement consiste à compromettre un tiers qui fournit des services ou du code à une cible principale, comme le prestataire du Crédit Mutuel Arkéa. Imaginez un sous‑contrat qui, une fois infiltré, ouvre une porte dérobée dans le bâtiment principal. Dans l’épisode, les hackers ont exploité le fournisseur pour lancer des virements frauduleux, illustrant le risque. Cette technique relève de la catégorie « Compromise de la chaîne d'approvisionnement » du framework MITRE ATT&CK."
-   },
-   "quiz": [
-    {
-     "question": "Quel type d’attaque a permis aux hackers de lancer des transactions frauduleuses contre le Crédit Mutuel Arkéa ?",
-     "reponse": "Une attaque de chaîne d'approvisionnement via un prestataire de services."
-    },
-    {
-     "question": "Quelle mauvaise pratique a conduit à la fuite de mots de passe et clés d’API sur GitHub ?",
-     "reponse": "L’activation de l’option « Yes, and don’t ask again » qui enregistre les secrets dans les dépôts publics."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-08/cyberveille-2026-11-08.mp3"
  }
 ]
