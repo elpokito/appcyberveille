@@ -9,12 +9,61 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:17:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:03:24 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 10/12/2026</title>
+      <guid isPermaLink="false">cyberveille-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 15:03:24 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-10/cyberveille-2026-12-10.mp3" length="5345365" type="audio/mpeg"/>
+      <itunes:duration>00:11:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-10.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Appliquez les correctifs dès qu’ils sont publiés, sinon une simple requête peut prendre le contrôle complet d’un service critique.</p>
+<p>• Un e‑mail spécialement forgé peut exploiter la faille zero‑day d’AsyncOS et exécuter du code root sur Cisco Secure Email Gateway.</p>
+<p>• Le module Access Policy Manager de BIG‑IP permet l’injection de code via des requêtes malveillantes, donnant un accès complet au trafic réseau.</p>
+<p>• Le malware TURNTAG cible les PLC Rockwell exposés, modifiant alarmes et sécurités des installations industrielles.</p>
+<h3>Le concept du jour</h3>
+<p>Condition de course BPF reuseport : Une condition de course se produit quand deux processus accèdent simultanément à une ressource sans synchronisation, créant un état imprévisible. Imaginez deux personnes essayant d’ouvrir la même porte en même temps, parfois la porte se bloque et laisse passer l’une d’elles. Sous Linux, le mécanisme BPF reuseport souffre de ce problème lors du détachement d’un programme cBPF, menant à un use‑after‑free et à une élévation de privilèges root. Cette faille relève de la catégorie « élévation de privilèges » du MITRE ATT&amp;CK et du contrôle d’accès inadéquat d’OWASP.</p>
+<h3>Quiz</h3>
+<p>• Quel produit Cisco a vu une faille zero‑day dans son moteur anti‑spam ? → La passerelle de messagerie sécurisée Cisco, moteur AsyncOS.</p>
+<p>• Quel type d’appareil industriel est visé par le malware TURNTAG ? → Les automates programmables Rockwell (PLC) exposés à Internet.</p>
+<h3>À la une</h3>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-131530">CVE-2026-131530 — Cisco Secure Email Gateway exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/">Cisco warns of new Secure Email Gateway zero-day exploited in attacks</a> — BleepingComputer</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/">Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)</a> — CERT-FR Alertes</p>
+<p>• <a href="https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html">Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access</a> — The Hacker News</p>
+<h3>Alertes et failles critiques</h3>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145717">CVE-2026-145717 — F5 BIG-IP APM exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144435">CVE-2026-144435 — F5 AI Guardrails and Red Team exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html">F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability</a> — The Hacker News</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-52910">CVE-2026-52910 — Linux Kernel exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-23871">CVE-2026-23871 — Meta Platforms WhatsApp exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748">CVE-2026-142748 — Microsoft .NET Framework exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/">Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)</a> — CERT-FR Alertes</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/">Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE</a> — BleepingComputer</p>
+<h3>Menaces et groupes d&#x27;attaquants</h3>
+<p>• <a href="https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html">New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html">26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian</a> — The Hacker News</p>
+<h3>Outils, recherche et divers</h3>
+<p>• <a href="https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html">Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root</a> — The Hacker News</p>
+<h3>En bref</h3>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/">Multiples vulnérabilités dans Google Pixel (09 décembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/">Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/">Vulnérabilité dans les produits Belden (09 décembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/">Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/">Nestlé confirms cyberattack impacting customer, partner data</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/">ClickFix attacks install OpenCode AI agent to steal victim’s data</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/">Microsoft confirms Bluetooth issues after December Windows updates</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/">Microsoft fixes printing issues triggered by security updates</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/">ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix</a> — BleepingComputer</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 09/12/2026</title>
       <guid isPermaLink="false">cyberveille-2026-12-09</guid>
@@ -1253,38 +1302,6 @@
 <p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1482/">Multiples vulnérabilités dans les produits Synology (09 novembre 2026)</a> — CERT-FR Avis</p>
 <p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1483/">Multiples vulnérabilités dans Sonicwall SonicOS (09 novembre 2026)</a> — CERT-FR Avis</p>
 <p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1484/">Multiples vulnérabilités dans Apache HTTP Server (09 novembre 2026)</a> — CERT-FR Avis</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 09/11/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 07:30:25 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-09/cyberveille-2026-11-09.mp3" length="3174573" type="audio/mpeg"/>
-      <itunes:duration>00:06:37</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-11-09.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Un contournement de MFA sur les firewalls SonicWall ouvre la porte à la prise de contrôle totale du réseau.</p>
-<p>• Tous les dispositifs SonicWall SonicOS sont exposés ; vérifiez immédiatement la version et appliquez les correctifs.</p>
-<p>• Un attaquant qui contourne le MFA peut accéder à l’interface d’administration et modifier les règles de filtrage.</p>
-<p>• Le MFA n’est plus efficace si la faille d’« authentication reinforcement » est exploitée ; renforcez la surveillance des accès admin.</p>
-<h3>Le concept du jour</h3>
-<p>Authentication Reinforcement Bypass : C’est une technique qui exploite une faiblesse dans le renforcement de l’authentification pour neutraliser le MFA, comme si l’on retirait la serrure d’une porte déjà verrouillée. Dans le cas de SonicWall, l’attaquant contourne le second facteur et accède à la console d’administration du pare‑feu. Cette méthode correspond à la tactique « Credential Access » du framework MITRE ATT&amp;CK et à la catégorie « Broken Authentication » d’OWASP.</p>
-<h3>Quiz</h3>
-<p>• Quel produit SonicWall est concerné par la faille d’« authentication reinforcement » ? → Les déploiements de SonicWall SonicOS.</p>
-<p>• Quelle action immédiate les équipes doivent‑elles réaliser face à cette vulnérabilité ? → Vérifier la version du firmware et appliquer les correctifs ou mitigations publiés.</p>
-<h3>À la une</h3>
-<p>• <a href="https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html">CISA Flags SonicWall SonicOS MFA Bypass Flaw Amid Reports of Possible Exploitation</a> — The Hacker News</p>
-<h3>Incidents et fuites de données</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/">Iris Ohyama data cloud breach exposes info of 7.7 million customers</a> — BleepingComputer</p>
-<h3>Menaces et groupes d&#x27;attaquants</h3>
-<p>• <a href="https://thehackernews.com/2026/11/us-agencies-warn-refrigeration.html">U.S. Agencies Warn Refrigeration Controller Attacks Could Cause Fires and Inventory Losses</a> — The Hacker News</p>
-<p>• <a href="https://www.zataz.com/noname-vise-free-la-poste-mobile-et-danfoss/">NoName vise Free, La Poste Mobile et Danfoss</a> — Zataz</p>
-<h3>En bref</h3>
-<p>• <a href="https://www.zataz.com/sgs-un-pirate-revendique-259-millions-de-lignes-volees/">Un pirate revendique le vol de millions de données d’automobilistes français</a> — Zataz</p>
-<p>• <a href="https://www.zataz.com/alain-afflelou-des-donnees-clients-et-bancaires-exposees/">Alain Afflelou : des données clients et bancaires exposées ?</a> — Zataz</p>
-<p>• <a href="https://www.zataz.com/datasuckers-trois-suspects-arretes-apres-une-fuite/">DataSuckers : trois suspects arrêtés après une fuite</a> — Zataz</p>
-<p>• <a href="https://www.zataz.com/un-geant-de-linformatique-vise-par-une-revendication-de-vol-de-donnees/">Un géant de l’informatique visé par une revendication de vol de données</a> — Zataz</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>

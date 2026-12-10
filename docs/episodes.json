@@ -1,5 +1,184 @@
 [
  {
+  "date": "2026-12-10",
+  "title": "CyberVeille du 10/12/2026",
+  "guid": "cyberveille-2026-12-10",
+  "seconds": 668,
+  "bytes": 5345365,
+  "chapters": "chapters/2026-12-10.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "CVE-2026-131530 — Cisco Secure Email Gateway exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+      "source": "CERT-FR Alertes"
+     },
+     {
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "CVE-2026-145717 — F5 BIG-IP APM exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2026-144435 — F5 AI Guardrails and Red Team exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "CVE-2026-52910 — Linux Kernel exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2026-23871 — Meta Platforms WhatsApp exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2026-142748 — Microsoft .NET Framework exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+      "source": "CERT-FR Alertes"
+     },
+     {
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Outils, recherche et divers",
+    "links": [
+     {
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Multiples vulnérabilités dans Google Pixel (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1692/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans les produits Mozilla (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1693/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Vulnérabilité dans les produits Belden (09 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1706/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Nestlé confirms cyberattack impacting customer, partner data",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Microsoft fixes printing issues triggered by security updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+      "source": "BleepingComputer"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Appliquez les correctifs dès qu’ils sont publiés, sinon une simple requête peut prendre le contrôle complet d’un service critique.",
+   "a_retenir": [
+    "Un e‑mail spécialement forgé peut exploiter la faille zero‑day d’AsyncOS et exécuter du code root sur Cisco Secure Email Gateway.",
+    "Le module Access Policy Manager de BIG‑IP permet l’injection de code via des requêtes malveillantes, donnant un accès complet au trafic réseau.",
+    "Le malware TURNTAG cible les PLC Rockwell exposés, modifiant alarmes et sécurités des installations industrielles."
+   ],
+   "concept": {
+    "nom": "Condition de course BPF reuseport",
+    "explication": "Une condition de course se produit quand deux processus accèdent simultanément à une ressource sans synchronisation, créant un état imprévisible. Imaginez deux personnes essayant d’ouvrir la même porte en même temps, parfois la porte se bloque et laisse passer l’une d’elles. Sous Linux, le mécanisme BPF reuseport souffre de ce problème lors du détachement d’un programme cBPF, menant à un use‑after‑free et à une élévation de privilèges root. Cette faille relève de la catégorie « élévation de privilèges » du MITRE ATT&CK et du contrôle d’accès inadéquat d’OWASP."
+   },
+   "quiz": [
+    {
+     "question": "Quel produit Cisco a vu une faille zero‑day dans son moteur anti‑spam ?",
+     "reponse": "La passerelle de messagerie sécurisée Cisco, moteur AsyncOS."
+    },
+    {
+     "question": "Quel type d’appareil industriel est visé par le malware TURNTAG ?",
+     "reponse": "Les automates programmables Rockwell (PLC) exposés à Internet."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-10.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-10/cyberveille-2026-12-10.mp3"
+ },
+ {
   "date": "2026-12-09",
   "title": "CyberVeille du 09/12/2026",
   "guid": "cyberveille-2026-12-09",
@@ -1129,7 +1308,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-12-02.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-02/cyberveille-2026-12-02.mp3"
  },
  {
@@ -4296,99 +4475,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-10/cyberveille-2026-11-10.mp3"
- },
- {
-  "date": "2026-11-09",
-  "title": "CyberVeille du 09/11/2026",
-  "guid": "cyberveille-2026-11-09",
-  "seconds": 397,
-  "bytes": 3174573,
-  "chapters": "chapters/2026-11-09.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "CISA Flags SonicWall SonicOS MFA Bypass Flaw Amid Reports of Possible Exploitation",
-      "url": "https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Iris Ohyama data cloud breach exposes info of 7.7 million customers",
-      "url": "https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "U.S. Agencies Warn Refrigeration Controller Attacks Could Cause Fires and Inventory Losses",
-      "url": "https://thehackernews.com/2026/11/us-agencies-warn-refrigeration.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "NoName vise Free, La Poste Mobile et Danfoss",
-      "url": "https://www.zataz.com/noname-vise-free-la-poste-mobile-et-danfoss/",
-      "source": "Zataz"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Un pirate revendique le vol de millions de données d’automobilistes français",
-      "url": "https://www.zataz.com/sgs-un-pirate-revendique-259-millions-de-lignes-volees/",
-      "source": "Zataz"
-     },
-     {
-      "title": "Alain Afflelou : des données clients et bancaires exposées ?",
-      "url": "https://www.zataz.com/alain-afflelou-des-donnees-clients-et-bancaires-exposees/",
-      "source": "Zataz"
-     },
-     {
-      "title": "DataSuckers : trois suspects arrêtés après une fuite",
-      "url": "https://www.zataz.com/datasuckers-trois-suspects-arretes-apres-une-fuite/",
-      "source": "Zataz"
-     },
-     {
-      "title": "Un géant de l’informatique visé par une revendication de vol de données",
-      "url": "https://www.zataz.com/un-geant-de-linformatique-vise-par-une-revendication-de-vol-de-donnees/",
-      "source": "Zataz"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Un contournement de MFA sur les firewalls SonicWall ouvre la porte à la prise de contrôle totale du réseau.",
-   "a_retenir": [
-    "Tous les dispositifs SonicWall SonicOS sont exposés ; vérifiez immédiatement la version et appliquez les correctifs.",
-    "Un attaquant qui contourne le MFA peut accéder à l’interface d’administration et modifier les règles de filtrage.",
-    "Le MFA n’est plus efficace si la faille d’« authentication reinforcement » est exploitée ; renforcez la surveillance des accès admin."
-   ],
-   "concept": {
-    "nom": "Authentication Reinforcement Bypass",
-    "explication": "C’est une technique qui exploite une faiblesse dans le renforcement de l’authentification pour neutraliser le MFA, comme si l’on retirait la serrure d’une porte déjà verrouillée. Dans le cas de SonicWall, l’attaquant contourne le second facteur et accède à la console d’administration du pare‑feu. Cette méthode correspond à la tactique « Credential Access » du framework MITRE ATT&CK et à la catégorie « Broken Authentication » d’OWASP."
-   },
-   "quiz": [
-    {
-     "question": "Quel produit SonicWall est concerné par la faille d’« authentication reinforcement » ?",
-     "reponse": "Les déploiements de SonicWall SonicOS."
-    },
-    {
-     "question": "Quelle action immédiate les équipes doivent‑elles réaliser face à cette vulnérabilité ?",
-     "reponse": "Vérifier la version du firmware et appliquer les correctifs ou mitigations publiés."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-09/cyberveille-2026-11-09.mp3"
  }
 ]
