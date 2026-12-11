@@ -1,5 +1,219 @@
 [
  {
+  "date": "2026-12-11",
+  "title": "CyberVeille du 11/12/2026",
+  "guid": "cyberveille-2026-12-11",
+  "seconds": 871,
+  "bytes": 6971449,
+  "chapters": "chapters/2026-12-11.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "CVE-2026-0342 — Palo Alto Networks PAN-OS exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "CVE-2026-105519 — Microsoft Windows exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "Vulnérabilité dans Microsoft Windows (11 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1722/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "CVE-2026-136858 — JetBrains TeamCity exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+      "source": "CISA KEV"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
+      "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Multiples vulnérabilités dans Xen (10 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1713/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans Siemens Desigo CC (11 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1723/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans les produits Citrix (11 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1724/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Fuites à la DGFiP : six mois pour répondre à la CNIL",
+      "url": "https://www.zataz.com/fuites-a-la-dgfip-six-mois-pour-repondre-a-la-cnil/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Vshell, des serveurs pirates exposent leurs cibles",
+      "url": "https://www.zataz.com/vshell-des-serveurs-pirates-exposent-leurs-cibles/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Cyberattaques assistées par l’IA : la piste Artex",
+      "url": "https://www.zataz.com/cyberattaques-assistees-par-lia-la-piste-artex/",
+      "source": "Zataz"
+     },
+     {
+      "title": "RuView détecte les mouvements par Wi-Fi, sans caméra",
+      "url": "https://www.zataz.com/ruview-detecte-les-mouvements-par-wi-fi-sans-camera/",
+      "source": "Zataz"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Appliquez immédiatement les correctifs d’urgence pour les serveurs web critiques, sinon une faille peut permettre l’exécution de code à distance.",
+   "a_retenir": [
+    "Les failles IIS (CVE‑2026‑105519) et IIS2Bleed (CVE‑2026‑145705) ciblent les serveurs web et permettent exécution de code ou fuite de mémoire ; patchez sans attendre.",
+    "La vulnérabilité SAML de PAN‑OS et celle d’authentification de FortiManager/FortiAnalyzer sont exploitées en mode zero‑day ; bloquez l’accès non authentifié et appliquez les mises à jour.",
+    "L’extension Chrome WalletLink détourne les virements bancaires ; désinstallez toute extension inconnue et surveillez les transactions."
+   ],
+   "concept": {
+    "nom": "Traversée de chemin (Path Traversal)",
+    "explication": "La traversée de chemin consiste à manipuler les chemins de fichiers pour accéder à des ressources hors du répertoire prévu. Imaginez un visiteur qui, en changeant le chemin « ../ », passe la porte d’une pièce interdite. Dans le cas d’IIS, la mauvaise résolution des chemins équivalents permet à un attaquant d’exécuter du code à distance. Cette technique relève de la catégorie « Contrôle d’accès inadéquat » du cadre OWASP."
+   },
+   "quiz": [
+    {
+     "question": "Quelle mise à jour doit être appliquée en priorité sur les serveurs IIS ?",
+     "reponse": "Les correctifs d’urgence pour les vulnérabilités CVE‑2026‑105519 et CVE‑2026‑145705."
+    },
+    {
+     "question": "Quel type d’attaque utilise l’extension Chrome WalletLink ?",
+     "reponse": "Détournement de virements bancaires en interceptant et modifiant la session de paiement."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-11.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-11/cyberveille-2026-12-11.mp3"
+ },
+ {
   "date": "2026-12-10",
   "title": "CyberVeille du 10/12/2026",
   "guid": "cyberveille-2026-12-10",
@@ -1154,7 +1368,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-12-04.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-04/cyberveille-2026-12-04.mp3"
  },
  {
@@ -4286,194 +4500,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-11/cyberveille-2026-11-11.mp3"
- },
- {
-  "date": "2026-11-10",
-  "title": "CyberVeille du 10/11/2026",
-  "guid": "cyberveille-2026-11-10",
-  "seconds": 733,
-  "bytes": 5865064,
-  "chapters": "chapters/2026-11-10.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "CVE-2026-102895 — GPUStack GPUStack exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102895",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-123158 — OpenBSD OpenSSH exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123158",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-116779 — SignalWire FreeSwitch exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116779",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-123218 — IBM Aspera Faspex exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123218",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CISA Warns of Active Exploitation of OpenSSH, GPUStack, FreeSWITCH, and IBM Flaws",
-      "url": "https://thehackernews.com/2026/11/cisa-warns-of-active-exploitation-of.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "Google Issues Chrome Security Update for Eighth Actively Exploited Zero-Day of 2026",
-      "url": "https://thehackernews.com/2026/11/google-issues-chrome-security-update.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "N-able takes cloud platform offline after 30+ \"zero-days\" published",
-      "url": "https://www.bleepingcomputer.com/news/security/n-able-takes-cloud-platform-offline-after-30-plus-zero-days-published/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "N-able Takes N-central Cloud Offline After Researcher Discloses 33 Zero-Days with PoC Exploits",
-      "url": "https://thehackernews.com/2026/11/n-able-takes-hosted-n-central-offline.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Vanderbilt University hit in BYOD ransomware attack, data theft claimed",
-      "url": "https://www.bleepingcomputer.com/news/security/vanderbilt-university-hit-in-byod-ransomware-attack-data-theft-claimed/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Hackers Exploit Qubole's Trusted AWS Access to Breach Customer Accounts and Steal Data",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-quboles-trusted-aws.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Ukraine dismantles crypto scam network that stole €4.3 million",
-      "url": "https://www.bleepingcomputer.com/news/security/ukraine-dismantles-crypto-scam-network-that-stole-43-million/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "FBI agent stole $2.5 million in crypto from hackers under investigation",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-agent-stole-25-million-in-crypto-from-hackers-fraud-victims/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "York University breach exposed personal information dating to 2007",
-      "url": "https://www.bleepingcomputer.com/news/security/york-university-breach-exposed-personal-information-dating-to-2007/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "SEGA newsletter data breach exposes 2.2 million email addresses",
-      "url": "https://www.bleepingcomputer.com/news/security/sega-newsletter-data-breach-exposes-22-million-email-addresses/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Fireworks AI discloses new breach after cloud provider hack",
-      "url": "https://www.bleepingcomputer.com/news/security/fireworks-ai-discloses-new-breach-after-cloud-provider-hack/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Web3Auth Flaw Exploited to Steal Keplr Crypto, Provider Empties Other Wallets for Safety",
-      "url": "https://thehackernews.com/2026/11/web3auth-flaw-exploited-to-steal-keplr.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Taiwan-Based Hacker Used BOSSAI AI Agents to Steal Taipei Emergency Dispatch Records",
-      "url": "https://thehackernews.com/2026/11/taiwan-based-hacker-used-bossai-ai.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Cyberattaque des frigos : la piste iranienne se précise",
-      "url": "https://www.zataz.com/cyberattaque-des-frigos-la-piste-iranienne-se-precise/",
-      "source": "Zataz"
-     },
-     {
-      "title": "Nvidia : l’espionnage par la séduction et le social engineering",
-      "url": "https://www.zataz.com/nvidia-lespionnage-par-la-seduction-et-le-social-engineering/",
-      "source": "Zataz"
-     }
-    ]
-   },
-   {
-    "rubric": "Réglementation et institutions",
-    "links": [
-     {
-      "title": "US bans MEXC crypto exchange over sanctions evasion, cybercrime links",
-      "url": "https://www.bleepingcomputer.com/news/security/us-bans-mexc-crypto-exchange-over-sanctions-evasion-cybercrime-links/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Cybersécurité : la CNIL sanctionne dix collectivités",
-      "url": "https://www.zataz.com/cybersecurite-la-cnil-sanctionne-dix-collectivites/",
-      "source": "Zataz"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Vulnérabilité dans Moodle (09 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1481/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans les produits Synology (09 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1482/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans Sonicwall SonicOS (09 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1483/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans Apache HTTP Server (09 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1484/",
-      "source": "CERT-FR Avis"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Appliquer sans délai les correctifs dès qu’une faille critique est exploitée activement, sinon le data‑center ou les services cloud peuvent être compromis.",
-   "a_retenir": [
-    "GPUStack – un attaquant non authentifié peut créer une clé API admin ; déployer le correctif et révoquer les clés persistantes.",
-    "OpenSSH – contournement d’authentification donne un accès shell illégitime ; installer la mise à jour et auditer les sessions ouvertes.",
-    "Chrome – vulnérabilité use‑after‑free dans le composant XML permet l’exécution de code ; mettre à jour le navigateur immédiatement."
-   ],
-   "concept": {
-    "nom": "Use‑After‑Free",
-    "explication": "Le use‑after‑free est une erreur de programmation où le code utilise une zone mémoire déjà libérée, ce qui permet à un attaquant d’injecter du code malveillant. Imaginez qu’on vous donne une clé d’accès à une pièce déjà fermée ; si vous l’utilisez quand même, vous pouvez forcer l’entrée. Cette faille apparaît dans le composant XML de Chrome et a été exploité pour exécuter du code à distance. Elle relève de la catégorie « Corruption de la mémoire » du MITRE ATT&CK et du vecteur « Injection de code » de l’OWASP."
-   },
-   "quiz": [
-    {
-     "question": "Quel produit a reçu une mise à jour pour corriger une faille use‑after‑free ?",
-     "reponse": "Google Chrome."
-    },
-    {
-     "question": "Quelle action recommande CISA pour les failles critiques comme celle de GPUStack ?",
-     "reponse": "Télécharger et appliquer immédiatement les correctifs ou configurations de contournement, puis révoquer les clés ou privilèges indésirables."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-10/cyberveille-2026-11-10.mp3"
  }
 ]
