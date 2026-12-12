@@ -1,5 +1,149 @@
 [
  {
+  "date": "2026-12-12",
+  "title": "CyberVeille du 12/12/2026",
+  "guid": "cyberveille-2026-12-12",
+  "seconds": 720,
+  "bytes": 5761273,
+  "chapters": "chapters/2026-12-12.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "CVE-2026-140097 — Vite Vite exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Agence de communication piratée, journalistes ciblés",
+      "url": "https://www.zataz.com/agence-de-communication-piratee-journalistes-cibles/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Printemps et Le Five : des données personnelles en vente, par un pirate informatique ?",
+      "url": "https://www.zataz.com/printemps-et-le-five-des-donnees-personnelles-en-vente-par-un-pirate-informatique/",
+      "source": "Zataz"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Multiples vulnérabilités dans Samba (11 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1727/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Vulnérabilité dans Traefik (11 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1730/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source": "BleepingComputer"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Une faille d’injection de code dans l’outil de build Vite permet à un attaquant non authentifié d’exécuter du code arbitraire sur les environnements de production.",
+   "a_retenir": [
+    "Les développeurs qui utilisent Vite doivent appliquer immédiatement les correctifs fournis par le fournisseur.",
+    "La bibliothèque orjson non corrigée expose tout développeur Python à une élévation de privilèges ou à l’exécution de code.",
+    "Un fichier .flp spécialement forgé peut déclencher l’exécution de code sur toutes les versions de FL Studio, il faut vérifier les mises à jour."
+   ],
+   "concept": {
+    "nom": "Injection de code à la construction",
+    "explication": "C’est une vulnérabilité où l’attaquant insère du code malveillant dans les artefacts générés par un outil de compilation ou de bundling. Imaginez un cuisinier qui ajoute un poison dans la pâte avant la cuisson ; le plat final est contaminé dès le départ. Dans le cas de Vite, des identifiants de modules manipulés sont interprétés pendant la construction, ce qui conduit à l’exécution de shellcode. Cette technique correspond à la tactique « Execution » du framework MITRE ATT&CK et à la catégorie « Injection » du top 10 OWASP."
+   },
+   "quiz": [
+    {
+     "question": "Quel outil de développement frontend a été compromis par une faille d’encodage permettant l’injection de shellcode ?",
+     "reponse": "Vite."
+    },
+    {
+     "question": "Quelle extension de fichier FL Studio peut déclencher l’exécution de code lorsqu’elle est ouverte ?",
+     "reponse": ".flp."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-12.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-12/cyberveille-2026-12-12.mp3"
+ },
+ {
   "date": "2026-12-11",
   "title": "CyberVeille du 11/12/2026",
   "guid": "cyberveille-2026-12-11",
@@ -1169,7 +1313,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-12-05.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-05/cyberveille-2026-12-05.mp3"
  },
  {
@@ -4291,214 +4435,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-12/cyberveille-2026-11-12.mp3"
- },
- {
-  "date": "2026-11-11",
-  "title": "CyberVeille du 11/11/2026",
-  "guid": "cyberveille-2026-11-11",
-  "seconds": 722,
-  "bytes": 5774056,
-  "chapters": "chapters/2026-11-11.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "CVE-2026-124194 — Microsoft Office exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124194",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-111793 — Openwave Messaging Limited Webtop Media Transcoder exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111793",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-20320 — Cisco BroadWorks exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20320",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-111560 — Barracuda Networks Multiple Products exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111560",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-116606 — Barracuda Networks Barracuda Email Security Gateway (ESG) exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-125350 — Google Chromium exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350",
-      "source": "CISA KEV"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "Microsoft November 2026 Patch Tuesday fixes 1,235 flaws, Outlook zero-day",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-2026-patch-tuesday-fixes-1-235-flaws-outlook-zero-day/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "source": "Krebs on Security"
-     },
-     {
-      "title": "Hackers now exploit critical Barracuda ESG flaws to gain root access",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-barracuda-email-security-gateway-flaws-to-get-root-access/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Critical Xen Orchestra auth bypass flaw exploited to hijack VM servers",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-xen-orchestra-auth-bypass-flaw-exploited-to-hijack-vm-servers/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Hackers Exploit Critical Xen Orchestra Auth Bypass Flaw to Gain Admin Access",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-xen-orchestra.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "SAP Patches Four CVSS 10.0 Flaws, Including Two Enabling Remote Code Execution",
-      "url": "https://thehackernews.com/2026/11/sap-patches-four-cvss-100-flaws.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Multiples vulnérabilités dans les produits Apple (10 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1487/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Windows 11 KB5132061 & KB5131087 cumulative updates released",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5132061-and-kb5131087-cumulative-updates-released/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Apple Patches iMessage Group Chat Privacy Flaws and Bluetooth Pairing Vulnerabilities",
-      "url": "https://thehackernews.com/2026/11/apple-patches-imessage-group-chat.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Git Patches Flaw That Lets Malicious Repositories Execute Code During Recursive Clones",
-      "url": "https://thehackernews.com/2026/11/git-patches-flaw-that-lets-malicious.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Japanese furniture giant Nitori says hackers stole 37.6M customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/japanese-furniture-giant-nitori-says-hackers-stole-376m-customer-records/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Railway breach leads to $740,000 in fraudulent AI charges",
-      "url": "https://www.bleepingcomputer.com/news/apple/railway-breach-leads-to-740-000-in-fraudulent-ai-charges/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Binance warns of iOS flaw that could leak crypto wallet secrets",
-      "url": "https://www.bleepingcomputer.com/news/security/binance-warns-of-ios-flaw-that-could-leak-crypto-wallet-secrets/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Turla hackers use new Cereal malware to spy on govt Exchange servers",
-      "url": "https://www.bleepingcomputer.com/news/security/turla-hackers-use-new-ceral-malware-to-spy-on-govt-exchange-servers/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Russian Turla Hackers Use New Cereal Malware to Steal Emails From Government Exchange Servers",
-      "url": "https://thehackernews.com/2026/11/russian-turla-hackers-use-new-cereal.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Three China-Nexus Espionage Campaigns Linked Through Sparrow Malware Ecosystem",
-      "url": "https://thehackernews.com/2026/11/three-china-nexus-espionage-campaigns.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Blind Eagle Uses Fake Court Notices to Deliver Remote Access Trojan Across Latin America",
-      "url": "https://thehackernews.com/2026/11/blind-eagle-uses-fake-court-notices-to.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Attackers Exploit AhsayCBS Flaws to Deploy Sandbox-Evading Python Backdoor",
-      "url": "https://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Réglementation et institutions",
-    "links": [
-     {
-      "title": "France Blames Iran for Sabotage Attack on Refrigeration Controllers at About 700 Retail Sites",
-      "url": "https://thehackernews.com/2026/11/france-blames-iran-for-sabotage-attack.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Multiples vulnérabilités dans Google Chrome (10 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1488/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans Mozilla Firefox (10 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1490/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans le greffon OpenID Connect OpenID Provider (OIDC OP) pour Shibboleth (10 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1491/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans Atlassian Confluence Data Center (10 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1492/",
-      "source": "CERT-FR Avis"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Appliquez immédiatement les correctifs dès qu’une faille est signalée comme exploitée, sinon l’attaquant peut prendre le contrôle du système.",
-   "a_retenir": [
-    "Outlook vulnérable permet l’exécution de code à distance via un courriel ; bloquez le mail et mettez à jour le client.",
-    "Barracuda Email Security Gateway autorise l’injection de commandes OS avec privilèges root ; déployez le correctif et limitez les accès.",
-    "Cisco BroadWorks souffre d’une faille XML External Entity qui divulgue la configuration ; appliquez la mitigation et surveillez les logs XML."
-   ],
-   "concept": {
-    "nom": "XML External Entity (XXE)",
-    "explication": "Une XXE est une vulnérabilité où un parseur XML accepte des références à des entités externes, permettant à l’attaquant de lire ou d’écrire des fichiers du serveur. Imaginez un formulaire qui, au lieu d’afficher du texte, charge un fichier système grâce à une balise « <!ENTITY ». Dans le cas de Cisco BroadWorks, cette faille a exposé la configuration sensible. Elle correspond à la catégorie OWASP « Injection »."
-   },
-   "quiz": [
-    {
-     "question": "Quel produit Microsoft a vu une faille zero‑day permettant l’exécution de code à distance depuis un courriel ?",
-     "reponse": "Microsoft Outlook."
-    },
-    {
-     "question": "Quelle technique d’attaque a été exploitée dans Cisco BroadWorks pour divulguer la configuration ?",
-     "reponse": "Une faille de type XML External Entity."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-11/cyberveille-2026-11-11.mp3"
  }
 ]
