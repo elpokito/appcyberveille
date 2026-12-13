@@ -1,5 +1,74 @@
 [
  {
+  "date": "2026-12-13",
+  "title": "CyberVeille du 13/12/2026",
+  "guid": "cyberveille-2026-12-13",
+  "seconds": 471,
+  "bytes": 3767072,
+  "chapters": "chapters/2026-12-13.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Nouvelle cyber attaque au Ministére des Finances, l’IA accélère les intrusions",
+      "url": "https://www.zataz.com/nouvelle-cyber-attaque-au-finistere-des-finances-lia-accelere-les-intrusions/",
+      "source": "Zataz"
+     },
+     {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Un phishing ciblé lié à une crise humanitaire peut servir de porte d’entrée pour installer un cheval de Troie d’accès à distance.",
+   "a_retenir": [
+    "Les organisations tibétaines ont reçu des e‑mails de secours contenant le chargeur Sliver.",
+    "Le cheval de Troie Sliver donne aux attaquants le contrôle à distance et l’exfiltration de données.",
+    "Dès qu’un e‑mail suspect apparaît, isolez la machine et analysez la présence du chargeur."
+   ],
+   "concept": {
+    "nom": "Remote Access Trojan (RAT)",
+    "explication": "Un Remote Access Trojan est un logiciel malveillant qui, une fois installé, permet à un attaquant de piloter le système infecté comme s’il était devant l’ordinateur. Imaginez un espion qui prend le contrôle du tableau de bord d’une voiture à distance. Dans cet épisode, le chargeur Sliver agit comme un RAT, ouvrant une porte dérobée après le phishing. Cette technique correspond à la tactique « Accès à distance » du cadre MITRE ATT&CK et à la catégorie « Contrôle d’accès non autorisé » d’OWASP."
+   },
+   "quiz": [
+    {
+     "question": "Quel groupe de cyber‑espionnage a mené la campagne de phishing liée aux inondations ?",
+     "reponse": "StormBamboo."
+    },
+    {
+     "question": "Quel outil d’IA a été utilisé contre le groupe NemesIIS dans l’attaque du ministère des Finances ?",
+     "reponse": "ARTEX."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-13.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-13/cyberveille-2026-12-13.mp3"
+ },
+ {
   "date": "2026-12-12",
   "title": "CyberVeille du 12/12/2026",
   "guid": "cyberveille-2026-12-12",
@@ -1134,7 +1203,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-12-06.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-06/cyberveille-2026-12-06.mp3"
  },
  {
@@ -4296,144 +4365,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-13/cyberveille-2026-11-13.mp3"
- },
- {
-  "date": "2026-11-12",
-  "title": "CyberVeille du 12/11/2026",
-  "guid": "cyberveille-2026-11-12",
-  "seconds": 604,
-  "bytes": 4835449,
-  "chapters": "chapters/2026-11-12.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "Hackers use AntiFox AI agents in AWS credential-theft attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-antifox-ai-agents-in-aws-credential-theft-attacks/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "AntiFox AI Pentesting Platform Linked to Attacks That Accessed AWS Production Secrets",
-      "url": "https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "Microsoft Patches 1,259 Flaws, Including Exploited Outlook Bug That May Expose NTLMv2 Hashes",
-      "url": "https://thehackernews.com/2026/11/microsoft-patches-1259-flaws-including.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Critical Zoom Workplace Flaw Could Allow Unauthenticated Remote Privilege Escalation",
-      "url": "https://thehackernews.com/2026/11/critical-zoom-workplace-flaw-could.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "N-able releases security hotfixes for zero-day vulnerabilities",
-      "url": "https://www.bleepingcomputer.com/news/security/n-able-releases-security-hotfixes-for-zero-day-vulnerabilities/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Maersk confirms data breach as WhiteArmor ransomware demands $5 million",
-      "url": "https://www.bleepingcomputer.com/news/security/maersk-confirms-data-breach-as-whitearmor-ransomware-demands-5-million/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Active ScreenConnect attacks breach MSPs, impact dozens of organizations",
-      "url": "https://www.bleepingcomputer.com/news/security/active-screenconnect-attacks-breach-msps-impact-dozens-of-organizations/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Over 35,000 Grok-Built Apps Exposed Online, Some Leaking Confidential Data and Passwords",
-      "url": "https://thehackernews.com/2026/11/over-35000-grok-built-apps-exposed.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Baker Tilly notifies clients of data breach at third-party provider",
-      "url": "https://www.bleepingcomputer.com/news/security/baker-tilly-notifies-clients-of-data-breach-at-third-party-provider/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Hackers Target Qlik Sense Servers With Reverse Shells, Stage ActiveMQ and Veeam Exploits",
-      "url": "https://thehackernews.com/2026/11/hackers-target-qlik-sense-servers-with.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Attacker Used 4,837 Hijacked GitHub Accounts to Run a CI Secret Stealer in 1,806+ Repositories",
-      "url": "https://thehackernews.com/2026/11/4837-hijacked-github-accounts-ran-ci.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "source": "Krebs on Security"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Microsoft fixes Exchange sign-ins broken by Windows Server updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-exchange-sign-ins-broken-by-october-windows-server-updates/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Microsoft fixes audio issues caused by September security updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-usb-audio-issues-caused-by-september-security-updates/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Microsoft Researchers Show AI Agents Can Be Backdoored by Editing Fewer Than 10 Neurons",
-      "url": "https://thehackernews.com/2026/11/microsoft-researchers-show-ai-agents.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "eBPF Rootkits: Why Underground Actors Are Taking Notice",
-      "url": "https://www.bleepingcomputer.com/news/security/ebpf-rootkits-why-underground-actors-are-taking-notice/",
-      "source": "BleepingComputer"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Détecter et bloquer toute instance AntiFox non autorisée dans le cloud, c’est empêcher la compromission massive des credentials AWS.",
-   "a_retenir": [
-    "Identifier et isoler immédiatement les machines AntiFox déployées sans approbation.",
-    "Révoquer sans délai les clés d’accès AWS volées et les remplacer par de nouveaux identifiants.",
-    "Surveiller les déplacements latéraux et les accès aux secrets de production après une fuite de credentials."
-   ],
-   "concept": {
-    "nom": "Hijacking d’instance cloud",
-    "explication": "Le hijacking d’instance cloud consiste à prendre le contrôle d’une machine virtuelle légitime hébergée dans un environnement cloud pour y exécuter des actions malveillantes. Imaginez qu’un voleur s’empare d’une voiture de location déjà en circulation : il peut alors se rendre où il veut sans que la société de location ne le sache. Dans le cas d’AntiFox, les attaquants détournent des instances auto‑gérées pour voler des identifiants AWS et se déplacer latéralement. Cette technique relève de la catégorie Credential Access et de la tactique Lateral Movement du framework MITRE ATT&CK, ainsi que du contrôle d’accès inadéquat décrit dans la catégorie Broken Access Control d’OWASP."
-   },
-   "quiz": [
-    {
-     "question": "Quel outil open‑source a été détourné pour infiltrer les environnements AWS ?",
-     "reponse": "AntiFox, la plateforme d’agentic penetration testing."
-    },
-    {
-     "question": "Quelle mesure immédiate doit être prise sur les clés AWS compromises ?",
-     "reponse": "Les révoquer immédiatement et en émettre de nouvelles."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-12/cyberveille-2026-11-12.mp3"
  }
 ]
