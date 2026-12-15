@@ -1,5 +1,149 @@
 [
  {
+  "date": "2026-12-15",
+  "title": "CyberVeille du 15/12/2026",
+  "guid": "cyberveille-2026-12-15",
+  "seconds": 766,
+  "bytes": 6132712,
+  "chapters": "chapters/2026-12-15.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "CVE-2026-142119 — ONLYOFFICE Workspace exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "source": "CISA KEV"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "CVE-2026-123903 — Broadcom VMware vCenter Server exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Réglementation et institutions",
+    "links": [
+     {
+      "title": "NIS2 et fuites de données : ce que change le texte",
+      "url": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
+      "source": "Zataz"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "source": "The Hacker News"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Corrigez immédiatement les vulnérabilités d’exécution de code à distance, surtout sur les services d’authentification exposés.",
+   "a_retenir": [
+    "ONLYOFFICE Workspace sous Linux/Mono doit être mis à jour ou désactivé les fonctions vulnérables.",
+    "VMware vCenter Server et Citrix NetScaler SVM exigent l’application rapide des correctifs pour bloquer l’accès non authentifié.",
+    "Les kits de phishing comme Hostile Harbor compromettent des milliers de comptes Microsoft 365 en quelques secondes, il faut réinitialiser les mots de passe immédiatement."
+   ],
+   "concept": {
+    "nom": "Manipulation du paramètre ViewState",
+    "explication": "La manipulation du ViewState consiste à altérer un champ caché qui conserve l’état d’une page web, permettant d’injecter du code malveillant. Imaginez un formulaire où l’on cache la réponse attendue ; si l’on modifie cette réponse, le serveur accepte une instruction différente. Dans l’alerte CISA, l’absence de vérification du ViewState sur ONLYOFFICE permet l’exécution de commandes à distance. Cette technique relève de la catégorie « Injection » du cadre OWASP."
+   },
+   "quiz": [
+    {
+     "question": "Quel produit Linux/Mono est concerné par la faille de ViewState ?",
+     "reponse": "ONLYOFFICE Workspace."
+    },
+    {
+     "question": "Quelle action immédiate doit être prise face à un kit de phishing qui prend le contrôle de comptes Microsoft 365 ?",
+     "reponse": "Réinitialiser les mots de passe des comptes compromis."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-15.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-15/cyberveille-2026-12-15.mp3"
+ },
+ {
   "date": "2026-12-14",
   "title": "CyberVeille du 14/12/2026",
   "guid": "cyberveille-2026-12-14",
@@ -1144,7 +1288,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-12-08.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-08/cyberveille-2026-12-08.mp3"
  },
  {
@@ -4165,174 +4309,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-15/cyberveille-2026-11-15.mp3"
- },
- {
-  "date": "2026-11-14",
-  "title": "CyberVeille du 14/11/2026",
-  "guid": "cyberveille-2026-11-14",
-  "seconds": 612,
-  "bytes": 4898809,
-  "chapters": "chapters/2026-11-14.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "CVE-2026-123039 — Check Point Multiple Products exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123039",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "Check Point warns of zero-day flaw exploited for root access",
-      "url": "https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Hackers Exploit PHP2Shell Flaws in Check Point Gateways to Deploy TSGA Backdoor and Wipe ESXi Files",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Check Point gateways hacked via PHP2Shell to deploy VMware ESXi wiper",
-      "url": "https://www.bleepingcomputer.com/news/security/check-point-gateways-hacked-via-php2shell-to-deploy-vmware-esxi-wiper/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "CVE-2026-114713 — UnrealIRCd UnrealIRCd exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114713",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug Enabling Authenticated RCE",
-      "url": "https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Trezor confirms crypto-stealing implants in three wallets, releases fix",
-      "url": "https://www.bleepingcomputer.com/news/cryptocurrency/trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Trezor Confirms Hidden Implants in CryptoBilis-Sold Wallets That Can Steal Recovery Phrases",
-      "url": "https://thehackernews.com/2026/11/trezor-confirms-hidden-hardware.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Microsoft confirms Windows activation failures after November updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-activation-failures-after-november-updates/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Microsoft says November security updates cause printing issues",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-november-security-updates-cause-printing-issues/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "FBI Says North Korean Hackers Stole Over $400 Million in Crypto Using Deepfake Video Calls",
-      "url": "https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Police arrest 354 suspects in dark web cybercrime crackdown",
-      "url": "https://www.bleepingcomputer.com/news/security/police-arrest-354-vendors-buyers-in-global-cybercrime-crackdown/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "German military drone operations disrupted by cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/german-military-drone-operations-disrupted-by-cyberattack/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Operation Endgame Takes Down Gootloader, CastleRAT and StealC Servers, Seizes 6.4M Stolen Logins",
-      "url": "https://thehackernews.com/2026/11/operation-endgame-takes-down-gootloader.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "SilentAir Hijacks Asian Telecom Networks to Intercept SMS 2FA Codes and Spy on Taiwanese Users",
-      "url": "https://thehackernews.com/2026/11/silentair-hijacks-asian-telecom.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "New Mior and Skyfall Attacks Let Rogue Cloud Hosts Steal Secrets From AMD SEV-SNP VMs",
-      "url": "https://thehackernews.com/2026/11/new-mior-and-skyfall-attacks-let-rogue.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Multiples vulnérabilités dans Apple HomeView Software (13 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1526/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans VMware Tanzu Greenplum (13 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1527/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans les produits Citrix (13 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1528/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans PostgreSQL (13 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1530/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "How one AI agent exposed five critical enterprise security gaps",
-      "url": "https://www.bleepingcomputer.com/news/security/how-one-ai-agent-exposed-five-critical-enterprise-security-gaps/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "When an AI Agent Goes Wrong, Can You Stop It?",
-      "url": "https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html",
-      "source": "The Hacker News"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Une mauvaise configuration de socket locale peut transformer une simple faille en accès root persistant, capable d’effacer des serveurs entiers.",
-   "a_retenir": [
-    "Les firewalls et serveurs de gestion Check Point sont touchés ; appliquer immédiatement les correctifs publiés.",
-    "UnrealIRCd permet l’injection de commandes serveur‑à‑serveur ; désactiver les modules inutiles et mettre à jour.",
-    "Le groupe SilentAir intercepte les SMS 2FA des opérateurs télécoms asiatiques ; surveiller les anomalies de vérification."
-   ],
-   "concept": {
-    "nom": "Escalade de privilèges via socket",
-    "explication": "Une socket Unix est un point de communication interne au système qui, s’il est mal protégé, permet à n’importe quel processus d’envoyer des commandes. Imaginez une porte de service laissée ouverte : n’importe qui peut entrer et donner des ordres. Dans le cas de Check Point, le démon DynamicCLI écoute sur une socket accessible à tous et tourne en root, offrant ainsi une escalade de privilèges. Cette technique correspond à la tactique « Escalade de privilèges » du framework MITRE ATT&CK et à la catégorie « Contrôle d’accès inadéquat » d’OWASP."
-   },
-   "quiz": [
-    {
-     "question": "Quel produit Check Point a été compromis à cause d’une socket mal configurée ?",
-     "reponse": "Le pare‑feu, le serveur de gestion multi‑domaines et les plateformes scalables."
-    },
-    {
-     "question": "Quelle technique utilise le groupe SilentAir pour espionner les communications ?",
-     "reponse": "L’interception des appels et des SMS de vérification à deux facteurs."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-14/cyberveille-2026-11-14.mp3"
  }
 ]

@@ -9,12 +9,54 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 14 Dec 2026 15:07:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 20:00:23 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 15/12/2026</title>
+      <guid isPermaLink="false">cyberveille-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 20:00:23 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-15/cyberveille-2026-12-15.mp3" length="6132712" type="audio/mpeg"/>
+      <itunes:duration>00:12:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-15.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Corrigez immédiatement les vulnérabilités d’exécution de code à distance, surtout sur les services d’authentification exposés.</p>
+<p>• ONLYOFFICE Workspace sous Linux/Mono doit être mis à jour ou désactivé les fonctions vulnérables.</p>
+<p>• VMware vCenter Server et Citrix NetScaler SVM exigent l’application rapide des correctifs pour bloquer l’accès non authentifié.</p>
+<p>• Les kits de phishing comme Hostile Harbor compromettent des milliers de comptes Microsoft 365 en quelques secondes, il faut réinitialiser les mots de passe immédiatement.</p>
+<h3>Le concept du jour</h3>
+<p>Manipulation du paramètre ViewState : La manipulation du ViewState consiste à altérer un champ caché qui conserve l’état d’une page web, permettant d’injecter du code malveillant. Imaginez un formulaire où l’on cache la réponse attendue ; si l’on modifie cette réponse, le serveur accepte une instruction différente. Dans l’alerte CISA, l’absence de vérification du ViewState sur ONLYOFFICE permet l’exécution de commandes à distance. Cette technique relève de la catégorie « Injection » du cadre OWASP.</p>
+<h3>Quiz</h3>
+<p>• Quel produit Linux/Mono est concerné par la faille de ViewState ? → ONLYOFFICE Workspace.</p>
+<p>• Quelle action immédiate doit être prise face à un kit de phishing qui prend le contrôle de comptes Microsoft 365 ? → Réinitialiser les mots de passe des comptes compromis.</p>
+<h3>À la une</h3>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142119">CVE-2026-142119 — ONLYOFFICE Workspace exploitée activement</a> — CISA KEV</p>
+<h3>Alertes et failles critiques</h3>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-123903">CVE-2026-123903 — Broadcom VMware vCenter Server exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html">Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html">Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/">Critical Python fastcore flaw unpatched 5 months after disclosure</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/">Microsoft pushes emergency hotpatch for Windows startup issues</a> — BleepingComputer</p>
+<h3>Incidents et fuites de données</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/">Barnes &amp; Noble discloses data breach exposing customer info</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/">Trend Micro discloses data breach after NemesIIS attacks</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/">Woolworths reports $180 million sales loss after cyberattacks</a> — BleepingComputer</p>
+<h3>Menaces et groupes d&#x27;attaquants</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/">Akira ransomware disrupted in global takedown of 300 servers, domains</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html">Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html">Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/">Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</a> — BleepingComputer</p>
+<h3>Réglementation et institutions</h3>
+<p>• <a href="https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/">NIS2 et fuites de données : ce que change le texte</a> — Zataz</p>
+<h3>En bref</h3>
+<p>• <a href="https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html">2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/citizen-developer-security-why-every.html">Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands</a> — The Hacker News</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 14/12/2026</title>
       <guid isPermaLink="false">cyberveille-2026-12-14</guid>
@@ -1228,53 +1270,6 @@
 <p>• Quelle action immédiate les utilisateurs de Cursor doivent‑ils faire après l’incident ? → Révoquer les autorisations de Claude Code et changer leurs mots de passe.</p>
 <h3>À la une</h3>
 <p>• <a href="https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/">Cursor confirms security breach led to malicious Claude Code extension</a> — BleepingComputer</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 14/11/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-11-14</guid>
-      <pubDate>Sat, 14 Nov 2026 07:18:27 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-14/cyberveille-2026-11-14.mp3" length="4898809" type="audio/mpeg"/>
-      <itunes:duration>00:10:12</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-11-14.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Une mauvaise configuration de socket locale peut transformer une simple faille en accès root persistant, capable d’effacer des serveurs entiers.</p>
-<p>• Les firewalls et serveurs de gestion Check Point sont touchés ; appliquer immédiatement les correctifs publiés.</p>
-<p>• UnrealIRCd permet l’injection de commandes serveur‑à‑serveur ; désactiver les modules inutiles et mettre à jour.</p>
-<p>• Le groupe SilentAir intercepte les SMS 2FA des opérateurs télécoms asiatiques ; surveiller les anomalies de vérification.</p>
-<h3>Le concept du jour</h3>
-<p>Escalade de privilèges via socket : Une socket Unix est un point de communication interne au système qui, s’il est mal protégé, permet à n’importe quel processus d’envoyer des commandes. Imaginez une porte de service laissée ouverte : n’importe qui peut entrer et donner des ordres. Dans le cas de Check Point, le démon DynamicCLI écoute sur une socket accessible à tous et tourne en root, offrant ainsi une escalade de privilèges. Cette technique correspond à la tactique « Escalade de privilèges » du framework MITRE ATT&amp;CK et à la catégorie « Contrôle d’accès inadéquat » d’OWASP.</p>
-<h3>Quiz</h3>
-<p>• Quel produit Check Point a été compromis à cause d’une socket mal configurée ? → Le pare‑feu, le serveur de gestion multi‑domaines et les plateformes scalables.</p>
-<p>• Quelle technique utilise le groupe SilentAir pour espionner les communications ? → L’interception des appels et des SMS de vérification à deux facteurs.</p>
-<h3>À la une</h3>
-<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-123039">CVE-2026-123039 — Check Point Multiple Products exploitée activement</a> — CISA KEV</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/check-point-patches-zero-day-that-lets-hackers-get-root-access/">Check Point warns of zero-day flaw exploited for root access</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html">Hackers Exploit PHP2Shell Flaws in Check Point Gateways to Deploy TSGA Backdoor and Wipe ESXi Files</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/check-point-gateways-hacked-via-php2shell-to-deploy-vmware-esxi-wiper/">Check Point gateways hacked via PHP2Shell to deploy VMware ESXi wiper</a> — BleepingComputer</p>
-<h3>Alertes et failles critiques</h3>
-<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-114713">CVE-2026-114713 — UnrealIRCd UnrealIRCd exploitée activement</a> — CISA KEV</p>
-<p>• <a href="https://thehackernews.com/2026/11/postgresql-patches-52-flaws-including.html">PostgreSQL Patches 52 Flaws, Including 22-Year-Old Bug Enabling Authenticated RCE</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/cryptocurrency/trezor-confirms-crypto-stealing-implants-in-three-wallets-releases-fix/">Trezor confirms crypto-stealing implants in three wallets, releases fix</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/trezor-confirms-hidden-hardware.html">Trezor Confirms Hidden Implants in CryptoBilis-Sold Wallets That Can Steal Recovery Phrases</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-activation-failures-after-november-updates/">Microsoft confirms Windows activation failures after November updates</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-says-november-security-updates-cause-printing-issues/">Microsoft says November security updates cause printing issues</a> — BleepingComputer</p>
-<h3>Incidents et fuites de données</h3>
-<p>• <a href="https://thehackernews.com/2026/11/fbi-says-north-korean-hackers-stole.html">FBI Says North Korean Hackers Stole Over $400 Million in Crypto Using Deepfake Video Calls</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/police-arrest-354-vendors-buyers-in-global-cybercrime-crackdown/">Police arrest 354 suspects in dark web cybercrime crackdown</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/german-military-drone-operations-disrupted-by-cyberattack/">German military drone operations disrupted by cyberattack</a> — BleepingComputer</p>
-<h3>Menaces et groupes d&#x27;attaquants</h3>
-<p>• <a href="https://thehackernews.com/2026/11/operation-endgame-takes-down-gootloader.html">Operation Endgame Takes Down Gootloader, CastleRAT and StealC Servers, Seizes 6.4M Stolen Logins</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/11/silentair-hijacks-asian-telecom.html">SilentAir Hijacks Asian Telecom Networks to Intercept SMS 2FA Codes and Spy on Taiwanese Users</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/11/new-mior-and-skyfall-attacks-let-rogue.html">New Mior and Skyfall Attacks Let Rogue Cloud Hosts Steal Secrets From AMD SEV-SNP VMs</a> — The Hacker News</p>
-<h3>En bref</h3>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1526/">Multiples vulnérabilités dans Apple HomeView Software (13 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1527/">Multiples vulnérabilités dans VMware Tanzu Greenplum (13 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1528/">Multiples vulnérabilités dans les produits Citrix (13 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1530/">Multiples vulnérabilités dans PostgreSQL (13 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/how-one-ai-agent-exposed-five-critical-enterprise-security-gaps/">How one AI agent exposed five critical enterprise security gaps</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html">When an AI Agent Goes Wrong, Can You Stop It?</a> — The Hacker News</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>
