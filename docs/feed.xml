@@ -9,12 +9,51 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 15 Dec 2026 20:00:23 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 12:02:20 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 16/12/2026</title>
+      <guid isPermaLink="false">cyberveille-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 12:02:20 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-16/cyberveille-2026-12-16.mp3" length="4379641" type="audio/mpeg"/>
+      <itunes:duration>00:09:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-16.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Mettre à jour immédiatement les bibliothèques tierces et les composants critiques dès qu’un correctif est publié, car une image ou un composant vulnérable peut compromettre tout l’environnement.</p>
+<p>• GitLab doit appliquer le correctif de la faille Image::ExifTool pour éviter l’exécution de code Perl via une image malveillante.</p>
+<p>• SAP NetWeaver ABAP nécessite l’installation du correctif pour bloquer l’accès non authentifié aux comptes privilégiés.</p>
+<p>• Les mises à jour de logiciels de chaîne d’approvisionnement, comme SerDia, doivent être vérifiées pour prévenir l’injection de malware.</p>
+<h3>Le concept du jour</h3>
+<p>wiper UEFI : Un wiper UEFI est un logiciel malveillant qui cible le firmware UEFI du disque, effaçant le tableau de partition et rendant le système impossible à démarrer, comme un saboteur qui détruit le moteur d’une voiture avant même que le conducteur ne puisse la démarrer. Dans l’épisode, le groupe iranien a déployé le wiper nommé RandReaper contre une entreprise de défense. Cette technique relève de la catégorie « Persistence » et « Impact » du framework MITRE ATT&amp;CK, sous la tactique « Modify Firmware ».</p>
+<h3>Quiz</h3>
+<p>• Quel composant de GitLab a été exploité via une image spécialement conçue ? → La bibliothèque Image::ExifTool.</p>
+<p>• Quel type de malware a été utilisé par le groupe iranien contre l’entreprise de défense ? → Un wiper UEFI nommé RandReaper.</p>
+<h3>À la une</h3>
+<p>• <a href="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html">GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images</a> — The Hacker News</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/">Vulnérabilité dans GitLab (15 décembre 2026)</a> — CERT-FR Avis</p>
+<h3>Alertes et failles critiques</h3>
+<p>• <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html">Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html">24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login</a> — The Hacker News</p>
+<h3>Incidents et fuites de données</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/">Hackers breach Redsys payment gateway, 500,000 credit cards exposed</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/">Insurance giant MetLife discloses breach of groups benefits portals</a> — BleepingComputer</p>
+<h3>Menaces et groupes d&#x27;attaquants</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/">AI-powered attack hijacked DEUTZ SerDia updates to push infostealer</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html">New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data</a> — The Hacker News</p>
+<h3>En bref</h3>
+<p>• <a href="https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html">CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/">CISA: Ransomware gangs now exploiting VMware auth bypass flaw</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/">Allstate blames service disruptions on AI-driven cyberattacks</a> — BleepingComputer</p>
+<p>• <a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">AI Attack Tools are Making Margin Calls on Tech Debt</a> — Krebs on Security</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/">Microsoft fixes Windows Hello issues caused by December updates</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/">Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</a> — BleepingComputer</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 15/12/2026</title>
       <guid isPermaLink="false">cyberveille-2026-12-15</guid>
@@ -1248,28 +1287,6 @@
 <p>• <a href="https://www.zataz.com/stripe-va-masquer-ses-cles-api-secretes-le-20-novembre/">Stripe va masquer ses clés API secrètes le 20 novembre</a> — Zataz</p>
 <p>• <a href="https://www.zataz.com/le-pirate-qui-audite-la-france/">Le pirate qui « audite » la France</a> — Zataz</p>
 <p>• <a href="https://www.zataz.com/entre-bievre-et-rhone-visee-par-une-revendication-cyber/">Entre Bièvre et Rhône visée par une revendication cyber</a> — Zataz</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 15/11/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-11-15</guid>
-      <pubDate>Sun, 15 Nov 2026 07:24:23 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-15/cyberveille-2026-11-15.mp3" length="2554814" type="audio/mpeg"/>
-      <itunes:duration>00:05:19</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-11-15.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Une extension malveillante dans un marketplace d’IA peut transformer un outil de productivité en porte dérobée, d’où l’importance de vérifier chaque plugin.</p>
-<p>• Les développeurs utilisant Cursor ont vu leurs dépôts GitHub compromis après l’installation de l’extension Claude Code.</p>
-<p>• L’intrusion a commencé par le vol d’identifiants chez le fournisseur d’infrastructure Fireworks AI.</p>
-<p>• Après détection, Cursor a retiré l’extension, réinitialisé les comptes et conseillé de révoquer les autorisations et de changer les mots de passe.</p>
-<h3>Le concept du jour</h3>
-<p>Injection de commandes : L’injection de commandes consiste à faire exécuter du code arbitraire par une application qui ne filtre pas correctement les entrées. Imaginez que l’on glisse une phrase cachée dans un formulaire, comme on insère une mauvaise note dans un examen, qui déclenche l’exécution d’une instruction système. Dans le cas de Claude Code, l’extension exécute du code à distance, ce qui correspond à une forme d’injection de commandes. Cette technique relève de la catégorie « Contrôle d’exécution » du framework MITRE ATT&amp;CK et du risque « Injection » d’OWASP.</p>
-<h3>Quiz</h3>
-<p>• Quel fournisseur d’infrastructure a été compromis pour obtenir les accès initiaux ? → Fireworks AI.</p>
-<p>• Quelle action immédiate les utilisateurs de Cursor doivent‑ils faire après l’incident ? → Révoquer les autorisations de Claude Code et changer leurs mots de passe.</p>
-<h3>À la une</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/">Cursor confirms security breach led to malicious Claude Code extension</a> — BleepingComputer</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>

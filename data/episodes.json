@@ -1,5 +1,136 @@
 [
  {
+  "date": "2026-12-16",
+  "title": "CyberVeille du 16/12/2026",
+  "guid": "cyberveille-2026-12-16",
+  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-16/cyberveille-2026-12-16.mp3",
+  "bytes": 4379641,
+  "seconds": 547,
+  "pub_date": "Wed, 16 Dec 2026 12:02:20 +0000",
+  "chapters_path": "chapters/2026-12-16.json",
+  "asset": "cyberveille-2026-12-16.mp3",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+      "source": "CERT-FR Avis"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security"
+     },
+     {
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+      "source": "BleepingComputer"
+     }
+    ]
+   }
+  ],
+  "memo": {
+   "fil_rouge": "Mettre à jour immédiatement les bibliothèques tierces et les composants critiques dès qu’un correctif est publié, car une image ou un composant vulnérable peut compromettre tout l’environnement.",
+   "a_retenir": [
+    "GitLab doit appliquer le correctif de la faille Image::ExifTool pour éviter l’exécution de code Perl via une image malveillante.",
+    "SAP NetWeaver ABAP nécessite l’installation du correctif pour bloquer l’accès non authentifié aux comptes privilégiés.",
+    "Les mises à jour de logiciels de chaîne d’approvisionnement, comme SerDia, doivent être vérifiées pour prévenir l’injection de malware."
+   ],
+   "concept": {
+    "nom": "wiper UEFI",
+    "explication": "Un wiper UEFI est un logiciel malveillant qui cible le firmware UEFI du disque, effaçant le tableau de partition et rendant le système impossible à démarrer, comme un saboteur qui détruit le moteur d’une voiture avant même que le conducteur ne puisse la démarrer. Dans l’épisode, le groupe iranien a déployé le wiper nommé RandReaper contre une entreprise de défense. Cette technique relève de la catégorie « Persistence » et « Impact » du framework MITRE ATT&CK, sous la tactique « Modify Firmware »."
+   },
+   "quiz": [
+    {
+     "question": "Quel composant de GitLab a été exploité via une image spécialement conçue ?",
+     "reponse": "La bibliothèque Image::ExifTool."
+    },
+    {
+     "question": "Quel type de malware a été utilisé par le groupe iranien contre l’entreprise de défense ?",
+     "reponse": "Un wiper UEFI nommé RandReaper."
+    }
+   ]
+  },
+  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Mettre à jour immédiatement les bibliothèques tierces et les composants critiques dès qu’un correctif est publié, car une image ou un composant vulnérable peut compromettre tout l’environnement.</p>\n<p>• GitLab doit appliquer le correctif de la faille Image::ExifTool pour éviter l’exécution de code Perl via une image malveillante.</p>\n<p>• SAP NetWeaver ABAP nécessite l’installation du correctif pour bloquer l’accès non authentifié aux comptes privilégiés.</p>\n<p>• Les mises à jour de logiciels de chaîne d’approvisionnement, comme SerDia, doivent être vérifiées pour prévenir l’injection de malware.</p>\n<h3>Le concept du jour</h3>\n<p>wiper UEFI : Un wiper UEFI est un logiciel malveillant qui cible le firmware UEFI du disque, effaçant le tableau de partition et rendant le système impossible à démarrer, comme un saboteur qui détruit le moteur d’une voiture avant même que le conducteur ne puisse la démarrer. Dans l’épisode, le groupe iranien a déployé le wiper nommé RandReaper contre une entreprise de défense. Cette technique relève de la catégorie « Persistence » et « Impact » du framework MITRE ATT&amp;CK, sous la tactique « Modify Firmware ».</p>\n<h3>Quiz</h3>\n<p>• Quel composant de GitLab a été exploité via une image spécialement conçue ? → La bibliothèque Image::ExifTool.</p>\n<p>• Quel type de malware a été utilisé par le groupe iranien contre l’entreprise de défense ? → Un wiper UEFI nommé RandReaper.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html\">GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images</a> — The Hacker News</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/\">Vulnérabilité dans GitLab (15 décembre 2026)</a> — CERT-FR Avis</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html\">Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html\">24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/\">Hackers breach Redsys payment gateway, 500,000 credit cards exposed</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/\">Insurance giant MetLife discloses breach of groups benefits portals</a> — BleepingComputer</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/\">AI-powered attack hijacked DEUTZ SerDia updates to push infostealer</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html\">New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data</a> — The Hacker News</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html\">CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/\">CISA: Ransomware gangs now exploiting VMware auth bypass flaw</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/\">Allstate blames service disruptions on AI-driven cyberattacks</a> — BleepingComputer</p>\n<p>• <a href=\"https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/\">AI Attack Tools are Making Margin Calls on Tech Debt</a> — Krebs on Security</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/\">Microsoft fixes Windows Hello issues caused by December updates</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/\">Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
+ },
+ {
   "date": "2026-12-15",
   "title": "CyberVeille du 15/12/2026",
   "guid": "cyberveille-2026-12-15",
@@ -4323,51 +4454,5 @@
    ]
   },
   "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Intégrer le consentement explicite dès la conception évite amendes colossales et atteintes à la réputation.</p>\n<p>• Meta a été sanctionné pour une fonction Android qui proposait des médias privés sans consentement explicite.</p>\n<p>• TSMC a vu des données personnelles d’employés mises en vente sur le dark web, montrant la vulnérabilité même des géants des semi‑conducteurs.</p>\n<p>• Le FBI a alerté sur l’outil IA ARTEX détourné pour automatiser des attaques, compromettant la chaîne d’approvisionnement ConnectWise.</p>\n<h3>Le concept du jour</h3>\n<p>Fuite de clé d’accès (Key leakage) : Une fuite de clé d’accès se produit lorsqu’une clé d’authentification est exposée ou volée, permettant à un attaquant d’accéder à des services légitimes. Imaginez perdre la clé de votre boîte aux lettres ; quiconque la trouve peut déposer ou lire votre courrier. Dans l’épisode, la clé d’accès de Fireworks AI a été volée et utilisée pour injecter du code malveillant dans l’extension Claude. Cette technique relève de la tactique Credential Access du framework MITRE ATT&amp;CK.</p>\n<h3>Quiz</h3>\n<p>• Quel géant du numérique a été condamné pour avoir proposé des médias privés sans consentement ? → Meta.</p>\n<p>• Quel outil d’intrusion alimenté par l’IA a été détourné pour automatiser des cyberattaques mondiales ? → ARTEX.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html\">Italy Fines Meta €805 Million Over Facebook&#x27;s Android Gallery Access Without Explicit Consent</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/\">TSMC employee data breach linked to cloud provider</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.zataz.com/cyberattaque-maileva-22-millions-de-personnes-touchees/\">Cyberattaque Maileva, 22 millions de personnes touchées</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/metaux-precieux-et-donnees-clients-mises-en-vente/\">Métaux précieux et données clients mises en vente</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/techfive-cite-dans-une-annonce-de-vente-de-donnees/\">Techfive cité dans une annonce de vente de données</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/areas-assurances-vise-par-une-vente-de-donnees/\">Aréas Assurances visée par une vente de données</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/opsysweb-une-fuite-presumee-de-43-millions-de-commandes/\">Opsysweb, une fuite présumée de 4,3 millions de commandes</a> — Zataz</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html\">Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/\">FBI warns ARTEX AI hacking tool is powering global cyberattacks</a> — BleepingComputer</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.zataz.com/stripe-va-masquer-ses-cles-api-secretes-le-20-novembre/\">Stripe va masquer ses clés API secrètes le 20 novembre</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/le-pirate-qui-audite-la-france/\">Le pirate qui « audite » la France</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/entre-bievre-et-rhone-visee-par-une-revendication-cyber/\">Entre Bièvre et Rhône visée par une revendication cyber</a> — Zataz</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
- },
- {
-  "date": "2026-11-15",
-  "title": "CyberVeille du 15/11/2026",
-  "guid": "cyberveille-2026-11-15",
-  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-15/cyberveille-2026-11-15.mp3",
-  "bytes": 2554814,
-  "seconds": 319,
-  "pub_date": "Sun, 15 Nov 2026 07:24:23 +0000",
-  "chapters_path": "chapters/2026-11-15.json",
-  "asset": "cyberveille-2026-11-15.mp3",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "Cursor confirms security breach led to malicious Claude Code extension",
-      "url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-      "source": "BleepingComputer"
-     }
-    ]
-   }
-  ],
-  "memo": {
-   "fil_rouge": "Une extension malveillante dans un marketplace d’IA peut transformer un outil de productivité en porte dérobée, d’où l’importance de vérifier chaque plugin.",
-   "a_retenir": [
-    "Les développeurs utilisant Cursor ont vu leurs dépôts GitHub compromis après l’installation de l’extension Claude Code.",
-    "L’intrusion a commencé par le vol d’identifiants chez le fournisseur d’infrastructure Fireworks AI.",
-    "Après détection, Cursor a retiré l’extension, réinitialisé les comptes et conseillé de révoquer les autorisations et de changer les mots de passe."
-   ],
-   "concept": {
-    "nom": "Injection de commandes",
-    "explication": "L’injection de commandes consiste à faire exécuter du code arbitraire par une application qui ne filtre pas correctement les entrées. Imaginez que l’on glisse une phrase cachée dans un formulaire, comme on insère une mauvaise note dans un examen, qui déclenche l’exécution d’une instruction système. Dans le cas de Claude Code, l’extension exécute du code à distance, ce qui correspond à une forme d’injection de commandes. Cette technique relève de la catégorie « Contrôle d’exécution » du framework MITRE ATT&CK et du risque « Injection » d’OWASP."
-   },
-   "quiz": [
-    {
-     "question": "Quel fournisseur d’infrastructure a été compromis pour obtenir les accès initiaux ?",
-     "reponse": "Fireworks AI."
-    },
-    {
-     "question": "Quelle action immédiate les utilisateurs de Cursor doivent‑ils faire après l’incident ?",
-     "reponse": "Révoquer les autorisations de Claude Code et changer leurs mots de passe."
-    }
-   ]
-  },
-  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Une extension malveillante dans un marketplace d’IA peut transformer un outil de productivité en porte dérobée, d’où l’importance de vérifier chaque plugin.</p>\n<p>• Les développeurs utilisant Cursor ont vu leurs dépôts GitHub compromis après l’installation de l’extension Claude Code.</p>\n<p>• L’intrusion a commencé par le vol d’identifiants chez le fournisseur d’infrastructure Fireworks AI.</p>\n<p>• Après détection, Cursor a retiré l’extension, réinitialisé les comptes et conseillé de révoquer les autorisations et de changer les mots de passe.</p>\n<h3>Le concept du jour</h3>\n<p>Injection de commandes : L’injection de commandes consiste à faire exécuter du code arbitraire par une application qui ne filtre pas correctement les entrées. Imaginez que l’on glisse une phrase cachée dans un formulaire, comme on insère une mauvaise note dans un examen, qui déclenche l’exécution d’une instruction système. Dans le cas de Claude Code, l’extension exécute du code à distance, ce qui correspond à une forme d’injection de commandes. Cette technique relève de la catégorie « Contrôle d’exécution » du framework MITRE ATT&amp;CK et du risque « Injection » d’OWASP.</p>\n<h3>Quiz</h3>\n<p>• Quel fournisseur d’infrastructure a été compromis pour obtenir les accès initiaux ? → Fireworks AI.</p>\n<p>• Quelle action immédiate les utilisateurs de Cursor doivent‑ils faire après l’incident ? → Révoquer les autorisations de Claude Code et changer leurs mots de passe.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/\">Cursor confirms security breach led to malicious Claude Code extension</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
  }
 ]
