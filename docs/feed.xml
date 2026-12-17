@@ -9,12 +9,55 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 16 Dec 2026 12:02:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:51:38 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 17/12/2026</title>
+      <guid isPermaLink="false">cyberveille-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 06:51:38 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-17/cyberveille-2026-12-17.mp3" length="4696057" type="audio/mpeg"/>
+      <itunes:duration>00:09:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-17.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Un pare‑feu VPN exposé peut devenir la porte d’entrée totale d’un réseau ; le patch doit être appliqué immédiatement.</p>
+<p>• Les firewalls Cisco ASA/FTD avec VPN activé sont ciblés ; désactivez le VPN ou appliquez le correctif dès que possible.</p>
+<p>• FortiWeb souffre d’une traversée de chemin GUI qui crée des comptes admin backdoor ; bloquez l’accès non authentifié et revoyez les privilèges.</p>
+<p>• Le cheval de Troie Rust Pendlock ne s’installe que sur des hôtes pré‑approuvés, rendant la détection difficile ; surveillez les comportements d’attente « pending ».</p>
+<h3>Le concept du jour</h3>
+<p>Escalade kTLS : Le défaut Dirty Wrap touche le module kTLS du noyau Linux, permettant à un utilisateur non privilégié d’obtenir les droits root. Imaginez un cadenas de salle serveur dont la clé se trouve accidentellement dans la poche d’un visiteur ; il peut alors ouvrir toutes les portes. Cette faille est exploitée pour s’échapper d’un conteneur Docker vers l’hôte, compromettant l’isolation. Elle correspond à la technique d’escalade de privilèges dans le cadre MITRE ATT&amp;CK, catégorie « Privilege Escalation ».</p>
+<h3>Quiz</h3>
+<p>• Quel produit Cisco est concerné par la vulnérabilité VPN qui permet l’exécution de code root ? → Les pare‑feux Secure Firewall ASA et FTD.</p>
+<p>• Quel type d’attaque permet à FortiWeb de créer des comptes administrateur sans authentification ? → Une traversée de chemin (Path Traversal) dans l’interface GUI.</p>
+<h3>À la une</h3>
+<p>• <a href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html">Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/">Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks</a> — BleepingComputer</p>
+<h3>Alertes et failles critiques</h3>
+<p>• <a href="https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html">Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/">Hackers exploit critical FortiWeb flaw to create rogue admin accounts</a> — BleepingComputer</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/">Compromission de l&#x27;environnement de développement Redis (16 décembre 2026)</a> — CERT-FR Avis</p>
+<h3>Incidents et fuites de données</h3>
+<p>• <a href="https://thehackernews.com/2026/12/hackers-breach-julia-programming.html">Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/">US Justice Department confirms cyberattack amid AI hacking wave</a> — BleepingComputer</p>
+<h3>Menaces et groupes d&#x27;attaquants</h3>
+<p>• <a href="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html">New Linux &#x27;Dirty Wrap&#x27; Exploit Lets Unprivileged Users Gain Root Across Major Distributions</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html">New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection</a> — The Hacker News</p>
+<h3>En bref</h3>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2022-32793">CVE-2022-32793 — Apple Multiple Products exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2024-3157">CVE-2024-3157 — Google Chromium exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-120017">CVE-2026-120017 — SAP NetWeaver AS ABAP and ABAP Platform exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-29927">CVE-2025-29927 — Vercel Next.js exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/">Hostelworld data breach exposes guest bookings, contact details</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/">Luxury watchmaker OMEGA discloses data breach impacting customers</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html">Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/">Resy dining reservation service taken offline after security incident</a> — BleepingComputer</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/">Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)</a> — CERT-FR Avis</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 16/12/2026</title>
       <guid isPermaLink="false">cyberveille-2026-12-16</guid>
@@ -1251,42 +1294,6 @@
 <p>• <a href="https://www.bleepingcomputer.com/news/artificial-intelligence/anthropics-claude-fable-52-blocks-fewer-security-tasks-while-mythos-gets-better-at-finding-bugs/">Anthropic’s Claude Fable 5.2 blocks fewer security tasks, while Mythos gets better at finding bugs</a> — BleepingComputer</p>
 <p>• <a href="https://www.bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon/">Google warns that fully-automated AI attacks are coming soon</a> — BleepingComputer</p>
 <p>• <a href="https://www.zataz.com/rassemblement-national-une-seconde-fuite-de-donnees/">Rassemblement National : une seconde fuite de données ?</a> — Zataz</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 16/11/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-11-16</guid>
-      <pubDate>Mon, 16 Nov 2026 07:32:13 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-16/cyberveille-2026-11-16.mp3" length="3316653" type="audio/mpeg"/>
-      <itunes:duration>00:06:54</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-11-16.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Intégrer le consentement explicite dès la conception évite amendes colossales et atteintes à la réputation.</p>
-<p>• Meta a été sanctionné pour une fonction Android qui proposait des médias privés sans consentement explicite.</p>
-<p>• TSMC a vu des données personnelles d’employés mises en vente sur le dark web, montrant la vulnérabilité même des géants des semi‑conducteurs.</p>
-<p>• Le FBI a alerté sur l’outil IA ARTEX détourné pour automatiser des attaques, compromettant la chaîne d’approvisionnement ConnectWise.</p>
-<h3>Le concept du jour</h3>
-<p>Fuite de clé d’accès (Key leakage) : Une fuite de clé d’accès se produit lorsqu’une clé d’authentification est exposée ou volée, permettant à un attaquant d’accéder à des services légitimes. Imaginez perdre la clé de votre boîte aux lettres ; quiconque la trouve peut déposer ou lire votre courrier. Dans l’épisode, la clé d’accès de Fireworks AI a été volée et utilisée pour injecter du code malveillant dans l’extension Claude. Cette technique relève de la tactique Credential Access du framework MITRE ATT&amp;CK.</p>
-<h3>Quiz</h3>
-<p>• Quel géant du numérique a été condamné pour avoir proposé des médias privés sans consentement ? → Meta.</p>
-<p>• Quel outil d’intrusion alimenté par l’IA a été détourné pour automatiser des cyberattaques mondiales ? → ARTEX.</p>
-<h3>À la une</h3>
-<p>• <a href="https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html">Italy Fines Meta €805 Million Over Facebook&#x27;s Android Gallery Access Without Explicit Consent</a> — The Hacker News</p>
-<h3>Incidents et fuites de données</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/">TSMC employee data breach linked to cloud provider</a> — BleepingComputer</p>
-<p>• <a href="https://www.zataz.com/cyberattaque-maileva-22-millions-de-personnes-touchees/">Cyberattaque Maileva, 22 millions de personnes touchées</a> — Zataz</p>
-<p>• <a href="https://www.zataz.com/metaux-precieux-et-donnees-clients-mises-en-vente/">Métaux précieux et données clients mises en vente</a> — Zataz</p>
-<p>• <a href="https://www.zataz.com/techfive-cite-dans-une-annonce-de-vente-de-donnees/">Techfive cité dans une annonce de vente de données</a> — Zataz</p>
-<p>• <a href="https://www.zataz.com/areas-assurances-vise-par-une-vente-de-donnees/">Aréas Assurances visée par une vente de données</a> — Zataz</p>
-<p>• <a href="https://www.zataz.com/opsysweb-une-fuite-presumee-de-43-millions-de-commandes/">Opsysweb, une fuite présumée de 4,3 millions de commandes</a> — Zataz</p>
-<h3>Menaces et groupes d&#x27;attaquants</h3>
-<p>• <a href="https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html">Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/">FBI warns ARTEX AI hacking tool is powering global cyberattacks</a> — BleepingComputer</p>
-<h3>En bref</h3>
-<p>• <a href="https://www.zataz.com/stripe-va-masquer-ses-cles-api-secretes-le-20-novembre/">Stripe va masquer ses clés API secrètes le 20 novembre</a> — Zataz</p>
-<p>• <a href="https://www.zataz.com/le-pirate-qui-audite-la-france/">Le pirate qui « audite » la France</a> — Zataz</p>
-<p>• <a href="https://www.zataz.com/entre-bievre-et-rhone-visee-par-une-revendication-cyber/">Entre Bièvre et Rhône visée par une revendication cyber</a> — Zataz</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>
