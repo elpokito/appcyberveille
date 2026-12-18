@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 31.6,
+   "title": "Rappel"
+  },
+  {
+   "startTime": 96.97,
+   "title": "À la une"
+  },
+  {
+   "startTime": 199.09,
+   "title": "Alertes et failles critiques"
+  },
+  {
+   "startTime": 551.28,
+   "title": "En bref"
+  },
+  {
+   "startTime": 567.82,
+   "title": "Le concept du jour"
+  },
+  {
+   "startTime": 611.08,
+   "title": "À retenir"
+  },
+  {
+   "startTime": 646.48,
+   "title": "Conclusion"
+  }
+ ]
+}

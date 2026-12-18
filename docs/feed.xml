@@ -9,12 +9,49 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:51:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:07:23 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 18/12/2026</title>
+      <guid isPermaLink="false">cyberveille-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 06:07:23 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-18/cyberveille-2026-12-18.mp3" length="5312139" type="audio/mpeg"/>
+      <itunes:duration>00:11:04</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-18.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Appliquez immédiatement les correctifs ; un composant API non authentifié expose les données sensibles de millions de sites Drupal.</p>
+<p>• Les sites Drupal exposant JSON:API doivent être mis à jour ou désactiver le module pour bloquer l’accès non autorisé.</p>
+<p>• Les appliances Barracuda Email Security Gateway requièrent le correctif qui bloque l’exécution de commandes système depuis l’interface web.</p>
+<p>• Les serveurs Windows IIS doivent installer le correctif HTTP.sys pour éliminer la vulnérabilité IIS2Bleed qui permet l’exécution de code privilégié.</p>
+<h3>Le concept du jour</h3>
+<p>Remote Code Execution : La Remote Code Execution (RCE) est la capacité pour un attaquant d’exécuter du code arbitraire sur un système cible, comme s’il était un utilisateur légitime. Imaginez pouvoir pousser un script malveillant dans une porte dérobée d’une application web et faire tourner ce script sur le serveur ; c’est exactement ce que permettent les RCE. Dans l’épisode, la faille de Barracuda et celle d’IIS2Bleed sont des exemples de RCE, car elles donnent un accès système complet sans authentification. Cette technique correspond à la tactique « Exécution » du framework MITRE ATT&amp;CK et à la catégorie « Remote Code Execution » du Top 10 OWASP.</p>
+<h3>À la une</h3>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154269">CVE-2026-154269 — Drupal Core exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/">Vulnérabilité dans Drupal (17 décembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html">Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data</a> — The Hacker News</p>
+<h3>Alertes et failles critiques</h3>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-151754">CVE-2026-151754 — Barracuda Networks Email Security Gateway (ESG) exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html">Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/">Microsoft: Windows IIS2Bleed flaw now exploited in attacks</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html">Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html">Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/">Hackers now exploit max-severity SAP NetWeaver flaw in attacks</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html">PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/">PHP fixes two critical RCE flaws in Apache mod_php</a> — BleepingComputer</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133146">CVE-2026-133146 — Ping Identity PingAM exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html">Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html">SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/">New GhostBroker Android malware uses 133 exploits to root devices</a> — BleepingComputer</p>
+<h3>En bref</h3>
+<p>• <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/">Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)</a> — CERT-FR Alertes</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/">Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)</a> — CERT-FR Avis</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 17/12/2026</title>
       <guid isPermaLink="false">cyberveille-2026-12-17</guid>
@@ -1243,57 +1280,6 @@
 <p>• <a href="https://www.bleepingcomputer.com/news/apple/apple-reports-outages-affecting-icloud-mail-applecare-and-more/">Apple reports outages affecting iCloud Mail, AppleCare and more</a> — BleepingComputer</p>
 <p>• <a href="https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/">Court clears brothers of $25 million Ethereum crypto heist charges</a> — BleepingComputer</p>
 <p>• <a href="https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html">Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap</a> — The Hacker News</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 17/11/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-11-17</guid>
-      <pubDate>Tue, 17 Nov 2026 08:48:38 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-17/cyberveille-2026-11-17.mp3" length="5868328" type="audio/mpeg"/>
-      <itunes:duration>00:12:13</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-11-17.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Appliquez immédiatement les correctifs du noyau Linux ; un serveur non patché peut être mis hors service par un simple paquet TCP.</p>
-<p>• Les administrateurs Linux doivent vérifier que le noyau installé intègre le correctif NoisyTCP.</p>
-<p>• Les services web (Nginx, Apache) et SSH avec configuration par défaut sont les cibles principales de l’exploitation.</p>
-<p>• Dès la disponibilité d’une mise à jour de distribution, déployez‑la rapidement pour éviter un arrêt de service.</p>
-<h3>Le concept du jour</h3>
-<p>Denial of Service TCP : Cette technique consiste à envoyer un segment TCP spécialement construit pour déclencher un bug du noyau, provoquant le plantage du processus ciblé. Imaginez un mauvais morceau de puzzle qui fait s’effondrer toute la structure lorsqu’on l’insère. Dans le cas de NoisyTCP, le paquet fait crasher Nginx, Apache ou le service SSH, interrompant l’accès. Elle correspond à la tactique « Impact – Service Stop » du framework MITRE ATT&amp;CK, et relève de la catégorie « Denial of Service » du top 10 OWASP.</p>
-<h3>Quiz</h3>
-<p>• Quel type de service est le plus souvent interrompu par NoisyTCP ? → Les serveurs web Nginx, Apache et le service SSH.</p>
-<p>• Quelle action immédiate doit prendre un administrateur face à cette faille ? → Vérifier le noyau et appliquer le correctif fourni par la distribution.</p>
-<h3>À la une</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/">New NoisyTCP vulnerability lets attackers crash Linux servers</a> — BleepingComputer</p>
-<h3>Alertes et failles critiques</h3>
-<p>• <a href="https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html">Six Unpatched Danfoss Refrigeration Controller Flaws Could Allow Remote Takeover Without Login</a> — The Hacker News</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1540/">Multiples vulnérabilités dans Kerberos (16 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1541/">Vulnérabilité dans Git (16 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1542/">Multiples vulnérabilités dans les produits Trend Micro (16 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1545/">Vulnérabilité dans Citrix App Layering (16 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-60-days/">Microsoft: Windows Server 2016 reaches end of support in 60 days</a> — BleepingComputer</p>
-<h3>Incidents et fuites de données</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/fandango-says-hackers-stole-payment-card-details-from-checkout-pages/">Fandango says hackers stole payment card details from checkout pages</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/">Barracuda links cloud breach to ARTEX AI-powered cyberattack</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/">Uber notifies drivers of data breach affecting nearly 150,000 people</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident/">Australian retail giant Coles investigates cybersecurity incident</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html">Hijacked Optimizely Scripts Served Card Skimmer and iOS Exploit Kits to CNN, BBC and Zoom Visitors</a> — The Hacker News</p>
-<p>• <a href="https://www.zataz.com/expedia-un-pirate-revendique-un-vol-massif-de-donnees/">Expedia : un pirate revendique un vol massif de données</a> — Zataz</p>
-<p>• <a href="https://www.zataz.com/maersk-un-pirate-reclame-5-millions-de-dollars/">Maersk : un pirate réclame 5 millions de dollars</a> — Zataz</p>
-<h3>Menaces et groupes d&#x27;attaquants</h3>
-<p>• <a href="https://thehackernews.com/2026/11/bo-team-exploits-log4shell-in-vmware.html">BO Team Exploits Log4Shell in VMware vCenter, Compromises Russian Firm&#x27;s Code-Signing Server</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html">Retadup Worm Resurfaces 7 Years After Takedown to Spread CoffeeLoader Malware</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html">Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/">Ransomware affiliate suspect extradited to US, faces 27 years in prison</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html">N-able Patches 17 N-central Flaws as Attackers Exploit Earlier Bugs to Deploy Crypto Miners</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html">ConnectWise Warns ScreenConnect Attacks Continue as SCKit Targets Unpatched Systems</a> — The Hacker News</p>
-<h3>Réglementation et institutions</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/">California sues OpenAI over AI agents escaping sandboxes, hacking firms</a> — BleepingComputer</p>
-<h3>En bref</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/google-project-zero-cuts-bug-disclosure-deadline-to-30-days-amid-ai-threats/">Google Project Zero cuts bug disclosures to 30 days amid AI threats</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/artificial-intelligence/anthropics-claude-fable-52-blocks-fewer-security-tasks-while-mythos-gets-better-at-finding-bugs/">Anthropic’s Claude Fable 5.2 blocks fewer security tasks, while Mythos gets better at finding bugs</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/google-warns-that-fully-automated-ai-attacks-are-coming-soon/">Google warns that fully-automated AI attacks are coming soon</a> — BleepingComputer</p>
-<p>• <a href="https://www.zataz.com/rassemblement-national-une-seconde-fuite-de-donnees/">Rassemblement National : une seconde fuite de données ?</a> — Zataz</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>
