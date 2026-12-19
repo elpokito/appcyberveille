@@ -1,5 +1,156 @@
 [
  {
+  "date": "2026-12-19",
+  "title": "CyberVeille du 19/12/2026",
+  "guid": "cyberveille-2026-12-19",
+  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-19/cyberveille-2026-12-19.mp3",
+  "bytes": 5643193,
+  "seconds": 705,
+  "pub_date": "Sat, 19 Dec 2026 05:54:47 +0000",
+  "chapters_path": "chapters/2026-12-19.json",
+  "asset": "cyberveille-2026-12-19.mp3",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "CVE-2026-152070 — Acronis Acronis Backup exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "CVE-2026-146888 — Mitel MiCollab exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+      "source": "CERT-FR Alertes"
+     },
+     {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "source": "The Hacker News"
+     }
+    ]
+   }
+  ],
+  "memo": {
+   "fil_rouge": "Appliquez sans délai les correctifs des composants critiques, car une faille de privilèges élevés peut transformer un simple compte en contrôle total du serveur.",
+   "a_retenir": [
+    "Une escalade de privilèges dans le plugin Acronis Backup cPanel/WHM permet à un compte limité de prendre le contrôle complet du serveur – mettez à jour vers la version 1.9.3.1039.",
+    "La faille d’injection de commandes OS dans Mitel MiCollab autorise un attaquant non authentifié à exécuter du code système – déployez le script de durcissement fourni.",
+    "Un contournement d’authentification de l’API REST dans SonicWall Secure Mobile Access 1000 ouvre l’accès distant à l’administration – surveillez les mises à jour et restreignez l’accès réseau."
+   ],
+   "concept": {
+    "nom": "Injection de commandes OS",
+    "explication": "L’injection de commandes OS consiste à insérer des instructions système dans une entrée non filtrée, permettant à l’attaquant d’exécuter du code sur le serveur. Imaginez un formulaire où l’on peut écrire « ; rm -rf / » qui serait directement interprété par le système. Dans l’épisode, la vulnérabilité de Mitel MiCollab exploite exactement ce mécanisme pour lancer des commandes arbitraires. Cette technique correspond à la tactique « Exécution de code » du framework MITRE ATT&CK et à la catégorie « Injection » d’OWASP."
+   },
+   "quiz": [
+    {
+     "question": "Quel correctif doit être appliqué immédiatement pour le plugin de sauvegarde cPanel/WHM ?",
+     "reponse": "La version 1.9.3.1039 d’Acronis Backup."
+    },
+    {
+     "question": "Quelle technique d’attaque permet à un attaquant non authentifié de contrôler le système via Mitel MiCollab ?",
+     "reponse": "L’injection de commandes OS."
+    }
+   ]
+  },
+  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Appliquez sans délai les correctifs des composants critiques, car une faille de privilèges élevés peut transformer un simple compte en contrôle total du serveur.</p>\n<p>• Une escalade de privilèges dans le plugin Acronis Backup cPanel/WHM permet à un compte limité de prendre le contrôle complet du serveur – mettez à jour vers la version 1.9.3.1039.</p>\n<p>• La faille d’injection de commandes OS dans Mitel MiCollab autorise un attaquant non authentifié à exécuter du code système – déployez le script de durcissement fourni.</p>\n<p>• Un contournement d’authentification de l’API REST dans SonicWall Secure Mobile Access 1000 ouvre l’accès distant à l’administration – surveillez les mises à jour et restreignez l’accès réseau.</p>\n<h3>Le concept du jour</h3>\n<p>Injection de commandes OS : L’injection de commandes OS consiste à insérer des instructions système dans une entrée non filtrée, permettant à l’attaquant d’exécuter du code sur le serveur. Imaginez un formulaire où l’on peut écrire « ; rm -rf / » qui serait directement interprété par le système. Dans l’épisode, la vulnérabilité de Mitel MiCollab exploite exactement ce mécanisme pour lancer des commandes arbitraires. Cette technique correspond à la tactique « Exécution de code » du framework MITRE ATT&amp;CK et à la catégorie « Injection » d’OWASP.</p>\n<h3>Quiz</h3>\n<p>• Quel correctif doit être appliqué immédiatement pour le plugin de sauvegarde cPanel/WHM ? → La version 1.9.3.1039 d’Acronis Backup.</p>\n<p>• Quelle technique d’attaque permet à un attaquant non authentifié de contrôler le système via Mitel MiCollab ? → L’injection de commandes OS.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-152070\">CVE-2026-152070 — Acronis Acronis Backup exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html\">Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks</a> — The Hacker News</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-146888\">CVE-2026-146888 — Mitel MiCollab exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html\">Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html\">Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</a> — The Hacker News</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/\">Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)</a> — CERT-FR Alertes</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html\">Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html\">1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/\">1Password links November security breach to fake job interview</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/\">Polish energy giants hit by cyberattacks disrupting gas station sales</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/\">Deloitte data breach exposed info of nearly 390,000 employees</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/\">Quest Diagnostics breach exposes health data of 2.45 million patients</a> — BleepingComputer</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html\">New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html\">Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors</a> — The Hacker News</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/\">FreshBooks takes accounting platform offline after security threat</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/\">Chatbots Are Your Frontline and Your Biggest Risk</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html\">How to Prove Your AI Guardrails Stop Real Attacks</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html\">CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal</a> — The Hacker News</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
+ },
+ {
   "date": "2026-12-18",
   "title": "CyberVeille du 18/12/2026",
   "guid": "cyberveille-2026-12-18",
@@ -4234,196 +4385,5 @@
    ]
   },
   "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Appliquez les correctifs dès qu’une faille d’exécution de code à distance est annoncée, sinon le serveur devient la porte d’entrée d’un ransomware.</p>\n<p>• Les administrateurs de NAS Synology doivent mettre à jour le plugin BSM pour bloquer l’injection de code.</p>\n<p>• Les développeurs de BerriAI LiteLLM doivent restreindre l’accès à l’URI /guardrails/testcustomcode et désactiver la réécriture de bytecode.</p>\n<p>• Les équipes IT qui utilisent Apache Axis doivent migrer ou appliquer le correctif qui empêche le chargement de classes via un message SOAP malformé.</p>\n<h3>Le concept du jour</h3>\n<p>Injection de bytecode : L’injection de bytecode consiste à introduire ou modifier du code intermédiaire (bytecode) afin qu’il soit exécuté par la machine virtuelle. Imaginez qu’un livreur ajoute une page supplémentaire à un manuel d’instructions, modifiant ainsi le comportement du dispositif. Dans le cas de LiteLLM, l’attaquant réécrit le bytecode via une URL non protégée, ce qui conduit à l’exécution de code arbitraire. Cette technique relève de la tactique MITRE ATT&amp;CK « Execution » et correspond à la catégorie OWASP « Injection ».</p>\n<h3>Quiz</h3>\n<p>• Quel produit Synology présente la faille d’encodage dans le plugin BSM ? → Le gestionnaire de disques DiskStation (DSM).</p>\n<p>• Quelle URL de LiteLLM permettait la réécriture de bytecode non autorisée ? → /guardrails/testcustomcode.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2024-10441\">CVE-2024-10441 — Synology DiskStation Manager (DSM) exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-40217\">CVE-2026-40217 — BerriAI LiteLLM exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-90817\">CVE-2026-90817 — Vanderbilt University Research Electronic Data Capture (REDCap) exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-90436\">CVE-2026-90436 — Apache Axis exploitée activement</a> — CISA KEV</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/\">Apache warns of Roller RCE vulnerability exploited in attacks</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html\">Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html\">F5 Warns 6 Critical BIG-IP Flaws Can Crash Traffic in Specific Setups, May Allow RCE</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html\">PHP Warns of Critical Security Flaws Affecting All Supported Versions, Fixes Coming November 19</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html\">10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html\">New Attack Bypasses TPM Lockout to Crack Windows Hello and BitLocker PINs in Days, Not Years</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/data-breach-impacts-40-irish-credit-unions-in-reported-it-provider-hack/\">Data breach impacts 40 Irish credit unions in reported IT provider hack</a> — BleepingComputer</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/\">Ukraine, FBI arrest ransomware gang members tied to $40M in ransoms</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html\">New EggStreme Malware Variant Goes Silent to Evade Security Tools in Government Attacks</a> — The Hacker News</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/\">Vulnérabilité dans Oracle Java SE (18 novembre 2026)</a> — CERT-FR Alertes</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/\">Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)</a> — CERT-FR Alertes</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1556/\">Multiples vulnérabilités dans les produits Tenable (18 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1558/\">Vulnérabilité dans FreeBSD (18 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-announces-windows-server-2028-with-hardened-security/\">Microsoft announces Windows Server 2028 with hardened security</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/\">Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/quality-isnt-main-worry-about-ai.html\">Quality Isn’t The Main Worry About AI Pentesting — Data Privacy and Production Safety Are</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/ai-pentesting-checklist-for-web-apps-15.html\">AI Pentesting Checklist for Web Apps: 15 Questions to Ask Before Choosing a Vendor</a> — The Hacker News</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
- },
- {
-  "date": "2026-11-18",
-  "title": "CyberVeille du 18/11/2026",
-  "guid": "cyberveille-2026-11-18",
-  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-18/cyberveille-2026-11-18.mp3",
-  "bytes": 5105017,
-  "seconds": 638,
-  "pub_date": "Wed, 18 Nov 2026 08:10:29 +0000",
-  "chapters_path": "chapters/2026-11-18.json",
-  "asset": "cyberveille-2026-11-18.mp3",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "Critical Java4Shell flaw allows RCE attacks on major Java applications",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Java4Shell Flaw (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak and More",
-      "url": "https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Oracle to Patch 11 Java Flaws Today as Critical OpenJDK RCE (CVE-2026-114938) Report Emerges",
-      "url": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "CVE-2026-115731 — Perforce Puppet Enterprise exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115731",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "Researchers Claim Two RCE Exploits That Bypass Telegram’s New Android Defenses",
-      "url": "https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Microsoft testing Remote Lock for lost or stolen Windows devices",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-remote-lock-for-lost-or-stolen-windows-devices/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Tor releases emergency update amid ongoing DDoS attack",
-      "url": "https://www.bleepingcomputer.com/news/security/tor-releases-emergency-update-amid-ongoing-ddos-attack/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Japan takes Fugaku supercomputer offlline after cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Inside Modern Phishing Kits Built to Steal Microsoft 365 Sessions",
-      "url": "https://www.bleepingcomputer.com/news/security/inside-modern-phishing-kits-built-to-steal-microsoft-365-sessions/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Russian COLD RELIC Hackers Use Stolen Google Workspace Data to Breach Second U.S. Organization",
-      "url": "https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "New GitDoor and GraphDoor Backdoors Turn GitHub and SharePoint Into Covert C2 Channels",
-      "url": "https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Trigram Campaign Impersonates About 50 AI and Blockchain Brands to Target Devs with Infostealers",
-      "url": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Researchers hijack Hugging Face account for popular Kokoro AI model",
-      "url": "https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Attackers Compromise Microsoft's Agent Framework PyPI Package to Steal Cloud Credentials",
-      "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "source": "Krebs on Security"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Multiples vulnérabilités dans Mitel MiCollab (17 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1547/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans GLPI (17 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1548/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans Tenable Identity Exposure (17 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1550/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans Juniper Networks Junos OS Evolved (17 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1551/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Cloud keys leaked in Docker Hub images are stolen within seconds",
-      "url": "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Flipper Devices launches $399 ‘Flipper One’ Linux-based multi-tool",
-      "url": "https://www.bleepingcomputer.com/news/hardware/flipper-devices-launches-399-flipper-one-linux-based-multi-tool/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Faux coursiers bancaires : trois équipes interpellées",
-      "url": "https://www.zataz.com/faux-coursiers-bancaires-trois-equipes-interpellees/",
-      "source": "Zataz"
-     },
-     {
-      "title": "Apple Tightens macOS App Permissions to Limit Data Access Amid AI Agent Security Risks",
-      "url": "https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Apple reports outages affecting iCloud Mail, AppleCare and more",
-      "url": "https://www.bleepingcomputer.com/news/apple/apple-reports-outages-affecting-icloud-mail-applecare-and-more/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Court clears brothers of $25 million Ethereum crypto heist charges",
-      "url": "https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
-      "url": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
-      "source": "The Hacker News"
-     }
-    ]
-   }
-  ],
-  "memo": {
-   "fil_rouge": "Appliquez les correctifs Java dès leur sortie ; une faille non corrigée permet une prise de contrôle à distance sans aucune authentification.",
-   "a_retenir": [
-    "Java4Shell touche Jenkins, Jira, Confluence et Keycloak ; un attaquant non authentifié peut exécuter du code à distance.",
-    "Puppet Enterprise souffre d’une désérialisation non fiable ; un certificat d’agent signé permet d’injecter du code sur le serveur.",
-    "Les kits de phishing EvilTokens, Knight Office et Kali365 volent les jetons Microsoft 365 pour accéder aux comptes cloud sans mot de passe."
-   ],
-   "concept": {
-    "nom": "Désérialisation non fiable",
-    "explication": "La désérialisation non fiable consiste à reconstruire un objet à partir de données non fiables, ce qui peut exécuter du code malveillant si le format est manipulé. Imaginez qu’on ouvre un colis dont le contenu aurait été altéré : le déballage déclenche une bombe. Dans le script, Puppet Enterprise est compromis parce qu’un rapport signé peut être désérialisé et exécuter du code. Cette technique correspond à la tactique MITRE ATT&CK « Exécution de code – Désérialisation »."
-   },
-   "quiz": [
-    {
-     "question": "Quelle application Java est exposée à la faille Java4Shell ?",
-     "reponse": "Jenkins, ainsi que Jira, Confluence et Keycloak."
-    },
-    {
-     "question": "Quel type d’attaque permettent les kits EvilTokens ?",
-     "reponse": "Le vol et la réutilisation de jetons d’authentification Microsoft 365 pour accéder aux comptes cloud."
-    }
-   ]
-  },
-  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Appliquez les correctifs Java dès leur sortie ; une faille non corrigée permet une prise de contrôle à distance sans aucune authentification.</p>\n<p>• Java4Shell touche Jenkins, Jira, Confluence et Keycloak ; un attaquant non authentifié peut exécuter du code à distance.</p>\n<p>• Puppet Enterprise souffre d’une désérialisation non fiable ; un certificat d’agent signé permet d’injecter du code sur le serveur.</p>\n<p>• Les kits de phishing EvilTokens, Knight Office et Kali365 volent les jetons Microsoft 365 pour accéder aux comptes cloud sans mot de passe.</p>\n<h3>Le concept du jour</h3>\n<p>Désérialisation non fiable : La désérialisation non fiable consiste à reconstruire un objet à partir de données non fiables, ce qui peut exécuter du code malveillant si le format est manipulé. Imaginez qu’on ouvre un colis dont le contenu aurait été altéré : le déballage déclenche une bombe. Dans le script, Puppet Enterprise est compromis parce qu’un rapport signé peut être désérialisé et exécuter du code. Cette technique correspond à la tactique MITRE ATT&amp;CK « Exécution de code – Désérialisation ».</p>\n<h3>Quiz</h3>\n<p>• Quelle application Java est exposée à la faille Java4Shell ? → Jenkins, ainsi que Jira, Confluence et Keycloak.</p>\n<p>• Quel type d’attaque permettent les kits EvilTokens ? → Le vol et la réutilisation de jetons d’authentification Microsoft 365 pour accéder aux comptes cloud.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/critical-java4shell-flaw-allows-rce-attacks-on-major-java-applications/\">Critical Java4Shell flaw allows RCE attacks on major Java applications</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/java4shell-cve-2026-114938-enables-pre.html\">Java4Shell Flaw (CVE-2026-114938) Enables Pre-Auth RCE in Jira, Jenkins, Keycloak and More</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html\">Oracle to Patch 11 Java Flaws Today as Critical OpenJDK RCE (CVE-2026-114938) Report Emerges</a> — The Hacker News</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-115731\">CVE-2026-115731 — Perforce Puppet Enterprise exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/researchers-claim-two-rce-exploits-that.html\">Researchers Claim Two RCE Exploits That Bypass Telegram’s New Android Defenses</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-testing-remote-lock-for-lost-or-stolen-windows-devices/\">Microsoft testing Remote Lock for lost or stolen Windows devices</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/tor-releases-emergency-update-amid-ongoing-ddos-attack/\">Tor releases emergency update amid ongoing DDoS attack</a> — BleepingComputer</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/\">Japan takes Fugaku supercomputer offlline after cyberattack</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/inside-modern-phishing-kits-built-to-steal-microsoft-365-sessions/\">Inside Modern Phishing Kits Built to Steal Microsoft 365 Sessions</a> — BleepingComputer</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html\">Russian COLD RELIC Hackers Use Stolen Google Workspace Data to Breach Second U.S. Organization</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html\">New GitDoor and GraphDoor Backdoors Turn GitHub and SharePoint Into Covert C2 Channels</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html\">Trigram Campaign Impersonates About 50 AI and Blockchain Brands to Target Devs with Infostealers</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/\">Researchers hijack Hugging Face account for popular Kokoro AI model</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html\">Attackers Compromise Microsoft&#x27;s Agent Framework PyPI Package to Steal Cloud Credentials</a> — The Hacker News</p>\n<p>• <a href=\"https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/\">Attackers Used Optimizely to A/B Test Malware on Top Websites</a> — Krebs on Security</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1547/\">Multiples vulnérabilités dans Mitel MiCollab (17 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1548/\">Vulnérabilité dans GLPI (17 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1550/\">Multiples vulnérabilités dans Tenable Identity Exposure (17 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1551/\">Vulnérabilité dans Juniper Networks Junos OS Evolved (17 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/\">Cloud keys leaked in Docker Hub images are stolen within seconds</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/hardware/flipper-devices-launches-399-flipper-one-linux-based-multi-tool/\">Flipper Devices launches $399 ‘Flipper One’ Linux-based multi-tool</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.zataz.com/faux-coursiers-bancaires-trois-equipes-interpellees/\">Faux coursiers bancaires : trois équipes interpellées</a> — Zataz</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html\">Apple Tightens macOS App Permissions to Limit Data Access Amid AI Agent Security Risks</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/apple/apple-reports-outages-affecting-icloud-mail-applecare-and-more/\">Apple reports outages affecting iCloud Mail, AppleCare and more</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/court-clears-brothers-of-25-million-ethereum-crypto-heist-charges/\">Court clears brothers of $25 million Ethereum crypto heist charges</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html\">Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap</a> — The Hacker News</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
  }
 ]
