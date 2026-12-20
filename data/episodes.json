@@ -1,5 +1,116 @@
 [
  {
+  "date": "2026-12-20",
+  "title": "CyberVeille du 20/12/2026",
+  "guid": "cyberveille-2026-12-20",
+  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-20/cyberveille-2026-12-20.mp3",
+  "bytes": 4731759,
+  "seconds": 591,
+  "pub_date": "Sun, 20 Dec 2026 05:51:07 +0000",
+  "chapters_path": "chapters/2026-12-20.json",
+  "asset": "cyberveille-2026-12-20.mp3",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Leocare piraté : les données d’assurés dérobées",
+      "url": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
+      "url": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Banque alimentaire : une fuite de données revendiquée",
+      "url": "https://www.zataz.com/banque-alimentaire-pirate/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Jacquie et Michel : deux fuites affichées !",
+      "url": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
+      "source": "Zataz"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Magic Box : quand les pirates jouent à la boîte mystère",
+      "url": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Manifestations : les réseaux sociaux sous surveillance",
+      "url": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "The Hacker News"
+     }
+    ]
+   }
+  ],
+  "memo": {
+   "fil_rouge": "Appliquer sans délai les correctifs du noyau Linux, même si les services semblent déjà sécurisés.",
+   "a_retenir": [
+    "Les serveurs Linux non mis à jour restent exposés à une prise de contrôle via le code TCP.",
+    "Les comptes joueurs de Konami Style, les assurés de Leocare et les bénéficiaires de la Banque alimentaire ont vu leurs données compromises.",
+    "Des applications factices sur l’App Store détournent les comptes Facebook même avec l’authentification à deux facteurs."
+   ],
+   "concept": {
+    "nom": "Escalade de privilèges du noyau",
+    "explication": "L’escalade de privilèges du noyau permet à un attaquant de passer d’un accès limité à un contrôle total du système en exploitant une faille du code du noyau. Imaginez que le système d’exploitation soit un bâtiment ; la faille agit comme une porte dérobée qui, une fois ouverte, donne accès à toutes les pièces. Dans le cas présent, la vulnérabilité TCP du noyau Linux permet de prendre le contrôle du serveur. Cette technique correspond à la catégorie « Privilege Escalation » du MITRE ATT&CK et à la catégorie « Broken Access Control » d’OWASP."
+   },
+   "quiz": [
+    {
+     "question": "Quel correctif doit être appliqué immédiatement pour neutraliser la faille TCP du noyau Linux ?",
+     "reponse": "Mettre à jour le noyau Linux avec la version corrigée publiée en octobre."
+    },
+    {
+     "question": "Quelle méthode les acteurs malveillants utilisent-ils sur GitHub pour infecter les développeurs ?",
+     "reponse": "Ils proposent de fausses corrections contenant une commande PowerShell qui installe un logiciel malveillant."
+    }
+   ]
+  },
+  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Appliquer sans délai les correctifs du noyau Linux, même si les services semblent déjà sécurisés.</p>\n<p>• Les serveurs Linux non mis à jour restent exposés à une prise de contrôle via le code TCP.</p>\n<p>• Les comptes joueurs de Konami Style, les assurés de Leocare et les bénéficiaires de la Banque alimentaire ont vu leurs données compromises.</p>\n<p>• Des applications factices sur l’App Store détournent les comptes Facebook même avec l’authentification à deux facteurs.</p>\n<h3>Le concept du jour</h3>\n<p>Escalade de privilèges du noyau : L’escalade de privilèges du noyau permet à un attaquant de passer d’un accès limité à un contrôle total du système en exploitant une faille du code du noyau. Imaginez que le système d’exploitation soit un bâtiment ; la faille agit comme une porte dérobée qui, une fois ouverte, donne accès à toutes les pièces. Dans le cas présent, la vulnérabilité TCP du noyau Linux permet de prendre le contrôle du serveur. Cette technique correspond à la catégorie « Privilege Escalation » du MITRE ATT&amp;CK et à la catégorie « Broken Access Control » d’OWASP.</p>\n<h3>Quiz</h3>\n<p>• Quel correctif doit être appliqué immédiatement pour neutraliser la faille TCP du noyau Linux ? → Mettre à jour le noyau Linux avec la version corrigée publiée en octobre.</p>\n<p>• Quelle méthode les acteurs malveillants utilisent-ils sur GitHub pour infecter les développeurs ? → Ils proposent de fausses corrections contenant une commande PowerShell qui installe un logiciel malveillant.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html\">Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/\">Konami breach impacts up to 2.24 million accounts dating back to 2003</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/\">Leocare piraté : les données d’assurés dérobées</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/pirate-informatique-waltio-auchan/\">Auchan et Waltio : la vengeance d’un pirate informatique</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/banque-alimentaire-pirate/\">Banque alimentaire : une fuite de données revendiquée</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/\">Jacquie et Michel : deux fuites affichées !</a> — Zataz</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html\">Five Fake Meta Muse Apps on Apple&#x27;s App Store Hijack Facebook Accounts Despite 2FA</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/\">Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</a> — BleepingComputer</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/\">Magic Box : quand les pirates jouent à la boîte mystère</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/\">Manifestations : les réseaux sociaux sous surveillance</a> — Zataz</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html\">Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</a> — The Hacker News</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
+ },
+ {
   "date": "2026-12-19",
   "title": "CyberVeille du 19/12/2026",
   "guid": "cyberveille-2026-12-19",
@@ -4219,171 +4330,5 @@
    ]
   },
   "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Appliquez immédiatement les correctifs critiques ; un seul patch peut bloquer un accès non autorisé qui compromet tout le parc.</p>\n<p>• Les serveurs VMware vCenter Server doivent être mis à jour sans délai pour stopper la faille d’authentification qui donne un accès administrateur.</p>\n<p>• La technique FastUnlock permet à quiconque possède un accès physique à un PC Windows verrouillé d’exécuter du code avec un compte limité.</p>\n<p>• Les serveurs NGINX doivent installer les correctifs « nginx2root » afin d’éviter l’exécution de code à distance et l’escalade vers le compte root.</p>\n<h3>Le concept du jour</h3>\n<p>FastUnlock : FastUnlock est une méthode qui exploite le verrouillage de session Windows pour lancer des programmes sans se connecter, en contournant l’écran de connexion. Imaginez pouvoir ouvrir une porte sans clé tant que vous êtes déjà à côté ; l’attaquant obtient un compte limité mais peut exécuter du code. Cette technique relève de la catégorie « Exécution de code local » du MITRE ATT&amp;CK, sous « Exploitation de la confiance du système d’exploitation ».</p>\n<h3>Quiz</h3>\n<p>• Quel produit VMware a reçu un correctif pour une faille d’authentification critique ? → VMware vCenter Server.</p>\n<p>• Quelle technique permet d’exécuter du code sur un PC Windows verrouillé sans mot de passe ? → FastUnlock.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/\">VMware patches vCenter zero-day exploited in attacks since September</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html\">Critical VMware vCenter Zero-Day Flaw Lets Network Attackers Bypass Authentication</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html\">China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data</a> — The Hacker News</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://thehackernews.com/2026/11/new-unpatched-windows-0-day-fastunlock.html\">New Unpatched Windows 0-Day FastUnlock Lets Someone Holding a Locked PC Run Programs on It</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaw-warns-exploits-may-surface-quickly/\">Drupal patches critical RCE flaw, warns exploits may surface quickly</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html\">Drupal Patches Critical Installer Flaw That Could Give Unauthenticated Attackers Control of Sites</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html\">PHP Fixes 7 Critical Flaws, Including Bugs That Could Allow Remote Code Execution</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/\">PHP security updates fix 18 flaws, including critical RCE bugs</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/cisa-warns-of-4-exploited-flaws-linked.html\">CISA Warns of 4 Exploited Flaws Linked to Ransomware, Cryptomining, and LLMjacking Attacks</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers/\">Critical NGINX ‘NGINX2Root’ bugs let attackers hijack servers</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html\">Ruby Ships Fixes for 7 Flaws, Including Critical Ruby2Shell, Said to Hit Default Rails Apps Pre-Auth</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express/\">ASUS warns of critical hard-coded key flaw in Control Center Express</a> — BleepingComputer</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html\">Hackers Breach N-able Cloud Server, Disrupting Email Security Management Across 3 Regions</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/transport-for-london-breach-exposes-265-000-oyster-card-users-data/\">Transport for London breach exposes 265,000 Oyster card users&#x27; data</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers/\">Hackers steal data of 1.6 million SBC Medical Group customers</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.zataz.com/bitget-1-052-bitcoins-deplaces-apres-le-piratage/\">Bitget : 1 052 bitcoins déplacés après le piratage</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/infoblox-des-configurations-reseau-derobees/\">Infoblox : des configurations réseau dérobées</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/luxor-des-recompenses-bitcoin-detournees/\">Luxor : des récompenses Bitcoin détournées</a> — Zataz</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html\">ROMULUS ClickFix Attacks Deliver RAT That Can Spy on Users and Control PCs</a> — The Hacker News</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1568/\">Vulnérabilité dans VMware Tanzu (19 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/\">Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1570/\">Multiples vulnérabilités dans Progress WS_FTP Server (19 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1572/\">Multiples vulnérabilités dans ClamAV (19 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html\">Researcher Demonstrates Database RCE Exploits Affecting PostgreSQL, MySQL and Oracle</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-tests-new-edge-lockdown-mode-that-disables-gpu-apis/\">Microsoft tests new Edge Lockdown Mode that disables GPU APIs</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-app-installation-launch-issues-after-hotpatch/\">Microsoft confirms app installation, launch issues after hotpatch</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
- },
- {
-  "date": "2026-11-19",
-  "title": "CyberVeille du 19/11/2026",
-  "guid": "cyberveille-2026-11-19",
-  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-19/cyberveille-2026-11-19.mp3",
-  "bytes": 4668025,
-  "seconds": 583,
-  "pub_date": "Thu, 19 Nov 2026 08:24:36 +0000",
-  "chapters_path": "chapters/2026-11-19.json",
-  "asset": "cyberveille-2026-11-19.mp3",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "CVE-2024-10441 — Synology DiskStation Manager (DSM) exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10441",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-40217 — BerriAI LiteLLM exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-90817 — Vanderbilt University Research Electronic Data Capture (REDCap) exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90817",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-90436 — Apache Axis exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
-      "source": "CISA KEV"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "Apache warns of Roller RCE vulnerability exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
-      "url": "https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "F5 Warns 6 Critical BIG-IP Flaws Can Crash Traffic in Specific Setups, May Allow RCE",
-      "url": "https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "PHP Warns of Critical Security Flaws Affecting All Supported Versions, Fixes Coming November 19",
-      "url": "https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers",
-      "url": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "New Attack Bypasses TPM Lockout to Crack Windows Hello and BitLocker PINs in Days, Not Years",
-      "url": "https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Data breach impacts 40 Irish credit unions in reported IT provider hack",
-      "url": "https://www.bleepingcomputer.com/news/security/data-breach-impacts-40-irish-credit-unions-in-reported-it-provider-hack/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Ukraine, FBI arrest ransomware gang members tied to $40M in ransoms",
-      "url": "https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "New EggStreme Malware Variant Goes Silent to Evade Security Tools in Government Attacks",
-      "url": "https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
-      "source": "CERT-FR Alertes"
-     },
-     {
-      "title": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
-      "source": "CERT-FR Alertes"
-     },
-     {
-      "title": "Multiples vulnérabilités dans les produits Tenable (18 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1556/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans FreeBSD (18 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1558/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Microsoft announces Windows Server 2028 with hardened security",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-announces-windows-server-2028-with-hardened-security/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Quality Isn’t The Main Worry About AI Pentesting — Data Privacy and Production Safety Are",
-      "url": "https://thehackernews.com/2026/11/quality-isnt-main-worry-about-ai.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "AI Pentesting Checklist for Web Apps: 15 Questions to Ask Before Choosing a Vendor",
-      "url": "https://thehackernews.com/2026/11/ai-pentesting-checklist-for-web-apps-15.html",
-      "source": "The Hacker News"
-     }
-    ]
-   }
-  ],
-  "memo": {
-   "fil_rouge": "Appliquez les correctifs dès qu’une faille d’exécution de code à distance est annoncée, sinon le serveur devient la porte d’entrée d’un ransomware.",
-   "a_retenir": [
-    "Les administrateurs de NAS Synology doivent mettre à jour le plugin BSM pour bloquer l’injection de code.",
-    "Les développeurs de BerriAI LiteLLM doivent restreindre l’accès à l’URI /guardrails/testcustomcode et désactiver la réécriture de bytecode.",
-    "Les équipes IT qui utilisent Apache Axis doivent migrer ou appliquer le correctif qui empêche le chargement de classes via un message SOAP malformé."
-   ],
-   "concept": {
-    "nom": "Injection de bytecode",
-    "explication": "L’injection de bytecode consiste à introduire ou modifier du code intermédiaire (bytecode) afin qu’il soit exécuté par la machine virtuelle. Imaginez qu’un livreur ajoute une page supplémentaire à un manuel d’instructions, modifiant ainsi le comportement du dispositif. Dans le cas de LiteLLM, l’attaquant réécrit le bytecode via une URL non protégée, ce qui conduit à l’exécution de code arbitraire. Cette technique relève de la tactique MITRE ATT&CK « Execution » et correspond à la catégorie OWASP « Injection »."
-   },
-   "quiz": [
-    {
-     "question": "Quel produit Synology présente la faille d’encodage dans le plugin BSM ?",
-     "reponse": "Le gestionnaire de disques DiskStation (DSM)."
-    },
-    {
-     "question": "Quelle URL de LiteLLM permettait la réécriture de bytecode non autorisée ?",
-     "reponse": "/guardrails/testcustomcode."
-    }
-   ]
-  },
-  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Appliquez les correctifs dès qu’une faille d’exécution de code à distance est annoncée, sinon le serveur devient la porte d’entrée d’un ransomware.</p>\n<p>• Les administrateurs de NAS Synology doivent mettre à jour le plugin BSM pour bloquer l’injection de code.</p>\n<p>• Les développeurs de BerriAI LiteLLM doivent restreindre l’accès à l’URI /guardrails/testcustomcode et désactiver la réécriture de bytecode.</p>\n<p>• Les équipes IT qui utilisent Apache Axis doivent migrer ou appliquer le correctif qui empêche le chargement de classes via un message SOAP malformé.</p>\n<h3>Le concept du jour</h3>\n<p>Injection de bytecode : L’injection de bytecode consiste à introduire ou modifier du code intermédiaire (bytecode) afin qu’il soit exécuté par la machine virtuelle. Imaginez qu’un livreur ajoute une page supplémentaire à un manuel d’instructions, modifiant ainsi le comportement du dispositif. Dans le cas de LiteLLM, l’attaquant réécrit le bytecode via une URL non protégée, ce qui conduit à l’exécution de code arbitraire. Cette technique relève de la tactique MITRE ATT&amp;CK « Execution » et correspond à la catégorie OWASP « Injection ».</p>\n<h3>Quiz</h3>\n<p>• Quel produit Synology présente la faille d’encodage dans le plugin BSM ? → Le gestionnaire de disques DiskStation (DSM).</p>\n<p>• Quelle URL de LiteLLM permettait la réécriture de bytecode non autorisée ? → /guardrails/testcustomcode.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2024-10441\">CVE-2024-10441 — Synology DiskStation Manager (DSM) exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-40217\">CVE-2026-40217 — BerriAI LiteLLM exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-90817\">CVE-2026-90817 — Vanderbilt University Research Electronic Data Capture (REDCap) exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-90436\">CVE-2026-90436 — Apache Axis exploitée activement</a> — CISA KEV</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/\">Apache warns of Roller RCE vulnerability exploited in attacks</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html\">Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html\">F5 Warns 6 Critical BIG-IP Flaws Can Crash Traffic in Specific Setups, May Allow RCE</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html\">PHP Warns of Critical Security Flaws Affecting All Supported Versions, Fixes Coming November 19</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html\">10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html\">New Attack Bypasses TPM Lockout to Crack Windows Hello and BitLocker PINs in Days, Not Years</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/data-breach-impacts-40-irish-credit-unions-in-reported-it-provider-hack/\">Data breach impacts 40 Irish credit unions in reported IT provider hack</a> — BleepingComputer</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/\">Ukraine, FBI arrest ransomware gang members tied to $40M in ransoms</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html\">New EggStreme Malware Variant Goes Silent to Evade Security Tools in Government Attacks</a> — The Hacker News</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/\">Vulnérabilité dans Oracle Java SE (18 novembre 2026)</a> — CERT-FR Alertes</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/\">Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)</a> — CERT-FR Alertes</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1556/\">Multiples vulnérabilités dans les produits Tenable (18 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1558/\">Vulnérabilité dans FreeBSD (18 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-announces-windows-server-2028-with-hardened-security/\">Microsoft announces Windows Server 2028 with hardened security</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/\">Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/quality-isnt-main-worry-about-ai.html\">Quality Isn’t The Main Worry About AI Pentesting — Data Privacy and Production Safety Are</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/ai-pentesting-checklist-for-web-apps-15.html\">AI Pentesting Checklist for Web Apps: 15 Questions to Ask Before Choosing a Vendor</a> — The Hacker News</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
  }
 ]

@@ -1,5 +1,114 @@
 [
  {
+  "date": "2026-12-20",
+  "title": "CyberVeille du 20/12/2026",
+  "guid": "cyberveille-2026-12-20",
+  "seconds": 591,
+  "bytes": 4731759,
+  "chapters": "chapters/2026-12-20.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Leocare piraté : les données d’assurés dérobées",
+      "url": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
+      "url": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Banque alimentaire : une fuite de données revendiquée",
+      "url": "https://www.zataz.com/banque-alimentaire-pirate/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Jacquie et Michel : deux fuites affichées !",
+      "url": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
+      "source": "Zataz"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Magic Box : quand les pirates jouent à la boîte mystère",
+      "url": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Manifestations : les réseaux sociaux sous surveillance",
+      "url": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "source": "The Hacker News"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Appliquer sans délai les correctifs du noyau Linux, même si les services semblent déjà sécurisés.",
+   "a_retenir": [
+    "Les serveurs Linux non mis à jour restent exposés à une prise de contrôle via le code TCP.",
+    "Les comptes joueurs de Konami Style, les assurés de Leocare et les bénéficiaires de la Banque alimentaire ont vu leurs données compromises.",
+    "Des applications factices sur l’App Store détournent les comptes Facebook même avec l’authentification à deux facteurs."
+   ],
+   "concept": {
+    "nom": "Escalade de privilèges du noyau",
+    "explication": "L’escalade de privilèges du noyau permet à un attaquant de passer d’un accès limité à un contrôle total du système en exploitant une faille du code du noyau. Imaginez que le système d’exploitation soit un bâtiment ; la faille agit comme une porte dérobée qui, une fois ouverte, donne accès à toutes les pièces. Dans le cas présent, la vulnérabilité TCP du noyau Linux permet de prendre le contrôle du serveur. Cette technique correspond à la catégorie « Privilege Escalation » du MITRE ATT&CK et à la catégorie « Broken Access Control » d’OWASP."
+   },
+   "quiz": [
+    {
+     "question": "Quel correctif doit être appliqué immédiatement pour neutraliser la faille TCP du noyau Linux ?",
+     "reponse": "Mettre à jour le noyau Linux avec la version corrigée publiée en octobre."
+    },
+    {
+     "question": "Quelle méthode les acteurs malveillants utilisent-ils sur GitHub pour infecter les développeurs ?",
+     "reponse": "Ils proposent de fausses corrections contenant une commande PowerShell qui installe un logiciel malveillant."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-20.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-20/cyberveille-2026-12-20.mp3"
+ },
+ {
   "date": "2026-12-19",
   "title": "CyberVeille du 19/12/2026",
   "guid": "cyberveille-2026-12-19",
@@ -900,7 +1009,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-12-13.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-13/cyberveille-2026-12-13.mp3"
  },
  {
@@ -4161,169 +4270,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-20/cyberveille-2026-11-20.mp3"
- },
- {
-  "date": "2026-11-19",
-  "title": "CyberVeille du 19/11/2026",
-  "guid": "cyberveille-2026-11-19",
-  "seconds": 583,
-  "bytes": 4668025,
-  "chapters": "chapters/2026-11-19.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "CVE-2024-10441 — Synology DiskStation Manager (DSM) exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-10441",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-40217 — BerriAI LiteLLM exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-90817 — Vanderbilt University Research Electronic Data Capture (REDCap) exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90817",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-90436 — Apache Axis exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
-      "source": "CISA KEV"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "Apache warns of Roller RCE vulnerability exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
-      "url": "https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "F5 Warns 6 Critical BIG-IP Flaws Can Crash Traffic in Specific Setups, May Allow RCE",
-      "url": "https://thehackernews.com/2026/11/f5-warns-6-critical-big-ip-flaws-can.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "PHP Warns of Critical Security Flaws Affecting All Supported Versions, Fixes Coming November 19",
-      "url": "https://thehackernews.com/2026/11/php-warns-of-critical-security-flaws.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "10-Year-Old NGINX HTTP/2 Flaw Lets Unauthenticated Attackers Execute Code on Servers",
-      "url": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "New Attack Bypasses TPM Lockout to Crack Windows Hello and BitLocker PINs in Days, Not Years",
-      "url": "https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Data breach impacts 40 Irish credit unions in reported IT provider hack",
-      "url": "https://www.bleepingcomputer.com/news/security/data-breach-impacts-40-irish-credit-unions-in-reported-it-provider-hack/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Ukraine, FBI arrest ransomware gang members tied to $40M in ransoms",
-      "url": "https://www.bleepingcomputer.com/news/security/ukraine-fbi-arrest-ransomware-gang-members-tied-to-40m-in-ransoms/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "New EggStreme Malware Variant Goes Silent to Evade Security Tools in Government Attacks",
-      "url": "https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
-      "source": "CERT-FR Alertes"
-     },
-     {
-      "title": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
-      "source": "CERT-FR Alertes"
-     },
-     {
-      "title": "Multiples vulnérabilités dans les produits Tenable (18 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1556/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans FreeBSD (18 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1558/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Microsoft announces Windows Server 2028 with hardened security",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-announces-windows-server-2028-with-hardened-security/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Quality Isn’t The Main Worry About AI Pentesting — Data Privacy and Production Safety Are",
-      "url": "https://thehackernews.com/2026/11/quality-isnt-main-worry-about-ai.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "AI Pentesting Checklist for Web Apps: 15 Questions to Ask Before Choosing a Vendor",
-      "url": "https://thehackernews.com/2026/11/ai-pentesting-checklist-for-web-apps-15.html",
-      "source": "The Hacker News"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Appliquez les correctifs dès qu’une faille d’exécution de code à distance est annoncée, sinon le serveur devient la porte d’entrée d’un ransomware.",
-   "a_retenir": [
-    "Les administrateurs de NAS Synology doivent mettre à jour le plugin BSM pour bloquer l’injection de code.",
-    "Les développeurs de BerriAI LiteLLM doivent restreindre l’accès à l’URI /guardrails/testcustomcode et désactiver la réécriture de bytecode.",
-    "Les équipes IT qui utilisent Apache Axis doivent migrer ou appliquer le correctif qui empêche le chargement de classes via un message SOAP malformé."
-   ],
-   "concept": {
-    "nom": "Injection de bytecode",
-    "explication": "L’injection de bytecode consiste à introduire ou modifier du code intermédiaire (bytecode) afin qu’il soit exécuté par la machine virtuelle. Imaginez qu’un livreur ajoute une page supplémentaire à un manuel d’instructions, modifiant ainsi le comportement du dispositif. Dans le cas de LiteLLM, l’attaquant réécrit le bytecode via une URL non protégée, ce qui conduit à l’exécution de code arbitraire. Cette technique relève de la tactique MITRE ATT&CK « Execution » et correspond à la catégorie OWASP « Injection »."
-   },
-   "quiz": [
-    {
-     "question": "Quel produit Synology présente la faille d’encodage dans le plugin BSM ?",
-     "reponse": "Le gestionnaire de disques DiskStation (DSM)."
-    },
-    {
-     "question": "Quelle URL de LiteLLM permettait la réécriture de bytecode non autorisée ?",
-     "reponse": "/guardrails/testcustomcode."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-19/cyberveille-2026-11-19.mp3"
  }
 ]
