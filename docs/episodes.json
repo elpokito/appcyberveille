@@ -1,5 +1,199 @@
 [
  {
+  "date": "2026-12-22",
+  "title": "CyberVeille du 22/12/2026",
+  "guid": "cyberveille-2026-12-22",
+  "seconds": 910,
+  "bytes": 7278340,
+  "chapters": "chapters/2026-12-22.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "European railway operator Eurostar discloses data breach",
+      "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Nestlé data breach exposed information of 1 million accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Cyberattaque : les données d’AlphaTango dérobées",
+      "url": "https://www.zataz.com/alphatango/",
+      "source": "Zataz"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs on Security"
+     },
+     {
+      "title": "ShinyHunters : deux Français inculpés aux États-Unis",
+      "url": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
+      "source": "Zataz"
+     },
+     {
+      "title": "ShinyHunters : les révélations de la justice néerlandaise",
+      "url": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
+      "source": "Zataz"
+     },
+     {
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
+      "url": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
+      "source": "Zataz"
+     }
+    ]
+   },
+   {
+    "rubric": "Outils, recherche et divers",
+    "links": [
+     {
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Telegram : 7,6 millions de données sur les cadeaux échangés",
+      "url": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Carte de presse : une fuite menace les journalistes",
+      "url": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "source": "BleepingComputer"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Appliquer immédiatement les correctifs logiciels empêche les attaques invisibles qui s’exécutent sans aucune interaction de l’utilisateur.",
+   "a_retenir": [
+    "Les appareils iPhone et iPad sont vulnérables via MobileBackup ; la mise à jour iOS/iPadOS les protège.",
+    "Google Messages peut être compromis par un message RCS zero‑click qui exécute du code sans toucher.",
+    "Les fausses notifications de sécurité, comme celles de LastPass, sont des campagnes de phishing visant à voler mots de passe et MFA."
+   ],
+   "concept": {
+    "nom": "Zero‑click exploit",
+    "explication": "Un zero‑click exploit est une technique d’attaque qui s’exécute dès la réception d’une donnée (message, fichier) sans que la victime n’interagisse. Imaginez un colis qui s’ouvre tout seul dès qu’il touche le sol ; l’utilisateur ne fait rien et le code malveillant s’installe. Cette méthode a été utilisée contre Google Messages via des pièces jointes RCS. Elle correspond à la tactique « Execution » du framework MITRE ATT&CK et à la catégorie « Injection de code » d’OWASP."
+   },
+   "quiz": [
+    {
+     "question": "Quel système d’exploitation a reçu un correctif pour la faille MobileBackup ?",
+     "reponse": "iOS et iPadOS."
+    },
+    {
+     "question": "Quel type d’attaque permet d’exécuter du code dans Google Messages sans aucune action de l’utilisateur ?",
+     "reponse": "Une attaque zero‑click."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-22.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-22/cyberveille-2026-12-22.mp3"
+ },
+ {
   "date": "2026-12-21",
   "title": "CyberVeille du 21/12/2026",
   "guid": "cyberveille-2026-12-21",
@@ -885,7 +1079,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-12-15.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-15/cyberveille-2026-12-15.mp3"
  },
  {
@@ -4021,149 +4215,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-22/cyberveille-2026-11-22.mp3"
- },
- {
-  "date": "2026-11-21",
-  "title": "CyberVeille du 21/11/2026",
-  "guid": "cyberveille-2026-11-21",
-  "seconds": 549,
-  "bytes": 4394425,
-  "chapters": "chapters/2026-11-21.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "CVE-2026-76466 — Cisco Expressway Series exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76466",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "Hackers use autonomous AI tool Cairn to find zero-day, take over server",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "F5 releases emergency patches for critical BIG-IP RCE flaws",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Linux KVM Flaw CVE-2026-99312 Lets Guest VMs Access Host Memory on AMD Hosts",
-      "url": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Windows 11 KB5132057 update released with 28 changes and fixes",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5132057-update-released-with-28-changes-and-fixes/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "WhatsApp Patches 3 Security Flaws, Including Android Bug Suspected of Use in Scams",
-      "url": "https://thehackernews.com/2026/11/whatsapp-patches-3-security-flaws.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Vendor data breach exposes Chase, Visa, Mastercard customer info",
-      "url": "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Bell Canada says 'agentic' hacker stole enterprise customer data",
-      "url": "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control",
-      "url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Multiples vulnérabilités dans Moodle (20 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1581/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans les produits Citrix (20 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1582/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans Tenable Security Center (20 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1583/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans les produits Palo Alto Networks (20 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1584/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "SonicWall Warns Gen 6 Firewalls Won't Get Security Patches, Even for Critical Flaws",
-      "url": "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "The Path to AI Autonomy in the SOC",
-      "url": "https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Microsoft now automatically installs Windows 11 26H2 on unmanaged devices",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-now-automatically-installs-windows-11-26h2-on-personal-and-unmanaged-pcs/",
-      "source": "BleepingComputer"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Appliquer immédiatement les correctifs dès qu’une faille critique expose des accès root, sinon le composant compromis devient porte d’entrée pour un mouvement latéral.",
-   "a_retenir": [
-    "Les appareils Cisco Expressway compromis permettent à un attaquant non authentifié d’exécuter des commandes root via des crédentiels codés en dur.",
-    "Les correctifs urgents de F5 BIG‑IP corrigent des vulnérabilités permettant exécution de code à distance ou déni de service sur les appliances exposées.",
-    "La faille KVM sur processeurs AMD avec virtualisation imbriquée expose la mémoire de l’hôte aux machines virtuelles invitées, risquant la fuite de données clients."
-   ],
-   "concept": {
-    "nom": "Crédentiels codés en dur (hard‑coded credentials)",
-    "explication": "Ce sont des identifiants intégrés directement dans le code d’une application ou d’un dispositif, visibles par quiconque accède au binaire. Imaginez une porte dont la clé est collée sur la poignée : n’importe qui peut l’ouvrir sans forcer. Dans l’incident Cisco, ces crédentiels ont permis à des hackers d’obtenir un accès root sans authentification. Cette technique relève de la catégorie « Credential Access » du framework MITRE ATT&CK, sous la tactique d’« Exploitation de crédentiels »."
-   },
-   "quiz": [
-    {
-     "question": "Quel type d’accès les hackers ont‑ils obtenu sur les appareils Cisco Expressway grâce aux crédentiels codés en dur ?",
-     "reponse": "Un accès root, c’est‑à‑dire des privilèges administratifs complets."
-    },
-    {
-     "question": "Quelle condition matérielle rend la faille KVM exploitable ?",
-     "reponse": "Un processeur AMD avec la virtualisation imbriquée activée."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-21/cyberveille-2026-11-21.mp3"
  }
 ]
