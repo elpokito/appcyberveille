@@ -1,5 +1,139 @@
 [
  {
+  "date": "2026-12-23",
+  "title": "CyberVeille du 23/12/2026",
+  "guid": "cyberveille-2026-12-23",
+  "seconds": 663,
+  "bytes": 5305849,
+  "chapters": "chapters/2026-12-23.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "CVE-2026-145459 — Apple iOS and iPadOS exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "CVE-2026-138442 — ServiceNow ServiceNow AI Platform exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "source": "CISA KEV"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "source": "The Hacker News"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Installer les correctifs dès leur sortie, surtout pour les fonctions de sauvegarde mobile, car les zero‑day ciblent rapidement les appareils.",
+   "a_retenir": [
+    "Les iPhone et iPad utilisant MobileBackup sont visés ; appliquer les mises à jour iOS/iPadOS immédiatement.",
+    "ServiceNow AI Platform souffre d’une « unsafe reflection » permettant l’exécution de code serveur non authentifié ; limiter les scripts non fiables.",
+    "Le kit « Demon Cookies » contourne l’authentification MFA sur Microsoft 365 ; surveiller les connexions suspectes et renforcer la détection d’anomalies."
+   ],
+   "concept": {
+    "nom": "Unsafe reflection",
+    "explication": "L’unsafe reflection est une vulnérabilité où le programme accepte une chaîne et l’interprète comme du code à exécuter sans validation, comme un formulaire qui exécuterait directement ce que l’on y écrit. Dans l’épisode, ServiceNow AI Platform expose cette faille, permettant à un attaquant non authentifié d’exécuter du code arbitraire sur le serveur. Cette technique correspond à la tactique Execution du framework MITRE ATT&CK, catégorie Exécution de code arbitraire."
+   },
+   "quiz": [
+    {
+     "question": "Quel produit Apple doit être mis à jour pour corriger l’injection SQL dans MobileBackup ?",
+     "reponse": "iOS et iPadOS."
+    },
+    {
+     "question": "Quelle technique permet à « Demon Cookies » de contourner l’authentification multifacteur ?",
+     "reponse": "Un kit d’adversaire‑in‑the‑middle qui vole les cookies d’authentification."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-23.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-23/cyberveille-2026-12-23.mp3"
+ },
+ {
   "date": "2026-12-22",
   "title": "CyberVeille du 22/12/2026",
   "guid": "cyberveille-2026-12-22",
@@ -935,7 +1069,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-12-16.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-16/cyberveille-2026-12-16.mp3"
  },
  {
@@ -4096,124 +4230,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-23/cyberveille-2026-11-23.mp3"
- },
- {
-  "date": "2026-11-22",
-  "title": "CyberVeille du 22/11/2026",
-  "guid": "cyberveille-2026-11-22",
-  "seconds": 619,
-  "bytes": 4950715,
-  "chapters": "chapters/2026-11-22.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-      "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
-      "url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Researchers Demonstrate Ghostscript Sandbox-Escape RCE via Crafted File Uploads in Popular Apps",
-      "url": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Hackers Exploit Critical VMware, Cisco, and Apache Flaws as Espionage Attacks Emerge",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-vmware-cisco.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "FBI reportedly hacked again, this time targeting nationwide police database",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-      "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
-      "url": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-      "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Signal Blocks AI Agents From Reading Private Chats via Screenshots on Android and iOS",
-      "url": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "OpenRouter Drops 3 Providers After Researchers Catch Months of Prompt Theft at AI Hosting Firms",
-      "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Cyberattaques : la boîte de Pandora est-elle ouverte avec l’IA ARTEX",
-      "url": "https://www.zataz.com/cyberattaques-la-boite-de-pandora-est-elle-ouverte-avec-lia-artex/",
-      "source": "Zataz"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Désactiver immédiatement les fonctions d’écriture hors du répertoire de stockage dans MONAI Label pour éviter l’escalade root.",
-   "a_retenir": [
-    "Les hôpitaux et universités utilisant MONAI Label 0.8.5 ou antérieure sont exposés à une écriture hors‑répertoire.",
-    "Une faille zero‑day a permis à des acteurs liés à la Chine d’obtenir un accès root sans compte.",
-    "Appliquer les correctifs fournis, désactiver le mode par défaut et vérifier les permissions d’accès."
-   ],
-   "concept": {
-    "nom": "Traversal de répertoire (Directory Traversal)",
-    "explication": "Le traversal de répertoire est une vulnérabilité qui permet à un attaquant d’accéder ou d’écrire des fichiers en dehors du répertoire prévu, comme s’il « sortait » du dossier sécurisé. Imaginez un lecteur de cartes qui accepterait un chemin contenant « ../ », vous permettant de remonter l’arborescence et d’ouvrir n’importe quel fichier. Dans l’épisode, les hackers ont exploité ce défaut pour placer des fichiers hors du stockage de MONAI Label et prendre le contrôle du serveur. Cette technique correspond à la catégorie « Contrôle d’accès inadéquat » du référentiel OWASP."
-   },
-   "quiz": [
-    {
-     "question": "Quel logiciel open‑source d’imagerie médicale a été compromis par une écriture hors du répertoire ?",
-     "reponse": "MONAI Label."
-    },
-    {
-     "question": "Quelle mesure immédiate les administrateurs doivent‑ils appliquer pour se protéger ?",
-     "reponse": "Désactiver le mode d’écriture hors du répertoire et appliquer le correctif fourni."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-22/cyberveille-2026-11-22.mp3"
  }
 ]
