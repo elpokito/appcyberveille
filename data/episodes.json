@@ -1,5 +1,176 @@
 [
  {
+  "date": "2026-12-24",
+  "title": "CyberVeille du 24/12/2026",
+  "guid": "cyberveille-2026-12-24",
+  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-24/cyberveille-2026-12-24.mp3",
+  "bytes": 6779833,
+  "seconds": 847,
+  "pub_date": "Thu, 24 Dec 2026 07:01:31 +0000",
+  "chapters_path": "chapters/2026-12-24.json",
+  "asset": "cyberveille-2026-12-24.mp3",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "CVE-2026-156442 — Quantum CatDV exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "CVE-2026-125615 — Six Apart Movable Type exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Game marketplace itch.io discloses data breach affecting early users",
+      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "source": "BleepingComputer"
+     }
+    ]
+   }
+  ],
+  "memo": {
+   "fil_rouge": "Appliquer sans délai les correctifs dès qu’une faille est recensée, sinon l’attaquant obtient un accès privilégié et peut compromettre tout le réseau.",
+   "a_retenir": [
+    "Les failles zero‑day de Quantum CatDV permettent à un compte authentifié avec privilèges élevés de créer des administrateurs et d’écrire des fichiers ; patcher immédiatement.",
+    "MongoDB Ops Manager laisse réinitialiser le mot de passe du Global Owner si l’enregistrement d’utilisateurs reste sur le paramètre par défaut ; désactiver cette option.",
+    "Une vulnérabilité de validation DNSSEC dans BIND, Knot Resolver et PowerDNS Recursor autorise des réponses falsifiées signées ; appliquer les correctifs du fournisseur."
+   ],
+   "concept": {
+    "nom": "Contournement DNSSEC",
+    "explication": "Le contournement DNSSEC consiste à faire accepter par un résolveur une réponse DNS signée mais falsifiée, comme si elle était légitime. Imaginez un sceau officiel contrefait : le résolveur croit que le domaine est authentique alors qu’il pointe vers une adresse malveillante. Cette faille apparaît dans le script avec les résolveurs BIND, Knot et PowerDNS. Elle relève de la catégorie « Manipulation de la chaîne de confiance DNS » du MITRE ATT&CK, sous « Domain Trust Manipulation »."
+   },
+   "quiz": [
+    {
+     "question": "Quel produit de gestion de médias a vu deux zero‑day exploités permettant la création d’administrateurs ?",
+     "reponse": "Quantum CatDV."
+    },
+    {
+     "question": "Quelle mesure immédiate doit‑on prendre contre la faille DNSSEC découverte ?",
+     "reponse": "Installer les correctifs fournis par le fournisseur pour les résolveurs affectés."
+    }
+   ]
+  },
+  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Appliquer sans délai les correctifs dès qu’une faille est recensée, sinon l’attaquant obtient un accès privilégié et peut compromettre tout le réseau.</p>\n<p>• Les failles zero‑day de Quantum CatDV permettent à un compte authentifié avec privilèges élevés de créer des administrateurs et d’écrire des fichiers ; patcher immédiatement.</p>\n<p>• MongoDB Ops Manager laisse réinitialiser le mot de passe du Global Owner si l’enregistrement d’utilisateurs reste sur le paramètre par défaut ; désactiver cette option.</p>\n<p>• Une vulnérabilité de validation DNSSEC dans BIND, Knot Resolver et PowerDNS Recursor autorise des réponses falsifiées signées ; appliquer les correctifs du fournisseur.</p>\n<h3>Le concept du jour</h3>\n<p>Contournement DNSSEC : Le contournement DNSSEC consiste à faire accepter par un résolveur une réponse DNS signée mais falsifiée, comme si elle était légitime. Imaginez un sceau officiel contrefait : le résolveur croit que le domaine est authentique alors qu’il pointe vers une adresse malveillante. Cette faille apparaît dans le script avec les résolveurs BIND, Knot et PowerDNS. Elle relève de la catégorie « Manipulation de la chaîne de confiance DNS » du MITRE ATT&amp;CK, sous « Domain Trust Manipulation ».</p>\n<h3>Quiz</h3>\n<p>• Quel produit de gestion de médias a vu deux zero‑day exploités permettant la création d’administrateurs ? → Quantum CatDV.</p>\n<p>• Quelle mesure immédiate doit‑on prendre contre la faille DNSSEC découverte ? → Installer les correctifs fournis par le fournisseur pour les résolveurs affectés.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-156442\">CVE-2026-156442 — Quantum CatDV exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html\">Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</a> — The Hacker News</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html\">Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</a> — The Hacker News</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/\">Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/grafana-patches-critical-sql.html\">Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code</a> — The Hacker News</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-125615\">CVE-2026-125615 — Six Apart Movable Type exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/\">InfraTrust warns of exploited network device flaws, AI-powered attacks</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html\">548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html\">DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/\">Financial services giant Voya discloses data breach affecting advisors</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/\">Casio says Yotpo breach exposed 1.35 million customer records</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/\">DigiCert, Barnes &amp; Noble sites compromised to steal credit cards</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/\">W3C resets all account passwords after hackers breach its systems</a> — BleepingComputer</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html\">Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html\">Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html\">New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</a> — The Hacker News</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/\">Game marketplace itch.io discloses data breach affecting early users</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html\">Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html\">Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html\">WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html\">Why Helpdesk Verification Has to Work Both Ways</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/\">Australian agencies pause online services over holidays to thwart hackers</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
+ },
+ {
   "date": "2026-12-23",
   "title": "CyberVeille du 23/12/2026",
   "guid": "cyberveille-2026-12-23",
@@ -4219,76 +4390,5 @@
    ]
   },
   "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Appliquez immédiatement les correctifs ; même un produit de niche peut devenir une porte d’entrée critique.</p>\n<p>• MONAI Label permet à un attaquant non authentifié d’écrire des fichiers hors du répertoire prévu, créant un point d’exécution de code à distance.</p>\n<p>• N‑able MailAssure souffre d’un SSRF via un compte API authentifié, donnant accès aux services internes et à l’injection de données.</p>\n<p>• La faille d’Azure API Management expose les identifiants d’API stockés, facilitant le vol de secrets d’accès dans le cloud.</p>\n<h3>Le concept du jour</h3>\n<p>Server‑Side Request Forgery (SSRF) : Le SSRF est une vulnérabilité où l’application effectue des requêtes HTTP vers des adresses contrôlées par l’attaquant, contournant les contrôles réseau. Imaginez un serveur qui, au lieu d’envoyer un mail, est trompé pour appeler votre propre machine interne ; l’attaquant peut alors scanner ou injecter des données dans le réseau interne. Dans le sujet du jour, le SSRF de N‑able MailAssume permet de toucher des bases de données ou services internes. Cette technique correspond à la catégorie « Attaques de réseau interne » du framework MITRE ATT&amp;CK.</p>\n<h3>Quiz</h3>\n<p>• Quelle vulnérabilité de MONAI Label permet l’exécution de code à distance ? → L’écriture arbitraire de fichiers hors du répertoire prévu.</p>\n<p>• Quel type d’attaque a été exploité dans Azure API Management pour voler des secrets ? → Le vol d’identifiants d’API stockés, une compromission de secrets d’accès.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-133968\">CVE-2026-133968 — Project MONAI MONAI Label exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-134624\">CVE-2026-134624 — N-able MailAssure exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html\">N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html\">Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day</a> — The Hacker News</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/\">Microsoft Azure flaw exploited to steal customers&#x27; API credentials</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html\">Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html\">Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html\">AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html\">Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/\">Spanish LaLiga confirms hackers stole soccer fans’ personal data</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/\">South Korea’s power giant KEPCO confirms data breach impacting 1.5 million</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.zataz.com/cyberattaque-contre-aaaep-585-000-personnes-exposees/\">Cyberattaque contre AAAEP : 585 000 personnes exposées ?</a> — Zataz</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html\">Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html\">WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login</a> — The Hacker News</p>\n<p>• <a href=\"https://www.zataz.com/blackhatsect0r-phishing-bancaire-extorsion-et-industrie/\">BlackHatSect0r : phishing bancaire, extorsion et industrie</a> — Zataz</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1599/\">Multiples vulnérabilités dans SPIP (23 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1600/\">Multiples vulnérabilités dans les produits Palo Alto Networks (23 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1601/\">Vulnérabilité dans Laravel (23 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1602/\">Multiples vulnérabilités dans Roundcube Webmail (23 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.zataz.com/blackhat-sector-une-ia-offensive-a-louer-pour-500-e/\">BlackHat Sector : une IA offensive à louer pour 500 €</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/cyberespionnage-en-bulgarie-62-millions-de-pages-volees/\">Cyberespionnage en Bulgarie, 62 millions de pages volées</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/\">Courtiers en or piratés, dix personnes mises en examen</a> — Zataz</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
- },
- {
-  "date": "2026-11-23",
-  "title": "CyberVeille du 23/11/2026",
-  "guid": "cyberveille-2026-11-23",
-  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-23/cyberveille-2026-11-23.mp3",
-  "bytes": 2751733,
-  "seconds": 344,
-  "pub_date": "Mon, 23 Nov 2026 08:29:28 +0000",
-  "chapters_path": "chapters/2026-11-23.json",
-  "asset": "cyberveille-2026-11-23.mp3",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "CISA flags critical Cisco RCE flaw as actively exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Cyberattaque à Chambourcy : INC Ransom revendique l’attaque",
-      "url": "https://www.zataz.com/cyberattaque-a-chambourcy-inc-ransom-revendique-lattaque/",
-      "source": "Zataz"
-     },
-     {
-      "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-      "source": "BleepingComputer"
-     }
-    ]
-   }
-  ],
-  "memo": {
-   "fil_rouge": "Appliquez sans délai le correctif sur chaque passerelle exposée, puis bloquez tout accès extérieur non indispensable.",
-   "a_retenir": [
-    "Les serveurs Cisco Expressway sont visés ; appliquez le correctif et restreignez les accès externes.",
-    "La faille de gestion cloud de GL.iNet permet d’installer des malwares sur routeurs ; sécurisez les services de gestion à distance.",
-    "La mairie de Chambourcy a vu des dossiers de police fuités ; surveillez les informations sensibles et renforcez les contrôles d’accès."
-   ],
-   "concept": {
-    "nom": "Exécution de code à distance",
-    "explication": "L’exécution de code à distance permet à un attaquant d’injecter et d’exécuter un programme sur un système sans y être physiquement présent. Imaginez qu’un cambrioleur ouvre la porte d’entrée d’un bâtiment et place un dispositif qui contrôle les lumières et les alarmes ; de même, il prend le contrôle du serveur. Cette vulnérabilité a été exploitée sur Cisco Expressway, ouvrant l’accès au réseau interne. Elle correspond à la tactique « Exécution de code » du cadre MITRE ATT&CK et à la catégorie « Injection » d’OWASP."
-   },
-   "quiz": [
-    {
-     "question": "Quel produit Cisco doit être mis à jour immédiatement ?",
-     "reponse": "Cisco Expressway."
-    },
-    {
-     "question": "Quelle action immédiate faut‑il prendre sur les services de gestion à distance de GL.iNet ?",
-     "reponse": "Désactiver ou sécuriser l’accès distant et appliquer les correctifs disponibles."
-    }
-   ]
-  },
-  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Appliquez sans délai le correctif sur chaque passerelle exposée, puis bloquez tout accès extérieur non indispensable.</p>\n<p>• Les serveurs Cisco Expressway sont visés ; appliquez le correctif et restreignez les accès externes.</p>\n<p>• La faille de gestion cloud de GL.iNet permet d’installer des malwares sur routeurs ; sécurisez les services de gestion à distance.</p>\n<p>• La mairie de Chambourcy a vu des dossiers de police fuités ; surveillez les informations sensibles et renforcez les contrôles d’accès.</p>\n<h3>Le concept du jour</h3>\n<p>Exécution de code à distance : L’exécution de code à distance permet à un attaquant d’injecter et d’exécuter un programme sur un système sans y être physiquement présent. Imaginez qu’un cambrioleur ouvre la porte d’entrée d’un bâtiment et place un dispositif qui contrôle les lumières et les alarmes ; de même, il prend le contrôle du serveur. Cette vulnérabilité a été exploitée sur Cisco Expressway, ouvrant l’accès au réseau interne. Elle correspond à la tactique « Exécution de code » du cadre MITRE ATT&amp;CK et à la catégorie « Injection » d’OWASP.</p>\n<h3>Quiz</h3>\n<p>• Quel produit Cisco doit être mis à jour immédiatement ? → Cisco Expressway.</p>\n<p>• Quelle action immédiate faut‑il prendre sur les services de gestion à distance de GL.iNet ? → Désactiver ou sécuriser l’accès distant et appliquer les correctifs disponibles.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/\">CISA flags critical Cisco RCE flaw as actively exploited in attacks</a> — BleepingComputer</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/\">Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices</a> — BleepingComputer</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.zataz.com/cyberattaque-a-chambourcy-inc-ransom-revendique-lattaque/\">Cyberattaque à Chambourcy : INC Ransom revendique l’attaque</a> — Zataz</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/\">Cleverbridge warns hackers stole credit card numbers, CVVs in data breach</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
  }
 ]

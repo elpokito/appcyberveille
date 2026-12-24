@@ -9,12 +9,59 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:50:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:01:31 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 24/12/2026</title>
+      <guid isPermaLink="false">cyberveille-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 07:01:31 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-24/cyberveille-2026-12-24.mp3" length="6779833" type="audio/mpeg"/>
+      <itunes:duration>00:14:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-24.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Appliquer sans délai les correctifs dès qu’une faille est recensée, sinon l’attaquant obtient un accès privilégié et peut compromettre tout le réseau.</p>
+<p>• Les failles zero‑day de Quantum CatDV permettent à un compte authentifié avec privilèges élevés de créer des administrateurs et d’écrire des fichiers ; patcher immédiatement.</p>
+<p>• MongoDB Ops Manager laisse réinitialiser le mot de passe du Global Owner si l’enregistrement d’utilisateurs reste sur le paramètre par défaut ; désactiver cette option.</p>
+<p>• Une vulnérabilité de validation DNSSEC dans BIND, Knot Resolver et PowerDNS Recursor autorise des réponses falsifiées signées ; appliquer les correctifs du fournisseur.</p>
+<h3>Le concept du jour</h3>
+<p>Contournement DNSSEC : Le contournement DNSSEC consiste à faire accepter par un résolveur une réponse DNS signée mais falsifiée, comme si elle était légitime. Imaginez un sceau officiel contrefait : le résolveur croit que le domaine est authentique alors qu’il pointe vers une adresse malveillante. Cette faille apparaît dans le script avec les résolveurs BIND, Knot et PowerDNS. Elle relève de la catégorie « Manipulation de la chaîne de confiance DNS » du MITRE ATT&amp;CK, sous « Domain Trust Manipulation ».</p>
+<h3>Quiz</h3>
+<p>• Quel produit de gestion de médias a vu deux zero‑day exploités permettant la création d’administrateurs ? → Quantum CatDV.</p>
+<p>• Quelle mesure immédiate doit‑on prendre contre la faille DNSSEC découverte ? → Installer les correctifs fournis par le fournisseur pour les résolveurs affectés.</p>
+<h3>À la une</h3>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-156442">CVE-2026-156442 — Quantum CatDV exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html">Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</a> — The Hacker News</p>
+<h3>Alertes et failles critiques</h3>
+<p>• <a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</a> — The Hacker News</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1752/">Vulnérabilité dans MongoDB Ops Manager (23 décembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://thehackernews.com/2026/12/grafana-patches-critical-sql.html">Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code</a> — The Hacker News</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-125615">CVE-2026-125615 — Six Apart Movable Type exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/">InfraTrust warns of exploited network device flaws, AI-powered attacks</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html">548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html">DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers</a> — The Hacker News</p>
+<h3>Incidents et fuites de données</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/">Financial services giant Voya discloses data breach affecting advisors</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/">Casio says Yotpo breach exposed 1.35 million customer records</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/">DigiCert, Barnes &amp; Noble sites compromised to steal credit cards</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/">W3C resets all account passwords after hackers breach its systems</a> — BleepingComputer</p>
+<h3>Menaces et groupes d&#x27;attaquants</h3>
+<p>• <a href="https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html">Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html">Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html">New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</a> — The Hacker News</p>
+<h3>En bref</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/">Game marketplace itch.io discloses data breach affecting early users</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html">Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html">Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html">WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html">Why Helpdesk Verification Has to Work Both Ways</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/">Australian agencies pause online services over holidays to thwart hackers</a> — BleepingComputer</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 23/12/2026</title>
       <guid isPermaLink="false">cyberveille-2026-12-23</guid>
@@ -1226,33 +1273,6 @@
 <p>• <a href="https://www.zataz.com/blackhat-sector-une-ia-offensive-a-louer-pour-500-e/">BlackHat Sector : une IA offensive à louer pour 500 €</a> — Zataz</p>
 <p>• <a href="https://www.zataz.com/cyberespionnage-en-bulgarie-62-millions-de-pages-volees/">Cyberespionnage en Bulgarie, 62 millions de pages volées</a> — Zataz</p>
 <p>• <a href="https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/">Courtiers en or piratés, dix personnes mises en examen</a> — Zataz</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 23/11/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 08:29:28 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-23/cyberveille-2026-11-23.mp3" length="2751733" type="audio/mpeg"/>
-      <itunes:duration>00:05:44</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-11-23.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Appliquez sans délai le correctif sur chaque passerelle exposée, puis bloquez tout accès extérieur non indispensable.</p>
-<p>• Les serveurs Cisco Expressway sont visés ; appliquez le correctif et restreignez les accès externes.</p>
-<p>• La faille de gestion cloud de GL.iNet permet d’installer des malwares sur routeurs ; sécurisez les services de gestion à distance.</p>
-<p>• La mairie de Chambourcy a vu des dossiers de police fuités ; surveillez les informations sensibles et renforcez les contrôles d’accès.</p>
-<h3>Le concept du jour</h3>
-<p>Exécution de code à distance : L’exécution de code à distance permet à un attaquant d’injecter et d’exécuter un programme sur un système sans y être physiquement présent. Imaginez qu’un cambrioleur ouvre la porte d’entrée d’un bâtiment et place un dispositif qui contrôle les lumières et les alarmes ; de même, il prend le contrôle du serveur. Cette vulnérabilité a été exploitée sur Cisco Expressway, ouvrant l’accès au réseau interne. Elle correspond à la tactique « Exécution de code » du cadre MITRE ATT&amp;CK et à la catégorie « Injection » d’OWASP.</p>
-<h3>Quiz</h3>
-<p>• Quel produit Cisco doit être mis à jour immédiatement ? → Cisco Expressway.</p>
-<p>• Quelle action immédiate faut‑il prendre sur les services de gestion à distance de GL.iNet ? → Désactiver ou sécuriser l’accès distant et appliquer les correctifs disponibles.</p>
-<h3>À la une</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/cisa-flags-critical-cisco-expressway-rce-flaw-as-actively-exploited/">CISA flags critical Cisco RCE flaw as actively exploited in attacks</a> — BleepingComputer</p>
-<h3>Alertes et failles critiques</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/">Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices</a> — BleepingComputer</p>
-<h3>Incidents et fuites de données</h3>
-<p>• <a href="https://www.zataz.com/cyberattaque-a-chambourcy-inc-ransom-revendique-lattaque/">Cyberattaque à Chambourcy : INC Ransom revendique l’attaque</a> — Zataz</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/">Cleverbridge warns hackers stole credit card numbers, CVVs in data breach</a> — BleepingComputer</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>
