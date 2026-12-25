@@ -1,5 +1,144 @@
 [
  {
+  "date": "2026-12-25",
+  "title": "CyberVeille du 25/12/2026",
+  "guid": "cyberveille-2026-12-25",
+  "seconds": 536,
+  "bytes": 4287210,
+  "chapters": "chapters/2026-12-25.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+      "source": "CERT-FR Alertes"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Maty : près de deux millions de personnes ciblées par une fuite présumée",
+      "url": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
+      "source": "Zataz"
+     },
+     {
+      "title": "MaQuestionMedicale : une fuite de données revendiquée",
+      "url": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "source": "The Hacker News"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "L’IA peut enchaîner plusieurs failles sur un même serveur, rendant indispensable la mise à jour immédiate des services exposés.",
+   "a_retenir": [
+    "PaperCut NG et MF, exposés à Internet, sont visés par des attaques zero‑day orchestrées par IA.",
+    "Un attaquant peut injecter du code pour rediriger les impressions ou extraire des documents confidentiels.",
+    "Installez la mise à jour de sécurité dès sa disponibilité pour fermer les failles exploitées."
+   ],
+   "concept": {
+    "nom": "Chaînage IA de vulnérabilités",
+    "explication": "C’est l’utilisation d’outils d’IA pour générer automatiquement des requêtes qui exploitent successivement plusieurs vulnérabilités d’un même système. Imaginez un voleur qui, grâce à un GPS, trouve la porte la plus faible, la franchit, puis découvre une autre faille à l’intérieur et continue ainsi. Dans le cas de PaperCut, l’IA crée des requêtes qui enchaînent les failles du serveur NG/MF pour prendre le contrôle. Cette technique correspond à la tactique « Exécution de code » du framework MITRE ATT&CK et à la catégorie « Injection » du projet OWASP."
+   },
+   "quiz": [
+    {
+     "question": "Quel produit PaperCut doit être mis à jour immédiatement après la découverte des attaques IA ?",
+     "reponse": "Les serveurs PaperCut NG et MF."
+    },
+    {
+     "question": "Quelle technique les hackers utilisent‑ils pour enchaîner les failles sur ces serveurs ?",
+     "reponse": "Des requêtes générées par intelligence artificielle."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-25.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-25/cyberveille-2026-12-25.mp3"
+ },
+ {
   "date": "2026-12-24",
   "title": "CyberVeille du 24/12/2026",
   "guid": "cyberveille-2026-12-24",
@@ -960,7 +1099,7 @@
    },
    "quiz": []
   },
-  "audio": "audio/cyberveille-2026-12-18.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-18/cyberveille-2026-12-18.mp3"
  },
  {
@@ -4161,174 +4300,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-25/cyberveille-2026-11-25.mp3"
- },
- {
-  "date": "2026-11-24",
-  "title": "CyberVeille du 24/11/2026",
-  "guid": "cyberveille-2026-11-24",
-  "seconds": 579,
-  "bytes": 4630009,
-  "chapters": "chapters/2026-11-24.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "CVE-2026-133968 — Project MONAI MONAI Label exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-134624 — N-able MailAssure exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134624",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
-      "url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "Microsoft Azure flaw exploited to steal customers' API credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-      "url": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
-      "url": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "Spanish LaLiga confirms hackers stole soccer fans’ personal data",
-      "url": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "South Korea’s power giant KEPCO confirms data breach impacting 1.5 million",
-      "url": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Cyberattaque contre AAAEP : 585 000 personnes exposées ?",
-      "url": "https://www.zataz.com/cyberattaque-contre-aaaep-585-000-personnes-exposees/",
-      "source": "Zataz"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
-      "url": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-      "url": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "BlackHatSect0r : phishing bancaire, extorsion et industrie",
-      "url": "https://www.zataz.com/blackhatsect0r-phishing-bancaire-extorsion-et-industrie/",
-      "source": "Zataz"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Multiples vulnérabilités dans SPIP (23 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1599/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (23 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1600/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans Laravel (23 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1601/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans Roundcube Webmail (23 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1602/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "BlackHat Sector : une IA offensive à louer pour 500 €",
-      "url": "https://www.zataz.com/blackhat-sector-une-ia-offensive-a-louer-pour-500-e/",
-      "source": "Zataz"
-     },
-     {
-      "title": "Cyberespionnage en Bulgarie, 62 millions de pages volées",
-      "url": "https://www.zataz.com/cyberespionnage-en-bulgarie-62-millions-de-pages-volees/",
-      "source": "Zataz"
-     },
-     {
-      "title": "Courtiers en or piratés, dix personnes mises en examen",
-      "url": "https://www.zataz.com/courtiers-en-or-pirates-dix-personnes-mises-en-examen/",
-      "source": "Zataz"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Appliquez immédiatement les correctifs ; même un produit de niche peut devenir une porte d’entrée critique.",
-   "a_retenir": [
-    "MONAI Label permet à un attaquant non authentifié d’écrire des fichiers hors du répertoire prévu, créant un point d’exécution de code à distance.",
-    "N‑able MailAssure souffre d’un SSRF via un compte API authentifié, donnant accès aux services internes et à l’injection de données.",
-    "La faille d’Azure API Management expose les identifiants d’API stockés, facilitant le vol de secrets d’accès dans le cloud."
-   ],
-   "concept": {
-    "nom": "Server‑Side Request Forgery (SSRF)",
-    "explication": "Le SSRF est une vulnérabilité où l’application effectue des requêtes HTTP vers des adresses contrôlées par l’attaquant, contournant les contrôles réseau. Imaginez un serveur qui, au lieu d’envoyer un mail, est trompé pour appeler votre propre machine interne ; l’attaquant peut alors scanner ou injecter des données dans le réseau interne. Dans le sujet du jour, le SSRF de N‑able MailAssume permet de toucher des bases de données ou services internes. Cette technique correspond à la catégorie « Attaques de réseau interne » du framework MITRE ATT&CK."
-   },
-   "quiz": [
-    {
-     "question": "Quelle vulnérabilité de MONAI Label permet l’exécution de code à distance ?",
-     "reponse": "L’écriture arbitraire de fichiers hors du répertoire prévu."
-    },
-    {
-     "question": "Quel type d’attaque a été exploité dans Azure API Management pour voler des secrets ?",
-     "reponse": "Le vol d’identifiants d’API stockés, une compromission de secrets d’accès."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-24/cyberveille-2026-11-24.mp3"
  }
 ]
