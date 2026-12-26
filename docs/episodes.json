@@ -1,5 +1,99 @@
 [
  {
+  "date": "2026-12-26",
+  "title": "CyberVeille du 26/12/2026",
+  "guid": "cyberveille-2026-12-26",
+  "seconds": 522,
+  "bytes": 4174009,
+  "chapters": "chapters/2026-12-26.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "source": "The Hacker News"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Mettre à jour immédiatement les images Docker contenant des composants critiques, comme Adminer, évite une porte d’entrée RCE exploitable sans aucune authentification.",
+   "a_retenir": [
+    "Adminer version 6.3.4 corrige une exécution de code à distance qui s’activait dès la page de connexion, même sans compte.",
+    "L’image Docker officielle d’Adminer était vulnérable ; il faut la remplacer par la version corrigée pour sécuriser les environnements de dev et de prod.",
+    "Un skimmer WebRTC a capté les données de carte sur le site de paiement de Supré, les clients doivent donc surveiller leurs relevés bancaires."
+   ],
+   "concept": {
+    "nom": "WebRTC skimmer",
+    "explication": "Un WebRTC skimmer est un script malveillant qui exploite les flux audio/vidéo du navigateur pour intercepter les données saisies dans un formulaire, comme les numéros de carte. Imaginez un microphone caché qui écoute chaque mot prononcé ; ici le script écoute chaque frappe sur la page de paiement. Dans l’épisode, il a été installé sur la page de paiement de Supré et a volé les informations de paiement pendant plus de six semaines. Cette technique relève de la catégorie « Injection de code côté client » du OWASP Top 10."
+   },
+   "quiz": [
+    {
+     "question": "Quelle version d’Adminer corrige la faille d’exécution de code à distance ?",
+     "reponse": "La version 6.3.4."
+    },
+    {
+     "question": "Quel type de malware a été utilisé pour voler les données de carte sur le site de Supré ?",
+     "reponse": "Un skimmer WebRTC."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-26.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-26/cyberveille-2026-12-26.mp3"
+ },
+ {
   "date": "2026-12-25",
   "title": "CyberVeille du 25/12/2026",
   "guid": "cyberveille-2026-12-25",
@@ -974,7 +1068,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-12-19.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-19/cyberveille-2026-12-19.mp3"
  },
  {
@@ -4116,189 +4210,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-26/cyberveille-2026-11-26.mp3"
- },
- {
-  "date": "2026-11-25",
-  "title": "CyberVeille du 25/11/2026",
-  "guid": "cyberveille-2026-11-25",
-  "seconds": 619,
-  "bytes": 4949881,
-  "chapters": "chapters/2026-11-25.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "CVE-2026-132224 — Optimizely Web Experimentation exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-131914 — Idunno AntiCsrf exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
-      "source": "CISA KEV"
-     },
-     {
-      "title": "CVE-2026-132165 — Drupal Core exploitée activement",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-      "source": "CISA KEV"
-     }
-    ]
-   },
-   {
-    "rubric": "Alertes et failles critiques",
-    "links": [
-     {
-      "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-      "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-      "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Microsoft confirms authentication issues after November updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "McDonald's Japan data breach exposes customer location information",
-      "url": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "European Commission confirms data theft in EU Academy breach",
-      "url": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Radware discloses breach exposing customer cloud access keys",
-      "url": "https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Rackspace shuts down Spot cloud platform after security breach",
-      "url": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Turnitin discloses cyberattack affecting customer-facing systems",
-      "url": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "CHU de Bordeaux et SIG Sauer ciblés par ScarlettGroup",
-      "url": "https://www.zataz.com/chu-de-bordeaux-et-sig-sauer-cibles-par-scarlettgroup/",
-      "source": "Zataz"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
-      "url": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "New Inception extortion gang launches large-scale vishing campaign",
-      "url": "https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Hackers compromise Check Point Servers in 22 organizations",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
-      "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
-      "url": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Hackers reportedly breached CIA intelligence analysis system",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
-      "url": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Multiples vulnérabilités dans Postfix (24 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans Google Chrome (24 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans Laravel (24 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Vulnérabilité dans les produits F5 (24 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "New Shirudo tool uses AI to shield unpatched Linux systems from exploits",
-      "url": "https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity",
-      "url": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
-      "source": "The Hacker News"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Appliquez les correctifs dès qu’ils sont disponibles pour les plateformes Web largement déployées, sinon vous exposez vos utilisateurs à des scripts malveillants.",
-   "a_retenir": [
-    "Optimizely Web Experimentation permet l’injection JavaScript, donc corrigez immédiatement la faille d’inscription.",
-    "Idunno AntiCsrf souffre d’une désérialisation non fiable, arrêtez son usage ou migrez vers une version sécurisée.",
-    "Drupal Core expose une exécution de code via install.php, appliquez les mesures d’atténuation du projet sans tarder."
-   ],
-   "concept": {
-    "nom": "Vishing",
-    "explication": "Le vishing est le phishing réalisé par appel téléphonique, où l’attaquant se fait passer pour une entité légitime afin de soutirer des identifiants. Imaginez un faux appel du service IT qui vous demande votre mot de passe SSO ; c’est la même technique que le phishing par email, mais par la voix. Dans l’épisode, le groupe INCEPTION utilise le vishing pour récupérer des identifiants SSO de grandes entreprises. Cette technique relève de la catégorie « Ingénierie sociale » du cadre MITRE ATT&CK."
-   },
-   "quiz": [
-    {
-     "question": "Quelle plateforme Web a été signalée avec une injection de code JavaScript dans le processus d’inscription ?",
-     "reponse": "Optimizely Web Experimentation."
-    },
-    {
-     "question": "Quel groupe d’extorsion a changé de nom et utilise le vishing pour voler des identifiants SSO ?",
-     "reponse": "Le groupe INCEPTION, anciennement lié à ShinyHunters."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-25/cyberveille-2026-11-25.mp3"
  }
 ]

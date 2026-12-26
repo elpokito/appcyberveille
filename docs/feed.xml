@@ -9,12 +9,44 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:18:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:56:21 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 26/12/2026</title>
+      <guid isPermaLink="false">cyberveille-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 06:56:21 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-26/cyberveille-2026-12-26.mp3" length="4174009" type="audio/mpeg"/>
+      <itunes:duration>00:08:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-26.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Mettre à jour immédiatement les images Docker contenant des composants critiques, comme Adminer, évite une porte d’entrée RCE exploitable sans aucune authentification.</p>
+<p>• Adminer version 6.3.4 corrige une exécution de code à distance qui s’activait dès la page de connexion, même sans compte.</p>
+<p>• L’image Docker officielle d’Adminer était vulnérable ; il faut la remplacer par la version corrigée pour sécuriser les environnements de dev et de prod.</p>
+<p>• Un skimmer WebRTC a capté les données de carte sur le site de paiement de Supré, les clients doivent donc surveiller leurs relevés bancaires.</p>
+<h3>Le concept du jour</h3>
+<p>WebRTC skimmer : Un WebRTC skimmer est un script malveillant qui exploite les flux audio/vidéo du navigateur pour intercepter les données saisies dans un formulaire, comme les numéros de carte. Imaginez un microphone caché qui écoute chaque mot prononcé ; ici le script écoute chaque frappe sur la page de paiement. Dans l’épisode, il a été installé sur la page de paiement de Supré et a volé les informations de paiement pendant plus de six semaines. Cette technique relève de la catégorie « Injection de code côté client » du OWASP Top 10.</p>
+<h3>Quiz</h3>
+<p>• Quelle version d’Adminer corrige la faille d’exécution de code à distance ? → La version 6.3.4.</p>
+<p>• Quel type de malware a été utilisé pour voler les données de carte sur le site de Supré ? → Un skimmer WebRTC.</p>
+<h3>À la une</h3>
+<p>• <a href="https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html">Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version</a> — The Hacker News</p>
+<h3>Alertes et failles critiques</h3>
+<p>• <a href="https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html">Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track</a> — The Hacker News</p>
+<h3>Incidents et fuites de données</h3>
+<p>• <a href="https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html">WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html">Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</a> — The Hacker News</p>
+<h3>Menaces et groupes d&#x27;attaquants</h3>
+<p>• <a href="https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html">Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html">INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</a> — The Hacker News</p>
+<h3>En bref</h3>
+<p>• <a href="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html">Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</a> — The Hacker News</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 25/12/2026</title>
       <guid isPermaLink="false">cyberveille-2026-12-25</guid>
@@ -1217,56 +1249,6 @@
 <p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/">Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)</a> — CERT-FR Avis</p>
 <p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/">Microsoft fixes Microsoft 365 bug blocking access to Office apps</a> — BleepingComputer</p>
 <p>• <a href="https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html">Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products</a> — The Hacker News</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 25/11/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 09:29:51 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-25/cyberveille-2026-11-25.mp3" length="4949881" type="audio/mpeg"/>
-      <itunes:duration>00:10:19</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-11-25.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Appliquez les correctifs dès qu’ils sont disponibles pour les plateformes Web largement déployées, sinon vous exposez vos utilisateurs à des scripts malveillants.</p>
-<p>• Optimizely Web Experimentation permet l’injection JavaScript, donc corrigez immédiatement la faille d’inscription.</p>
-<p>• Idunno AntiCsrf souffre d’une désérialisation non fiable, arrêtez son usage ou migrez vers une version sécurisée.</p>
-<p>• Drupal Core expose une exécution de code via install.php, appliquez les mesures d’atténuation du projet sans tarder.</p>
-<h3>Le concept du jour</h3>
-<p>Vishing : Le vishing est le phishing réalisé par appel téléphonique, où l’attaquant se fait passer pour une entité légitime afin de soutirer des identifiants. Imaginez un faux appel du service IT qui vous demande votre mot de passe SSO ; c’est la même technique que le phishing par email, mais par la voix. Dans l’épisode, le groupe INCEPTION utilise le vishing pour récupérer des identifiants SSO de grandes entreprises. Cette technique relève de la catégorie « Ingénierie sociale » du cadre MITRE ATT&amp;CK.</p>
-<h3>Quiz</h3>
-<p>• Quelle plateforme Web a été signalée avec une injection de code JavaScript dans le processus d’inscription ? → Optimizely Web Experimentation.</p>
-<p>• Quel groupe d’extorsion a changé de nom et utilise le vishing pour voler des identifiants SSO ? → Le groupe INCEPTION, anciennement lié à ShinyHunters.</p>
-<h3>À la une</h3>
-<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132224">CVE-2026-132224 — Optimizely Web Experimentation exploitée activement</a> — CISA KEV</p>
-<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-131914">CVE-2026-131914 — Idunno AntiCsrf exploitée activement</a> — CISA KEV</p>
-<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-132165">CVE-2026-132165 — Drupal Core exploitée activement</a> — CISA KEV</p>
-<h3>Alertes et failles critiques</h3>
-<p>• <a href="https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html">VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html">Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/">Microsoft confirms authentication issues after November updates</a> — BleepingComputer</p>
-<h3>Incidents et fuites de données</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/">McDonald&#x27;s Japan data breach exposes customer location information</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/">European Commission confirms data theft in EU Academy breach</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/radware-discloses-breach-exposing-customer-cloud-access-keys/">Radware discloses breach exposing customer cloud access keys</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/">Rackspace shuts down Spot cloud platform after security breach</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/">Turnitin discloses cyberattack affecting customer-facing systems</a> — BleepingComputer</p>
-<p>• <a href="https://www.zataz.com/chu-de-bordeaux-et-sig-sauer-cibles-par-scarlettgroup/">CHU de Bordeaux et SIG Sauer ciblés par ScarlettGroup</a> — Zataz</p>
-<h3>Menaces et groupes d&#x27;attaquants</h3>
-<p>• <a href="https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html">Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/">New Inception extortion gang launches large-scale vishing campaign</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/">Hackers compromise Check Point Servers in 22 organizations</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html">Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html">Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/">Hackers reportedly breached CIA intelligence analysis system</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html">Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns</a> — The Hacker News</p>
-<h3>En bref</h3>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1610/">Multiples vulnérabilités dans Postfix (24 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1608/">Vulnérabilité dans Google Chrome (24 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1609/">Vulnérabilité dans Laravel (24 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1612/">Vulnérabilité dans les produits F5 (24 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/new-shirudo-tool-uses-ai-to-shield-unpatched-linux-systems-from-exploits/">New Shirudo tool uses AI to shield unpatched Linux systems from exploits</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html">Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity</a> — The Hacker News</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>
