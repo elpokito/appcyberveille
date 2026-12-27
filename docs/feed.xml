@@ -9,12 +9,38 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:56:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:46:53 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 27/12/2026</title>
+      <guid isPermaLink="false">cyberveille-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 06:46:53 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-27/cyberveille-2026-12-27.mp3" length="3319520" type="audio/mpeg"/>
+      <itunes:duration>00:06:55</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-27.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Une fuite de données de cartes, même partielle, rend les numéros et CVV exploitables immédiatement, il faut réagir vite.</p>
+<p>• Les détenteurs de cartes Nex i voient leurs numéros et CVV exposés, risque de fraude en ligne.</p>
+<p>• Les banques et commerçants subissent des pertes quand les fraudeurs utilisent ces données volées.</p>
+<p>• Surveillez vos relevés et signalez toute transaction suspecte dès que vous êtes informé.</p>
+<h3>Le concept du jour</h3>
+<p>Attaque alimentée par l&#x27;intelligence artificielle : Une attaque IA utilise des modèles d&#x27;apprentissage pour automatiser la recherche de vulnérabilités ou générer des scripts d&#x27;intrusion, comme l&#x27;outil ARTEX qui a paralysé Orlando Health. Imaginez un hacker qui confie à un robot la tâche de tester des milliers de cibles en quelques minutes. Cette technique accélère la compromission des systèmes, relevant de la catégorie &quot;Exécution&quot; du MITRE ATT&amp;CK.</p>
+<h3>Quiz</h3>
+<p>• Quel type d&#x27;information sensible a été volé chez Nex i ? → Les numéros de carte et les codes de vérification (CVV).</p>
+<p>• Quel nom porte l&#x27;attaque IA qui a touché Orlando Health ? → ARTEX.</p>
+<h3>À la une</h3>
+<p>• <a href="https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html">Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</a> — The Hacker News</p>
+<h3>Incidents et fuites de données</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</a> — BleepingComputer</p>
+<h3>En bref</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/">Kali Linux 2026.4 released with 5 new tools, GNOME 51</a> — BleepingComputer</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 26/12/2026</title>
       <guid isPermaLink="false">cyberveille-2026-12-26</guid>
@@ -1206,49 +1232,6 @@
 <p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/">Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)</a> — CERT-FR Avis</p>
 <p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/">Vulnérabilité dans Mattermost Server (26 novembre 2026)</a> — CERT-FR Avis</p>
 <p>• <a href="https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/">OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug</a> — BleepingComputer</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 26/11/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 09:07:28 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-26/cyberveille-2026-11-26.mp3" length="4104376" type="audio/mpeg"/>
-      <itunes:duration>00:08:33</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-11-26.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Les failles d’injection et d’authentification dans les produits d’infrastructure permettent une prise de contrôle rapide ; appliquez les correctifs dès qu’ils sont publiés.</p>
-<p>• Juniper Session Smart Conductor/Router subit une injection de commandes OS via l’identifiant d’un minion Salt ; mettez à jour le firmware immédiatement.</p>
-<p>• Xen Orchestra laisse passer un jeton JSON vide, contournant l’authentification ; renforcez la validation des entrées et appliquez le correctif.</p>
-<p>• Les contrôleurs Danfoss AK‑SM 800A divulguent IP internes et noms d’utilisateurs à cause d’une authentification défaillante ; déployez les mitigations et surveillez les fuites.</p>
-<h3>Le concept du jour</h3>
-<p>Broken Access Control : Le Broken Access Control désigne l’incapacité d’un système à appliquer correctement les droits d’accès, laissant un utilisateur non autorisé accéder à des fonctions ou données réservées. Imaginez une porte qui s’ouvre même si la clé est fausse ; l’attaquant franchit alors la barrière. Dans l’épisode, le contournement d’authentification de Xen Orchestra et la fuite d’informations de Danfoss illustrent ce défaut. Cette faiblesse correspond à la catégorie « Contrôle d’accès défaillant » du OWASP Top 10.</p>
-<h3>À la une</h3>
-<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-103406">CVE-2026-103406 — Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router exploitée activement</a> — CISA KEV</p>
-<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133469">CVE-2026-133469 — Vates Xen Orchestra exploitée activement</a> — CISA KEV</p>
-<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-41450">CVE-2025-41450 — Danfoss AK-SM 800A Series exploitée activement</a> — CISA KEV</p>
-<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-133324">CVE-2026-133324 — Mitel MiCollab exploitée activement</a> — CISA KEV</p>
-<h3>Alertes et failles critiques</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/">Hackers now exploit critical Drupal RCE flaw to hijack sites</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html">Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html">Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/">Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks</a> — BleepingComputer</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1621/">Vulnérabilité dans Palo Alto Networks PAN-OS (25 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html">Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-supply-chain-flaws-in-network-appliances/">InfraTrust warns of exploited supply chain flaws in network appliances</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html">Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html">13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/">CISA warns of critical unpatched flaw in Danfoss refrigeration controllers</a> — BleepingComputer</p>
-<h3>Incidents et fuites de données</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/">1Password customer data stolen after employee GitHub account breach</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html">1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach</a> — The Hacker News</p>
-<h3>En bref</h3>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1615/">Multiples vulnérabilités dans Tenable Enclave Security (25 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1616/">Multiples vulnérabilités dans les produits Mozilla (25 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1617/">Vulnérabilité dans Laravel (25 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/">Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-blank-dialog-that-made-microsoft-365-office-apps-unusable/">Microsoft fixes Microsoft 365 bug blocking access to Office apps</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html">Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products</a> — The Hacker News</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>
