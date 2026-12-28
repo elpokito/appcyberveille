@@ -9,12 +9,42 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:46:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:38:13 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 28/12/2026</title>
+      <guid isPermaLink="false">cyberveille-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 07:38:13 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-28/cyberveille-2026-12-28.mp3" length="4347253" type="audio/mpeg"/>
+      <itunes:duration>00:09:03</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-28.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Désactivez le connecteur WebSocket d’ActiveMQ Classic ou appliquez immédiatement le correctif, sinon un attaquant peut prendre le contrôle du broker sans authentification.</p>
+<p>• Tous les brokers ActiveMQ Classic avec le connecteur WebSocket activé sont exposés à une exécution de code à distance.</p>
+<p>• Un attaquant peut envoyer des requêtes WebSocket malveillantes et contrôler le broker, compromettant les flux de messages entre services.</p>
+<p>• Mettez à jour vers les versions 5.19.13 ou 6.4.1 et désactivez le connecteur WebSocket si inutile.</p>
+<h3>Le concept du jour</h3>
+<p>WebSocket Remote Code Execution : La faille permet d’exécuter du code sur le serveur via le protocole WebSocket, un canal de communication bidirectionnel souvent laissé ouvert. Imaginez un tunnel ouvert en permanence où quiconque peut y glisser un objet dangereux ; ici l’objet est une requête spécialement formatée qui déclenche du code. Cette vulnérabilité appartient à la catégorie d’exécution de code à distance du MITRE ATT&amp;CK, sous la tactique d’« Exécution ».</p>
+<h3>Quiz</h3>
+<p>• Quel composant d’ActiveMQ doit être désactivé en urgence si le correctif n’est pas appliqué ? → Le connecteur WebSocket.</p>
+<p>• Quelle version corrigée d’ActiveMQ Classic élimine cette vulnérabilité ? → Les versions 5.19.13 et 6.4.1.</p>
+<h3>À la une</h3>
+<p>• <a href="https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html">Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled</a> — The Hacker News</p>
+<h3>Alertes et failles critiques</h3>
+<p>• <a href="https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html">Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html">Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html">Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public</a> — The Hacker News</p>
+<h3>Incidents et fuites de données</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/">Rogers warns of data breach impacting internet and TV customers</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/">Vodafone data breach exposes banking details of some UK customers</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html">Intruder Breached Mistral AI&#x27;s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</a> — The Hacker News</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 27/12/2026</title>
       <guid isPermaLink="false">cyberveille-2026-12-27</guid>
@@ -1193,45 +1223,6 @@
 <p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/">Multiples vulnérabilités dans Xen (27 novembre 2026)</a> — CERT-FR Avis</p>
 <p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1634/">Multiples vulnérabilités dans SolarWinds Serv-U (27 novembre 2026)</a> — CERT-FR Avis</p>
 <p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/">Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)</a> — CERT-FR Avis</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 27/11/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 09:21:48 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-27/cyberveille-2026-11-27.mp3" length="4308874" type="audio/mpeg"/>
-      <itunes:duration>00:08:58</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-11-27.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Une faille zéro‑day permet d’exécuter du code à distance sur Cacti sans aucune authentification, il faut bloquer l’accès web immédiatement.</p>
-<p>• Les administrateurs de Cacti doivent désactiver l’accès invité et restreindre les IP autorisées.</p>
-<p>• Un attaquant peut prendre le contrôle du serveur de supervision en quatre requêtes HTTP seulement.</p>
-<p>• La même vulnérabilité NFS du noyau Linux expose les serveurs à une prise de contrôle root à distance.</p>
-<h3>Le concept du jour</h3>
-<p>Injection de commandes via requêtes HTTP : L’injection de commandes consiste à insérer des instructions système dans des paramètres HTTP que le serveur exécute sans les filtrer. Imaginez un formulaire web où chaque champ est directement passé à la ligne de commande ; un champ malveillant peut lancer n’importe quel script. Dans le cas de Cacti, quatre requêtes HTTP suffisent à injecter et exécuter du code, ouvrant la porte à la compromission totale du serveur. Cette technique relève de la catégorie « Exécution de code à distance » du framework OWASP.</p>
-<h3>Quiz</h3>
-<p>• Quel produit open‑source de supervision réseau est affecté par la faille zéro‑day qui ne nécessite aucune authentification ? → Cacti.</p>
-<p>• Quelle ancienne vulnérabilité du noyau Linux permet à un attaquant distant d’obtenir les privilèges root ? → La faille NFS2ROOT du serveur NFS.</p>
-<h3>À la une</h3>
-<p>• <a href="https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html">Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access</a> — The Hacker News</p>
-<h3>Alertes et failles critiques</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/">New NFS2ROOT Linux flaw can let attackers gain root privileges</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/">Microsoft pushes emergency hotpatch to fix Windows Server crashes</a> — BleepingComputer</p>
-<h3>Menaces et groupes d&#x27;attaquants</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/">SYS010 malware abuses browser management to spy on Gmail, Outlook</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html">North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/">Remus malware steals Gmail messages via fake Google Sheets extension</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/">Fake paid expert interviews impersonate brands to steal Google logins</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html">Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html">ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html">Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators</a> — The Hacker News</p>
-<h3>En bref</h3>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1623/">Vulnérabilité dans Drupal (26 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1624/">Multiples vulnérabilités dans GitLab (26 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1626/">Multiples vulnérabilités dans les produits NetApp (26 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1627/">Vulnérabilité dans Mattermost Server (26 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/">OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug</a> — BleepingComputer</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>
