@@ -1,5 +1,169 @@
 [
  {
+  "date": "2026-12-29",
+  "title": "CyberVeille du 29/12/2026",
+  "guid": "cyberveille-2026-12-29",
+  "seconds": 828,
+  "bytes": 6626500,
+  "chapters": "chapters/2026-12-29.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "CVE-2026-152654 — SonicWall SMA1000 Appliances exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2026-139968 — Six Apart Movable Type exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2026-155261 — Rocket Software Rocket Terminal Emulator exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+      "source": "CISA KEV"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Cyberattaque : les aéroports de la Côte d’Azur touchés",
+      "url": "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Avantages Jeunes : 1,8 million de fiches revendiquées",
+      "url": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "source": "BleepingComputer"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Wasp : un nouveau groupe de rançonneurs entre en scène",
+      "url": "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/",
+      "source": "Zataz"
+     }
+    ]
+   },
+   {
+    "rubric": "Outils, recherche et divers",
+    "links": [
+     {
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+      "source": "CERT-FR Avis"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Restreindre l’accès aux consoles d’administration et désactiver les services exposés pour éviter les contournements d’authentification.",
+   "a_retenir": [
+    "Un attaquant peut lire et modifier la configuration d’un SonicWall SMA1000 via un canal REST API non protégé.",
+    "Le CMS Movable Type permet l’exécution de code Perl arbitraire sans aucune authentification.",
+    "Le terminal Rocket Software Web expose une fonction qui sert de proxy WebSocket, ouvrant des connexions TCP vers l’intérieur du réseau."
+   ],
+   "concept": {
+    "nom": "Contournement d’authentification API",
+    "explication": "Un contournement d’authentification API se produit quand un service expose une interface (souvent REST) qui ne vérifie pas correctement l’identité du client. Imaginez une porte de service qui resterait ouverte parce que la serrure a été oubliée ; n’importe qui peut entrer. Dans le cas du SonicWall, l’API de gestion permet de lire et modifier la configuration sans login, ce qui correspond à la tactique « Exploitation des API non authentifiées » du cadre MITRE ATT&CK, classée sous « Exploitation des services Web »."
+   },
+   "quiz": [
+    {
+     "question": "Quelle mesure immédiate doit‑on appliquer sur les appliances SonicWall pour bloquer le contournement d’authentification ?",
+     "reponse": "Restreindre l’accès à la console de gestion et désactiver le service SSH exposé."
+    },
+    {
+     "question": "Quel type d’attaque le terminal Rocket Software permet‑il lorsqu’on exploite sa fonction vulnérable ?",
+     "reponse": "Utiliser le serveur comme proxy WebSocket pour établir des connexions TCP vers des cibles internes."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-29.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-29/cyberveille-2026-12-29.mp3"
+ },
+ {
   "date": "2026-12-28",
   "title": "CyberVeille du 28/12/2026",
   "guid": "cyberveille-2026-12-28",
@@ -874,7 +1038,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-12-22.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-22/cyberveille-2026-12-22.mp3"
  },
  {
@@ -3965,114 +4129,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-29/cyberveille-2026-11-29.mp3"
- },
- {
-  "date": "2026-11-28",
-  "title": "CyberVeille du 28/11/2026",
-  "guid": "cyberveille-2026-11-28",
-  "seconds": 446,
-  "bytes": 3571437,
-  "chapters": "chapters/2026-11-28.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "source": "The Hacker News"
-     },
-     {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans SolarWinds Serv-U (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1634/",
-      "source": "CERT-FR Avis"
-     },
-     {
-      "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)",
-      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/",
-      "source": "CERT-FR Avis"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Renforcez immédiatement l’isolation et l’authentification des segments cloud dès la première alerte d’intrusion.",
-   "a_retenir": [
-    "Les systèmes Cloud One de l’US Air Force sont compromis ; isolez les segments affectés et réinitialisez les accès privilégiés.",
-    "Les fuites chez Boston Scientific et pCloud montrent que l’accès non autorisé aux données sensibles nécessite une surveillance continue des comptes.",
-    "Les attaques de chaîne d’approvisionnement, comme celle de Q‑Dir, soulignent l’importance de vérifier l’intégrité des mises à jour logicielles."
-   ],
-   "concept": {
-    "nom": "Attaque de chaîne d’approvisionnement",
-    "explication": "Une attaque de chaîne d’approvisionnement consiste à compromettre un composant ou un service tiers pour infecter les victimes lors de la distribution légitime. Imaginez qu’un fabricant de pièces détachées insère un dispositif défectueux dans un produit avant qu’il n’arrive au client ; de même, les hackers ont modifié les installateurs de Q‑Dir et DesktopOK. Cette technique a permis d’injecter un malware d’accès à distance dans les téléchargements officiels, contournant les contrôles habituels. Elle correspond à la catégorie « Supply Chain Compromise » du framework MITRE ATT&CK."
-   },
-   "quiz": [
-    {
-     "question": "Quel service cloud de l’armée américaine a été pénétré par les hackers ?",
-     "reponse": "Le service cloud Cloud One de l’armée de l’air."
-    },
-    {
-     "question": "Quel type d’attaque a infecté les téléchargements de Q‑Dir et DesktopOK ?",
-     "reponse": "Une attaque de chaîne d’approvisionnement."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-28/cyberveille-2026-11-28.mp3"
  }
 ]

@@ -9,12 +9,58 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:38:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:55:45 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 29/12/2026</title>
+      <guid isPermaLink="false">cyberveille-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 07:55:45 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-29/cyberveille-2026-12-29.mp3" length="6626500" type="audio/mpeg"/>
+      <itunes:duration>00:13:48</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-29.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Restreindre l’accès aux consoles d’administration et désactiver les services exposés pour éviter les contournements d’authentification.</p>
+<p>• Un attaquant peut lire et modifier la configuration d’un SonicWall SMA1000 via un canal REST API non protégé.</p>
+<p>• Le CMS Movable Type permet l’exécution de code Perl arbitraire sans aucune authentification.</p>
+<p>• Le terminal Rocket Software Web expose une fonction qui sert de proxy WebSocket, ouvrant des connexions TCP vers l’intérieur du réseau.</p>
+<h3>Le concept du jour</h3>
+<p>Contournement d’authentification API : Un contournement d’authentification API se produit quand un service expose une interface (souvent REST) qui ne vérifie pas correctement l’identité du client. Imaginez une porte de service qui resterait ouverte parce que la serrure a été oubliée ; n’importe qui peut entrer. Dans le cas du SonicWall, l’API de gestion permet de lire et modifier la configuration sans login, ce qui correspond à la tactique « Exploitation des API non authentifiées » du cadre MITRE ATT&amp;CK, classée sous « Exploitation des services Web ».</p>
+<h3>Quiz</h3>
+<p>• Quelle mesure immédiate doit‑on appliquer sur les appliances SonicWall pour bloquer le contournement d’authentification ? → Restreindre l’accès à la console de gestion et désactiver le service SSH exposé.</p>
+<p>• Quel type d’attaque le terminal Rocket Software permet‑il lorsqu’on exploite sa fonction vulnérable ? → Utiliser le serveur comme proxy WebSocket pour établir des connexions TCP vers des cibles internes.</p>
+<h3>À la une</h3>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-152654">CVE-2026-152654 — SonicWall SMA1000 Appliances exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-139968">CVE-2026-139968 — Six Apart Movable Type exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-155261">CVE-2026-155261 — Rocket Software Rocket Terminal Emulator exploitée activement</a> — CISA KEV</p>
+<h3>Alertes et failles critiques</h3>
+<p>• <a href="https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html">PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html">Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html">mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server</a> — The Hacker News</p>
+<h3>Incidents et fuites de données</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/">Mistral AI discloses breach, asks users to rotate credentials</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html">Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation</a> — The Hacker News</p>
+<p>• <a href="https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/">Cyberattaque : les aéroports de la Côte d’Azur touchés</a> — Zataz</p>
+<p>• <a href="https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/">Avantages Jeunes : 1,8 million de fiches revendiquées</a> — Zataz</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/">Academic publishing giant Springer Nature hit by cyberattack</a> — BleepingComputer</p>
+<h3>Menaces et groupes d&#x27;attaquants</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/">HaloPSA urges self-hosted users to go offline amid zero-day attacks</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html">Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html">Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens</a> — The Hacker News</p>
+<p>• <a href="https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/">Wasp : un nouveau groupe de rançonneurs entre en scène</a> — Zataz</p>
+<h3>Outils, recherche et divers</h3>
+<p>• <a href="https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html">CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package&#x27;s SVG Logo</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html">Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html">React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget</a> — The Hacker News</p>
+<h3>En bref</h3>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/">Vulnérabilité dans Forgejo (28 décembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/">Multiples vulnérabilités dans easypanel (28 décembre 2026)</a> — CERT-FR Avis</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 28/12/2026</title>
       <guid isPermaLink="false">cyberveille-2026-12-28</guid>
@@ -1188,41 +1234,6 @@
 <p>• Quelle action immédiate doit être faite sur les comptes affectés ? → Réinitialiser les mots de passe et renforcer les contrôles d’accès.</p>
 <h3>À la une</h3>
 <p>• <a href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/">College Board confirms data breach after unauthorized password changes</a> — BleepingComputer</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 28/11/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 08:38:35 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-28/cyberveille-2026-11-28.mp3" length="3571437" type="audio/mpeg"/>
-      <itunes:duration>00:07:26</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-11-28.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Renforcez immédiatement l’isolation et l’authentification des segments cloud dès la première alerte d’intrusion.</p>
-<p>• Les systèmes Cloud One de l’US Air Force sont compromis ; isolez les segments affectés et réinitialisez les accès privilégiés.</p>
-<p>• Les fuites chez Boston Scientific et pCloud montrent que l’accès non autorisé aux données sensibles nécessite une surveillance continue des comptes.</p>
-<p>• Les attaques de chaîne d’approvisionnement, comme celle de Q‑Dir, soulignent l’importance de vérifier l’intégrité des mises à jour logicielles.</p>
-<h3>Le concept du jour</h3>
-<p>Attaque de chaîne d’approvisionnement : Une attaque de chaîne d’approvisionnement consiste à compromettre un composant ou un service tiers pour infecter les victimes lors de la distribution légitime. Imaginez qu’un fabricant de pièces détachées insère un dispositif défectueux dans un produit avant qu’il n’arrive au client ; de même, les hackers ont modifié les installateurs de Q‑Dir et DesktopOK. Cette technique a permis d’injecter un malware d’accès à distance dans les téléchargements officiels, contournant les contrôles habituels. Elle correspond à la catégorie « Supply Chain Compromise » du framework MITRE ATT&amp;CK.</p>
-<h3>Quiz</h3>
-<p>• Quel service cloud de l’armée américaine a été pénétré par les hackers ? → Le service cloud Cloud One de l’armée de l’air.</p>
-<p>• Quel type d’attaque a infecté les téléchargements de Q‑Dir et DesktopOK ? → Une attaque de chaîne d’approvisionnement.</p>
-<h3>À la une</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/">US Air Force cloud platform reportedly hacked in latest federal breach</a> — BleepingComputer</p>
-<h3>Incidents et fuites de données</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/">New Boston Scientific data breach exposes personal, medical info</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/">pCloud confirms password manager hack after suspicious login alerts</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/">SAP confirms security incident after suspicious GitHub activity</a> — BleepingComputer</p>
-<h3>Menaces et groupes d&#x27;attaquants</h3>
-<p>• <a href="https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html">Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html">Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html">Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control</a> — The Hacker News</p>
-<h3>En bref</h3>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1630/">Multiples vulnérabilités dans Synology DSM et DSM Enterprise (27 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/">Multiples vulnérabilités dans Xen (27 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1634/">Multiples vulnérabilités dans SolarWinds Serv-U (27 novembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1636/">Multiples vulnérabilités dans le noyau Linux de Red Hat (27 novembre 2026)</a> — CERT-FR Avis</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>
