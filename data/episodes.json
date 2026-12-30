@@ -1,5 +1,156 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "CyberVeille du 30/12/2026",
+  "guid": "cyberveille-2026-12-30",
+  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-30/cyberveille-2026-12-30.mp3",
+  "bytes": 4947193,
+  "seconds": 618,
+  "pub_date": "Wed, 30 Dec 2026 07:34:13 +0000",
+  "chapters_path": "chapters/2026-12-30.json",
+  "asset": "cyberveille-2026-12-30.mp3",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "CVE-2026-161211 — Validator Nu.Validator exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2026-52728 — pluginsGLPI GenericObject exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2020-15175 — GLPI Project / Teclib GLPI exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2026-149358 — CAREL boss Supervisors exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "France Alumni victime d’un vol de données personnelles",
+      "url": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Crypto.com, 2,9 millions d’adresses électroniques à vendre",
+      "url": "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/",
+      "source": "Zataz"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "Guerre des forums pirates : DarkForums pris pour cible",
+      "url": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/",
+      "source": "Zataz"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Voided : un pirate pirate des pirates et vol 14 435 comptes",
+      "url": "https://www.zataz.com/voided/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Hidden Claude Code data collector used on less than 10% of users",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "source": "BleepingComputer"
+     }
+    ]
+   }
+  ],
+  "memo": {
+   "fil_rouge": "Une fonction critique accessible sans authentification doit être corrigée immédiatement, sinon l’attaquant prend le contrôle du serveur.",
+   "a_retenir": [
+    "Nu.Validator permet à un attaquant non authentifié d’injecter un schéma malveillant et d’exécuter du code sur le serveur web.",
+    "Le plugin GenericObject de GLPI et le point d’accès image.send.php permettent d’injecter du PHP et de supprimer le .htaccess, exposant logs et sessions administratives.",
+    "Les superviseurs CAREL boss intègrent des identifiants faibles, offrant un accès administrateur à quiconque atteint l’interface web de gestion industrielle."
+   ],
+   "concept": {
+    "nom": "Injection de schéma XML",
+    "explication": "L’injection de schéma XML consiste à fournir un fichier de schéma (XSD) manipulé qui, lorsqu’il est validé, déclenche du code malveillant sur le serveur. Imaginez un formulaire qui accepte un plan de construction ; si l’architecte soumet un plan contenant des pièces cachées, le logiciel l’exécute comme s’il était légitime. Dans le cas de Nu.Validator, l’attaquant injecte un schéma contenant du code, ce qui conduit à une exécution à distance. Cette technique relève de la catégorie « Exécution de code à distance » du MITRE ATT&CK."
+   },
+   "quiz": [
+    {
+     "question": "Quel service permettait l’injection de schéma menant à l’exécution de code arbitraire?",
+     "reponse": "Nu.Validator."
+    },
+    {
+     "question": "Quelle faiblesse des superviseurs CAREL offrait un accès administrateur sans restriction?",
+     "reponse": "Des identifiants faibles intégrés dans l’interface web."
+    }
+   ]
+  },
+  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Une fonction critique accessible sans authentification doit être corrigée immédiatement, sinon l’attaquant prend le contrôle du serveur.</p>\n<p>• Nu.Validator permet à un attaquant non authentifié d’injecter un schéma malveillant et d’exécuter du code sur le serveur web.</p>\n<p>• Le plugin GenericObject de GLPI et le point d’accès image.send.php permettent d’injecter du PHP et de supprimer le .htaccess, exposant logs et sessions administratives.</p>\n<p>• Les superviseurs CAREL boss intègrent des identifiants faibles, offrant un accès administrateur à quiconque atteint l’interface web de gestion industrielle.</p>\n<h3>Le concept du jour</h3>\n<p>Injection de schéma XML : L’injection de schéma XML consiste à fournir un fichier de schéma (XSD) manipulé qui, lorsqu’il est validé, déclenche du code malveillant sur le serveur. Imaginez un formulaire qui accepte un plan de construction ; si l’architecte soumet un plan contenant des pièces cachées, le logiciel l’exécute comme s’il était légitime. Dans le cas de Nu.Validator, l’attaquant injecte un schéma contenant du code, ce qui conduit à une exécution à distance. Cette technique relève de la catégorie « Exécution de code à distance » du MITRE ATT&amp;CK.</p>\n<h3>Quiz</h3>\n<p>• Quel service permettait l’injection de schéma menant à l’exécution de code arbitraire? → Nu.Validator.</p>\n<p>• Quelle faiblesse des superviseurs CAREL offrait un accès administrateur sans restriction? → Des identifiants faibles intégrés dans l’interface web.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-161211\">CVE-2026-161211 — Validator Nu.Validator exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-52728\">CVE-2026-52728 — pluginsGLPI GenericObject exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2020-15175\">CVE-2020-15175 — GLPI Project / Teclib GLPI exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149358\">CVE-2026-149358 — CAREL boss Supervisors exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html\">CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach</a> — The Hacker News</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html\">Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/\">Hackers exploit critical RCE flaw in ByteDance AI agent</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html\">New &quot;BunkerBuster&quot; Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html\">QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren&#x27;t Enough</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html\">Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</a> — The Hacker News</p>\n<p>• <a href=\"https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/\">France Alumni victime d’un vol de données personnelles</a> — Zataz</p>\n<p>• <a href=\"https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/\">Crypto.com, 2,9 millions d’adresses électroniques à vendre</a> — Zataz</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/\">Guerre des forums pirates : DarkForums pris pour cible</a> — Zataz</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.zataz.com/voided/\">Voided : un pirate pirate des pirates et vol 14 435 comptes</a> — Zataz</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/\">Microsoft Defender fails to block malicious sites on iPhones</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html\">A Defensive Framework to Mitigate Agentic Attacks</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html\">Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/\">Hidden Claude Code data collector used on less than 10% of users</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
+ },
+ {
   "date": "2026-12-29",
   "title": "CyberVeille du 29/12/2026",
   "guid": "cyberveille-2026-12-29",
@@ -4143,51 +4294,5 @@
    ]
   },
   "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Corrigez immédiatement le client TLS d’Erlang/OTP ; sinon un attaquant peut usurper un serveur HTTPS et intercepter vos communications.</p>\n<p>• Les applications utilisant le client TLS d’Erlang/OTP sont exposées à une usurpation de serveur ; vérifiez et appliquez les correctifs.</p>\n<p>• New Balance Japan a perdu près de 3,7 millions de dossiers clients via un prestataire ; les utilisateurs risquent l’usurpation d’identité.</p>\n<p>• easyDNS a subi une intrusion AWS, exposant clés d’accès et données clients ; cela peut conduire à la prise de contrôle d’infrastructures cloud.</p>\n<h3>Le concept du jour</h3>\n<p>Man-in-the-Middle TLS spoofing : Le Man-in-the-Middle TLS spoofing consiste à intercepter une connexion TLS en se faisant passer pour le serveur légitime, comme un faux serveur qui relaie le trafic vers le vrai. Imaginez un imposteur qui ouvre une porte derrière vous et vous suit sans que vous le remarquiez. Cette faille touche le client TLS d’Erlang/OTP, permettant à l’attaquant de lire ou modifier les données chiffrées. Elle correspond à la technique « Man-in-the-Middle » du cadre MITRE ATT&amp;CK et à la catégorie OWASP « Broken Authentication ».</p>\n<h3>Quiz</h3>\n<p>• Quel composant logiciel doit être vérifié et mis à jour pour éviter l’usurpation de serveur ? → Le client TLS d’Erlang/OTP.</p>\n<p>• Quel type d’attaque a permis à l’intrus d’accéder aux clés AWS d’easyDNS ? → Une intrusion de type Man-in-the-Middle sur le compte AWS.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html\">Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/\">New Balance Japan suffers breach exposing 3.7 million customer records</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/\">easyDNS data breach exposes customer personal info, AWS keys</a> — BleepingComputer</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html\">Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</a> — The Hacker News</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/\">Webz.io launches self-service dark web APIs with free monthly credits</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
- },
- {
-  "date": "2026-11-29",
-  "title": "CyberVeille du 29/11/2026",
-  "guid": "cyberveille-2026-11-29",
-  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-29/cyberveille-2026-11-29.mp3",
-  "bytes": 2436926,
-  "seconds": 304,
-  "pub_date": "Sun, 29 Nov 2026 08:11:08 +0000",
-  "chapters_path": "chapters/2026-11-29.json",
-  "asset": "cyberveille-2026-11-29.mp3",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "source": "BleepingComputer"
-     }
-    ]
-   }
-  ],
-  "memo": {
-   "fil_rouge": "Une faille d’inscription a exposé les données étudiantes ; réinitialisez les mots de passe et renforcez immédiatement les contrôles d’accès.",
-   "a_retenir": [
-    "Les plateformes d’inscription et d’aide financière de College Board ont été pénétrées.",
-    "Des informations personnelles et financières d’étudiants ont pu être volées, ouvrant la porte à la fraude.",
-    "Vérifiez toute activité suspecte, réinitialisez les mots de passe compromis et durcissez les contrôles d’accès."
-   ],
-   "concept": {
-    "nom": "Credential stuffing",
-    "explication": "Le credential stuffing consiste à réutiliser massivement des identifiants volés pour tenter de se connecter à d’autres services, comme on essaie plusieurs clés dans une serrure. Dans le cas du College Board, des mots de passe changés sans explication laissent penser que des identifiants ont été exploités de façon automatisée. Cette technique relève de la tactique MITRE ATT&CK « Accès valide » et de la catégorie OWASP « Contrôle d’accès défaillant »."
-   },
-   "quiz": [
-    {
-     "question": "Quel service de College Board a été compromis dans la fuite ?",
-     "reponse": "Les plateformes d’inscription des comptes et de demande d’aide financière."
-    },
-    {
-     "question": "Quelle action immédiate doit être faite sur les comptes affectés ?",
-     "reponse": "Réinitialiser les mots de passe et renforcer les contrôles d’accès."
-    }
-   ]
-  },
-  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Une faille d’inscription a exposé les données étudiantes ; réinitialisez les mots de passe et renforcez immédiatement les contrôles d’accès.</p>\n<p>• Les plateformes d’inscription et d’aide financière de College Board ont été pénétrées.</p>\n<p>• Des informations personnelles et financières d’étudiants ont pu être volées, ouvrant la porte à la fraude.</p>\n<p>• Vérifiez toute activité suspecte, réinitialisez les mots de passe compromis et durcissez les contrôles d’accès.</p>\n<h3>Le concept du jour</h3>\n<p>Credential stuffing : Le credential stuffing consiste à réutiliser massivement des identifiants volés pour tenter de se connecter à d’autres services, comme on essaie plusieurs clés dans une serrure. Dans le cas du College Board, des mots de passe changés sans explication laissent penser que des identifiants ont été exploités de façon automatisée. Cette technique relève de la tactique MITRE ATT&amp;CK « Accès valide » et de la catégorie OWASP « Contrôle d’accès défaillant ».</p>\n<h3>Quiz</h3>\n<p>• Quel service de College Board a été compromis dans la fuite ? → Les plateformes d’inscription des comptes et de demande d’aide financière.</p>\n<p>• Quelle action immédiate doit être faite sur les comptes affectés ? → Réinitialiser les mots de passe et renforcer les contrôles d’accès.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/\">College Board confirms data breach after unauthorized password changes</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
  }
 ]

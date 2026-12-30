@@ -9,12 +9,55 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:55:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:34:13 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 30/12/2026</title>
+      <guid isPermaLink="false">cyberveille-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 07:34:13 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-30/cyberveille-2026-12-30.mp3" length="4947193" type="audio/mpeg"/>
+      <itunes:duration>00:10:18</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-30.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Une fonction critique accessible sans authentification doit être corrigée immédiatement, sinon l’attaquant prend le contrôle du serveur.</p>
+<p>• Nu.Validator permet à un attaquant non authentifié d’injecter un schéma malveillant et d’exécuter du code sur le serveur web.</p>
+<p>• Le plugin GenericObject de GLPI et le point d’accès image.send.php permettent d’injecter du PHP et de supprimer le .htaccess, exposant logs et sessions administratives.</p>
+<p>• Les superviseurs CAREL boss intègrent des identifiants faibles, offrant un accès administrateur à quiconque atteint l’interface web de gestion industrielle.</p>
+<h3>Le concept du jour</h3>
+<p>Injection de schéma XML : L’injection de schéma XML consiste à fournir un fichier de schéma (XSD) manipulé qui, lorsqu’il est validé, déclenche du code malveillant sur le serveur. Imaginez un formulaire qui accepte un plan de construction ; si l’architecte soumet un plan contenant des pièces cachées, le logiciel l’exécute comme s’il était légitime. Dans le cas de Nu.Validator, l’attaquant injecte un schéma contenant du code, ce qui conduit à une exécution à distance. Cette technique relève de la catégorie « Exécution de code à distance » du MITRE ATT&amp;CK.</p>
+<h3>Quiz</h3>
+<p>• Quel service permettait l’injection de schéma menant à l’exécution de code arbitraire? → Nu.Validator.</p>
+<p>• Quelle faiblesse des superviseurs CAREL offrait un accès administrateur sans restriction? → Des identifiants faibles intégrés dans l’interface web.</p>
+<h3>À la une</h3>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-161211">CVE-2026-161211 — Validator Nu.Validator exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-52728">CVE-2026-52728 — pluginsGLPI GenericObject exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2020-15175">CVE-2020-15175 — GLPI Project / Teclib GLPI exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149358">CVE-2026-149358 — CAREL boss Supervisors exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html">CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach</a> — The Hacker News</p>
+<h3>Alertes et failles critiques</h3>
+<p>• <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html">Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/">Hackers exploit critical RCE flaw in ByteDance AI agent</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html">New &quot;BunkerBuster&quot; Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html">QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren&#x27;t Enough</a> — The Hacker News</p>
+<h3>Incidents et fuites de données</h3>
+<p>• <a href="https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html">Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</a> — The Hacker News</p>
+<p>• <a href="https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/">France Alumni victime d’un vol de données personnelles</a> — Zataz</p>
+<p>• <a href="https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/">Crypto.com, 2,9 millions d’adresses électroniques à vendre</a> — Zataz</p>
+<h3>Menaces et groupes d&#x27;attaquants</h3>
+<p>• <a href="https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/">Guerre des forums pirates : DarkForums pris pour cible</a> — Zataz</p>
+<h3>En bref</h3>
+<p>• <a href="https://www.zataz.com/voided/">Voided : un pirate pirate des pirates et vol 14 435 comptes</a> — Zataz</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/">Microsoft Defender fails to block malicious sites on iPhones</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html">A Defensive Framework to Mitigate Agentic Attacks</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html">Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code</a> — The Hacker News</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/">Hidden Claude Code data collector used on less than 10% of users</a> — BleepingComputer</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 29/12/2026</title>
       <guid isPermaLink="false">cyberveille-2026-12-29</guid>
@@ -1212,28 +1255,6 @@
 <p>• <a href="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html">Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</a> — The Hacker News</p>
 <h3>En bref</h3>
 <p>• <a href="https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/">Webz.io launches self-service dark web APIs with free monthly credits</a> — BleepingComputer</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 29/11/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 08:11:08 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-29/cyberveille-2026-11-29.mp3" length="2436926" type="audio/mpeg"/>
-      <itunes:duration>00:05:04</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-11-29.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Une faille d’inscription a exposé les données étudiantes ; réinitialisez les mots de passe et renforcez immédiatement les contrôles d’accès.</p>
-<p>• Les plateformes d’inscription et d’aide financière de College Board ont été pénétrées.</p>
-<p>• Des informations personnelles et financières d’étudiants ont pu être volées, ouvrant la porte à la fraude.</p>
-<p>• Vérifiez toute activité suspecte, réinitialisez les mots de passe compromis et durcissez les contrôles d’accès.</p>
-<h3>Le concept du jour</h3>
-<p>Credential stuffing : Le credential stuffing consiste à réutiliser massivement des identifiants volés pour tenter de se connecter à d’autres services, comme on essaie plusieurs clés dans une serrure. Dans le cas du College Board, des mots de passe changés sans explication laissent penser que des identifiants ont été exploités de façon automatisée. Cette technique relève de la tactique MITRE ATT&amp;CK « Accès valide » et de la catégorie OWASP « Contrôle d’accès défaillant ».</p>
-<h3>Quiz</h3>
-<p>• Quel service de College Board a été compromis dans la fuite ? → Les plateformes d’inscription des comptes et de demande d’aide financière.</p>
-<p>• Quelle action immédiate doit être faite sur les comptes affectés ? → Réinitialiser les mots de passe et renforcer les contrôles d’accès.</p>
-<h3>À la une</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/">College Board confirms data breach after unauthorized password changes</a> — BleepingComputer</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>
