@@ -9,12 +9,56 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:34:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:38:28 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 31/12/2026</title>
+      <guid isPermaLink="false">cyberveille-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 07:38:28 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-31/cyberveille-2026-12-31.mp3" length="5326969" type="audio/mpeg"/>
+      <itunes:duration>00:11:06</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-31.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Patchez sans tarder les consoles HX, vCenter et PaperCut dès qu’une faille critique permettant un accès non authentifié est signalée.</p>
+<p>• Un attaquant non authentifié peut contourner l’authentification de la console HX de Trellix et déposer des fichiers arbitraires.</p>
+<p>• L’injection de commandes OS dans le flux sendmail du vCenter de VMware permet d’exécuter n’importe quelle commande sur le serveur.</p>
+<p>• Une vulnérabilité XML‑RPC de PaperCut délivre un jeton d’authentification valide à un attaquant distant non authentifié.</p>
+<h3>Le concept du jour</h3>
+<p>Falsification de jeton via XML‑RPC : La falsification de jeton consiste à créer ou modifier un jeton d’authentification pour se faire accepter comme utilisateur légitime. Imaginez un faux badge d’accès qui ouvre la porte d’un bâtiment ; ici le badge est le jeton transmis par le service XML‑RPC. Dans le cas de PaperCut, l’attaquant obtient un jeton valide sans légitimité, puis accède aux fonctions d’administration. Cette technique correspond à la tactique « Vol d’identifiants » du framework MITRE ATT&amp;CK, classée sous la catégorie « Authentification » d’OWASP.</p>
+<h3>Quiz</h3>
+<p>• Quel produit permet à un attaquant non authentifié de déposer des fichiers dans son répertoire de mise à jour ? → La console HX de Trellix.</p>
+<p>• Quelle vulnérabilité de PaperCut exploite le service XML‑RPC pour délivrer un jeton d’authentification ? → Une falsification de jeton via XML‑RPC.</p>
+<h3>À la une</h3>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107105">CVE-2026-107105 — Trellix Trellix HX Console exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-149566">CVE-2026-149566 — Broadcom VMware vCenter exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-94182">CVE-2026-94182 — PaperCut PaperCut NG/MF exploitée activement</a> — CISA KEV</p>
+<p>• <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160618">CVE-2026-160618 — PaperCut NG/MF exploitée activement</a> — CISA KEV</p>
+<h3>Alertes et failles critiques</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/">26-year-old Linux glibc flaw gives hackers root on most distros</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2026/12/ubiquiti-patches-critical.html">Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html">Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html">NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries</a> — The Hacker News</p>
+<h3>Incidents et fuites de données</h3>
+<p>• <a href="https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html">Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html">Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos</a> — The Hacker News</p>
+<p>• <a href="https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html">New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</a> — The Hacker News</p>
+<h3>Menaces et groupes d&#x27;attaquants</h3>
+<p>• <a href="https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html">AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</a> — The Hacker News</p>
+<h3>En bref</h3>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/">Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/">Multiples vulnérabilités dans Meteor (30 décembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/">Vulnérabilité dans Apache Perl (30 décembre 2026)</a> — CERT-FR Avis</p>
+<p>• <a href="https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/">Cyberattaque : le site de l’Assemblée nationale défiguré</a> — Zataz</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/">Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/">NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</a> — BleepingComputer</p>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/">Coinbase says Christmas Day hack didn&#x27;t affect customer funds</a> — BleepingComputer</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 30/12/2026</title>
       <guid isPermaLink="false">cyberveille-2026-12-30</guid>
@@ -1226,35 +1270,6 @@
 <p>• <a href="https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html">Google to Let Users Stop AI Training on Their Data Without Losing Search History</a> — The Hacker News</p>
 <p>• <a href="https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/">Google lets users opt out of AI training on Search activity without disabling Search history</a> — BleepingComputer</p>
 <p>• <a href="https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/">New Google Authenticator update locks iOS 27 users out of accounts</a> — BleepingComputer</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 30/11/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 09:20:16 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-30/cyberveille-2026-11-30.mp3" length="3179949" type="audio/mpeg"/>
-      <itunes:duration>00:06:37</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-11-30.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Corrigez immédiatement le client TLS d’Erlang/OTP ; sinon un attaquant peut usurper un serveur HTTPS et intercepter vos communications.</p>
-<p>• Les applications utilisant le client TLS d’Erlang/OTP sont exposées à une usurpation de serveur ; vérifiez et appliquez les correctifs.</p>
-<p>• New Balance Japan a perdu près de 3,7 millions de dossiers clients via un prestataire ; les utilisateurs risquent l’usurpation d’identité.</p>
-<p>• easyDNS a subi une intrusion AWS, exposant clés d’accès et données clients ; cela peut conduire à la prise de contrôle d’infrastructures cloud.</p>
-<h3>Le concept du jour</h3>
-<p>Man-in-the-Middle TLS spoofing : Le Man-in-the-Middle TLS spoofing consiste à intercepter une connexion TLS en se faisant passer pour le serveur légitime, comme un faux serveur qui relaie le trafic vers le vrai. Imaginez un imposteur qui ouvre une porte derrière vous et vous suit sans que vous le remarquiez. Cette faille touche le client TLS d’Erlang/OTP, permettant à l’attaquant de lire ou modifier les données chiffrées. Elle correspond à la technique « Man-in-the-Middle » du cadre MITRE ATT&amp;CK et à la catégorie OWASP « Broken Authentication ».</p>
-<h3>Quiz</h3>
-<p>• Quel composant logiciel doit être vérifié et mis à jour pour éviter l’usurpation de serveur ? → Le client TLS d’Erlang/OTP.</p>
-<p>• Quel type d’attaque a permis à l’intrus d’accéder aux clés AWS d’easyDNS ? → Une intrusion de type Man-in-the-Middle sur le compte AWS.</p>
-<h3>À la une</h3>
-<p>• <a href="https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html">Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</a> — The Hacker News</p>
-<h3>Incidents et fuites de données</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/">New Balance Japan suffers breach exposing 3.7 million customer records</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/">easyDNS data breach exposes customer personal info, AWS keys</a> — BleepingComputer</p>
-<h3>Menaces et groupes d&#x27;attaquants</h3>
-<p>• <a href="https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html">Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</a> — The Hacker News</p>
-<h3>En bref</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/">Webz.io launches self-service dark web APIs with free monthly credits</a> — BleepingComputer</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>

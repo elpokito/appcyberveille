@@ -1,5 +1,159 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "CyberVeille du 31/12/2026",
+  "guid": "cyberveille-2026-12-31",
+  "seconds": 666,
+  "bytes": 5326969,
+  "chapters": "chapters/2026-12-31.json",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "CVE-2026-107105 — Trellix Trellix HX Console exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2026-149566 — Broadcom VMware vCenter exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2026-94182 — PaperCut PaperCut NG/MF exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2026-160618 — PaperCut NG/MF exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+      "source": "CISA KEV"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans Meteor (30 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Vulnérabilité dans Apache Perl (30 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Cyberattaque : le site de l’Assemblée nationale défiguré",
+      "url": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "source": "BleepingComputer"
+     }
+    ]
+   }
+  ],
+  "fiche": {
+   "fil_rouge": "Patchez sans tarder les consoles HX, vCenter et PaperCut dès qu’une faille critique permettant un accès non authentifié est signalée.",
+   "a_retenir": [
+    "Un attaquant non authentifié peut contourner l’authentification de la console HX de Trellix et déposer des fichiers arbitraires.",
+    "L’injection de commandes OS dans le flux sendmail du vCenter de VMware permet d’exécuter n’importe quelle commande sur le serveur.",
+    "Une vulnérabilité XML‑RPC de PaperCut délivre un jeton d’authentification valide à un attaquant distant non authentifié."
+   ],
+   "concept": {
+    "nom": "Falsification de jeton via XML‑RPC",
+    "explication": "La falsification de jeton consiste à créer ou modifier un jeton d’authentification pour se faire accepter comme utilisateur légitime. Imaginez un faux badge d’accès qui ouvre la porte d’un bâtiment ; ici le badge est le jeton transmis par le service XML‑RPC. Dans le cas de PaperCut, l’attaquant obtient un jeton valide sans légitimité, puis accède aux fonctions d’administration. Cette technique correspond à la tactique « Vol d’identifiants » du framework MITRE ATT&CK, classée sous la catégorie « Authentification » d’OWASP."
+   },
+   "quiz": [
+    {
+     "question": "Quel produit permet à un attaquant non authentifié de déposer des fichiers dans son répertoire de mise à jour ?",
+     "reponse": "La console HX de Trellix."
+    },
+    {
+     "question": "Quelle vulnérabilité de PaperCut exploite le service XML‑RPC pour délivrer un jeton d’authentification ?",
+     "reponse": "Une falsification de jeton via XML‑RPC."
+    }
+   ]
+  },
+  "audio": "audio/cyberveille-2026-12-31.mp3",
+  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-31/cyberveille-2026-12-31.mp3"
+ },
+ {
   "date": "2026-12-30",
   "title": "CyberVeille du 30/12/2026",
   "guid": "cyberveille-2026-12-30",
@@ -859,7 +1013,7 @@
     }
    ]
   },
-  "audio": "audio/cyberveille-2026-12-24.mp3",
+  "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-24/cyberveille-2026-12-24.mp3"
  },
  {
@@ -4155,84 +4309,5 @@
   },
   "audio": null,
   "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-01/cyberveille-2026-12-01.mp3"
- },
- {
-  "date": "2026-11-30",
-  "title": "CyberVeille du 30/11/2026",
-  "guid": "cyberveille-2026-11-30",
-  "seconds": 397,
-  "bytes": 3179949,
-  "chapters": "chapters/2026-11-30.json",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "source": "BleepingComputer"
-     }
-    ]
-   }
-  ],
-  "fiche": {
-   "fil_rouge": "Corrigez immédiatement le client TLS d’Erlang/OTP ; sinon un attaquant peut usurper un serveur HTTPS et intercepter vos communications.",
-   "a_retenir": [
-    "Les applications utilisant le client TLS d’Erlang/OTP sont exposées à une usurpation de serveur ; vérifiez et appliquez les correctifs.",
-    "New Balance Japan a perdu près de 3,7 millions de dossiers clients via un prestataire ; les utilisateurs risquent l’usurpation d’identité.",
-    "easyDNS a subi une intrusion AWS, exposant clés d’accès et données clients ; cela peut conduire à la prise de contrôle d’infrastructures cloud."
-   ],
-   "concept": {
-    "nom": "Man-in-the-Middle TLS spoofing",
-    "explication": "Le Man-in-the-Middle TLS spoofing consiste à intercepter une connexion TLS en se faisant passer pour le serveur légitime, comme un faux serveur qui relaie le trafic vers le vrai. Imaginez un imposteur qui ouvre une porte derrière vous et vous suit sans que vous le remarquiez. Cette faille touche le client TLS d’Erlang/OTP, permettant à l’attaquant de lire ou modifier les données chiffrées. Elle correspond à la technique « Man-in-the-Middle » du cadre MITRE ATT&CK et à la catégorie OWASP « Broken Authentication »."
-   },
-   "quiz": [
-    {
-     "question": "Quel composant logiciel doit être vérifié et mis à jour pour éviter l’usurpation de serveur ?",
-     "reponse": "Le client TLS d’Erlang/OTP."
-    },
-    {
-     "question": "Quel type d’attaque a permis à l’intrus d’accéder aux clés AWS d’easyDNS ?",
-     "reponse": "Une intrusion de type Man-in-the-Middle sur le compte AWS."
-    }
-   ]
-  },
-  "audio": null,
-  "stream": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-30/cyberveille-2026-11-30.mp3"
  }
 ]

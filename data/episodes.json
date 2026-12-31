@@ -1,5 +1,161 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "CyberVeille du 31/12/2026",
+  "guid": "cyberveille-2026-12-31",
+  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-31/cyberveille-2026-12-31.mp3",
+  "bytes": 5326969,
+  "seconds": 666,
+  "pub_date": "Thu, 31 Dec 2026 07:38:28 +0000",
+  "chapters_path": "chapters/2026-12-31.json",
+  "asset": "cyberveille-2026-12-31.mp3",
+  "sources": [
+   {
+    "rubric": "À la une",
+    "links": [
+     {
+      "title": "CVE-2026-107105 — Trellix Trellix HX Console exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2026-149566 — Broadcom VMware vCenter exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2026-94182 — PaperCut PaperCut NG/MF exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+      "source": "CISA KEV"
+     },
+     {
+      "title": "CVE-2026-160618 — PaperCut NG/MF exploitée activement",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+      "source": "CISA KEV"
+     }
+    ]
+   },
+   {
+    "rubric": "Alertes et failles critiques",
+    "links": [
+     {
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Incidents et fuites de données",
+    "links": [
+     {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "source": "The Hacker News"
+     },
+     {
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "Menaces et groupes d'attaquants",
+    "links": [
+     {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News"
+     }
+    ]
+   },
+   {
+    "rubric": "En bref",
+    "links": [
+     {
+      "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Multiples vulnérabilités dans Meteor (30 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Vulnérabilité dans Apache Perl (30 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/",
+      "source": "CERT-FR Avis"
+     },
+     {
+      "title": "Cyberattaque : le site de l’Assemblée nationale défiguré",
+      "url": "https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/",
+      "source": "Zataz"
+     },
+     {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "source": "BleepingComputer"
+     },
+     {
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "source": "BleepingComputer"
+     }
+    ]
+   }
+  ],
+  "memo": {
+   "fil_rouge": "Patchez sans tarder les consoles HX, vCenter et PaperCut dès qu’une faille critique permettant un accès non authentifié est signalée.",
+   "a_retenir": [
+    "Un attaquant non authentifié peut contourner l’authentification de la console HX de Trellix et déposer des fichiers arbitraires.",
+    "L’injection de commandes OS dans le flux sendmail du vCenter de VMware permet d’exécuter n’importe quelle commande sur le serveur.",
+    "Une vulnérabilité XML‑RPC de PaperCut délivre un jeton d’authentification valide à un attaquant distant non authentifié."
+   ],
+   "concept": {
+    "nom": "Falsification de jeton via XML‑RPC",
+    "explication": "La falsification de jeton consiste à créer ou modifier un jeton d’authentification pour se faire accepter comme utilisateur légitime. Imaginez un faux badge d’accès qui ouvre la porte d’un bâtiment ; ici le badge est le jeton transmis par le service XML‑RPC. Dans le cas de PaperCut, l’attaquant obtient un jeton valide sans légitimité, puis accède aux fonctions d’administration. Cette technique correspond à la tactique « Vol d’identifiants » du framework MITRE ATT&CK, classée sous la catégorie « Authentification » d’OWASP."
+   },
+   "quiz": [
+    {
+     "question": "Quel produit permet à un attaquant non authentifié de déposer des fichiers dans son répertoire de mise à jour ?",
+     "reponse": "La console HX de Trellix."
+    },
+    {
+     "question": "Quelle vulnérabilité de PaperCut exploite le service XML‑RPC pour délivrer un jeton d’authentification ?",
+     "reponse": "Une falsification de jeton via XML‑RPC."
+    }
+   ]
+  },
+  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Patchez sans tarder les consoles HX, vCenter et PaperCut dès qu’une faille critique permettant un accès non authentifié est signalée.</p>\n<p>• Un attaquant non authentifié peut contourner l’authentification de la console HX de Trellix et déposer des fichiers arbitraires.</p>\n<p>• L’injection de commandes OS dans le flux sendmail du vCenter de VMware permet d’exécuter n’importe quelle commande sur le serveur.</p>\n<p>• Une vulnérabilité XML‑RPC de PaperCut délivre un jeton d’authentification valide à un attaquant distant non authentifié.</p>\n<h3>Le concept du jour</h3>\n<p>Falsification de jeton via XML‑RPC : La falsification de jeton consiste à créer ou modifier un jeton d’authentification pour se faire accepter comme utilisateur légitime. Imaginez un faux badge d’accès qui ouvre la porte d’un bâtiment ; ici le badge est le jeton transmis par le service XML‑RPC. Dans le cas de PaperCut, l’attaquant obtient un jeton valide sans légitimité, puis accède aux fonctions d’administration. Cette technique correspond à la tactique « Vol d’identifiants » du framework MITRE ATT&amp;CK, classée sous la catégorie « Authentification » d’OWASP.</p>\n<h3>Quiz</h3>\n<p>• Quel produit permet à un attaquant non authentifié de déposer des fichiers dans son répertoire de mise à jour ? → La console HX de Trellix.</p>\n<p>• Quelle vulnérabilité de PaperCut exploite le service XML‑RPC pour délivrer un jeton d’authentification ? → Une falsification de jeton via XML‑RPC.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-107105\">CVE-2026-107105 — Trellix Trellix HX Console exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-149566\">CVE-2026-149566 — Broadcom VMware vCenter exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-94182\">CVE-2026-94182 — PaperCut PaperCut NG/MF exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-160618\">CVE-2026-160618 — PaperCut NG/MF exploitée activement</a> — CISA KEV</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/\">26-year-old Linux glibc flaw gives hackers root on most distros</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/ubiquiti-patches-critical.html\">Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html\">Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html\">NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html\">Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html\">Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html\">New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</a> — The Hacker News</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html\">AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</a> — The Hacker News</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/\">Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/\">Multiples vulnérabilités dans Meteor (30 décembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/\">Vulnérabilité dans Apache Perl (30 décembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.zataz.com/cyberattaque-le-site-de-lassemblee-nationale-defigure/\">Cyberattaque : le site de l’Assemblée nationale défiguré</a> — Zataz</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/\">Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/\">NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/\">Coinbase says Christmas Day hack didn&#x27;t affect customer funds</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
+ },
+ {
   "date": "2026-12-30",
   "title": "CyberVeille du 30/12/2026",
   "guid": "cyberveille-2026-12-30",
@@ -4213,86 +4369,5 @@
    ]
   },
   "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Une faiblesse du générateur aléatoire d’HFS permet de forger un cookie admin ; applique le correctif immédiatement.</p>\n<p>• Les serveurs HFS non corrigés peuvent être pris de contrôle via un cookie falsifié ; mettez à jour le correctif dès que possible.</p>\n<p>• Le plugin WP Rocket avant la version 3.24.2 exécute du code PHP à distance ; installez la mise à jour sécurisée.</p>\n<p>• Le broker RabbitMQ avec le plugin OAuth2 crée des jetons privilégiés sans authentification ; déployez les correctifs 4.4.1 ou 4.3.8.</p>\n<h3>Le concept du jour</h3>\n<p>USB2Shell : USB2Shell est une vulnérabilité du noyau Linux qui laisse un dispositif USB spécial exécuter des commandes root dès le branchement, sans aucune interaction utilisateur. Imaginez un chargeur qui, au lieu de fournir de l’énergie, lance immédiatement un script malveillant ; c’est le même principe. Cette faille a été corrigée dans les versions récentes du noyau, mais les systèmes non mis à jour restent exposés. Elle correspond à la tactique MITRE ATT&amp;CK d’Exploitation pour élévation de privilèges.</p>\n<h3>Quiz</h3>\n<p>• Quel produit doit être mis à jour pour éviter l’exécution de code PHP arbitraire sur WordPress ? → Le plugin de cache WP Rocket doit être mis à jour vers la version 3.24.2 ou supérieure.</p>\n<p>• Quelle action immédiate la CISA a‑t-elle ordonnée pour les serveurs HFS ? → Déployer le correctif du fournisseur d’ici le jeudi suivant.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-61500\">CVE-2026-61500 — Rejetto HTTP File Server (HFS) exploitée activement</a> — CISA KEV</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/\">CISA orders federal agencies to patch HFS servers by Thursday</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html\">Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws</a> — The Hacker News</p>\n<h3>Alertes et failles critiques</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/\">Hackers exploit critical WordPress WP Rocket flaw to breach sites</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html\">Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html\">Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html\">Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html\">Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers&#x27; API Keys</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html\">USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html\">Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot</a> — The Hacker News</p>\n<p>• <a href=\"https://nvd.nist.gov/vuln/detail/CVE-2026-125160\">CVE-2026-125160 — TYPO3 TYPO3 CMS exploitée activement</a> — CISA KEV</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html\">Hackers Breach Canada&#x27;s Military Export Permit System in Suspected AI-Assisted Attack</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html\">⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/\">German drugstore dm discloses Bazaarvoice customer data breach</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/\">Turnitin confirms student data exposed in education platform breach</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/\">Insurance provider Pacific Blue Cross investigates cyberattack</a> — BleepingComputer</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/\">AI-powered React2Keys campaign steals secrets from 400 organizations</a> — BleepingComputer</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html\">GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html\">ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html\">New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware</a> — The Hacker News</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html\">New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners</a> — The Hacker News</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/\">Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1642/\">Vulnérabilité dans Kaspersky Container Security (30 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/\">Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1644/\">Multiples vulnérabilités dans les produits Cisco (30 novembre 2026)</a> — CERT-FR Avis</p>\n<p>• <a href=\"https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html\">Google to Let Users Stop AI Training on Their Data Without Losing Search History</a> — The Hacker News</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/\">Google lets users opt out of AI training on Search activity without disabling Search history</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/\">New Google Authenticator update locks iOS 27 users out of accounts</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
- },
- {
-  "date": "2026-11-30",
-  "title": "CyberVeille du 30/11/2026",
-  "guid": "cyberveille-2026-11-30",
-  "url": "https://github.com/elpokito/appcyberveille/releases/download/ep-2026-11-30/cyberveille-2026-11-30.mp3",
-  "bytes": 3179949,
-  "seconds": 397,
-  "pub_date": "Mon, 30 Nov 2026 09:20:16 +0000",
-  "chapters_path": "chapters/2026-11-30.json",
-  "asset": "cyberveille-2026-11-30.mp3",
-  "sources": [
-   {
-    "rubric": "À la une",
-    "links": [
-     {
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "Incidents et fuites de données",
-    "links": [
-     {
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "source": "BleepingComputer"
-     },
-     {
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "source": "BleepingComputer"
-     }
-    ]
-   },
-   {
-    "rubric": "Menaces et groupes d'attaquants",
-    "links": [
-     {
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "source": "The Hacker News"
-     }
-    ]
-   },
-   {
-    "rubric": "En bref",
-    "links": [
-     {
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "source": "BleepingComputer"
-     }
-    ]
-   }
-  ],
-  "memo": {
-   "fil_rouge": "Corrigez immédiatement le client TLS d’Erlang/OTP ; sinon un attaquant peut usurper un serveur HTTPS et intercepter vos communications.",
-   "a_retenir": [
-    "Les applications utilisant le client TLS d’Erlang/OTP sont exposées à une usurpation de serveur ; vérifiez et appliquez les correctifs.",
-    "New Balance Japan a perdu près de 3,7 millions de dossiers clients via un prestataire ; les utilisateurs risquent l’usurpation d’identité.",
-    "easyDNS a subi une intrusion AWS, exposant clés d’accès et données clients ; cela peut conduire à la prise de contrôle d’infrastructures cloud."
-   ],
-   "concept": {
-    "nom": "Man-in-the-Middle TLS spoofing",
-    "explication": "Le Man-in-the-Middle TLS spoofing consiste à intercepter une connexion TLS en se faisant passer pour le serveur légitime, comme un faux serveur qui relaie le trafic vers le vrai. Imaginez un imposteur qui ouvre une porte derrière vous et vous suit sans que vous le remarquiez. Cette faille touche le client TLS d’Erlang/OTP, permettant à l’attaquant de lire ou modifier les données chiffrées. Elle correspond à la technique « Man-in-the-Middle » du cadre MITRE ATT&CK et à la catégorie OWASP « Broken Authentication »."
-   },
-   "quiz": [
-    {
-     "question": "Quel composant logiciel doit être vérifié et mis à jour pour éviter l’usurpation de serveur ?",
-     "reponse": "Le client TLS d’Erlang/OTP."
-    },
-    {
-     "question": "Quel type d’attaque a permis à l’intrus d’accéder aux clés AWS d’easyDNS ?",
-     "reponse": "Une intrusion de type Man-in-the-Middle sur le compte AWS."
-    }
-   ]
-  },
-  "description_html": "<h3>L&#x27;essentiel à retenir</h3>\n<p>Fil rouge : Corrigez immédiatement le client TLS d’Erlang/OTP ; sinon un attaquant peut usurper un serveur HTTPS et intercepter vos communications.</p>\n<p>• Les applications utilisant le client TLS d’Erlang/OTP sont exposées à une usurpation de serveur ; vérifiez et appliquez les correctifs.</p>\n<p>• New Balance Japan a perdu près de 3,7 millions de dossiers clients via un prestataire ; les utilisateurs risquent l’usurpation d’identité.</p>\n<p>• easyDNS a subi une intrusion AWS, exposant clés d’accès et données clients ; cela peut conduire à la prise de contrôle d’infrastructures cloud.</p>\n<h3>Le concept du jour</h3>\n<p>Man-in-the-Middle TLS spoofing : Le Man-in-the-Middle TLS spoofing consiste à intercepter une connexion TLS en se faisant passer pour le serveur légitime, comme un faux serveur qui relaie le trafic vers le vrai. Imaginez un imposteur qui ouvre une porte derrière vous et vous suit sans que vous le remarquiez. Cette faille touche le client TLS d’Erlang/OTP, permettant à l’attaquant de lire ou modifier les données chiffrées. Elle correspond à la technique « Man-in-the-Middle » du cadre MITRE ATT&amp;CK et à la catégorie OWASP « Broken Authentication ».</p>\n<h3>Quiz</h3>\n<p>• Quel composant logiciel doit être vérifié et mis à jour pour éviter l’usurpation de serveur ? → Le client TLS d’Erlang/OTP.</p>\n<p>• Quel type d’attaque a permis à l’intrus d’accéder aux clés AWS d’easyDNS ? → Une intrusion de type Man-in-the-Middle sur le compte AWS.</p>\n<h3>À la une</h3>\n<p>• <a href=\"https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html\">Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic</a> — The Hacker News</p>\n<h3>Incidents et fuites de données</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/\">New Balance Japan suffers breach exposing 3.7 million customer records</a> — BleepingComputer</p>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/\">easyDNS data breach exposes customer personal info, AWS keys</a> — BleepingComputer</p>\n<h3>Menaces et groupes d&#x27;attaquants</h3>\n<p>• <a href=\"https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html\">Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</a> — The Hacker News</p>\n<h3>En bref</h3>\n<p>• <a href=\"https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/\">Webz.io launches self-service dark web APIs with free monthly credits</a> — BleepingComputer</p>\n<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>"
  }
 ]
