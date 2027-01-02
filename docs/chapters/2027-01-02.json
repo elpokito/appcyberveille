@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Introduction"
+  },
+  {
+   "startTime": 33.28,
+   "title": "Rappel"
+  },
+  {
+   "startTime": 89.24,
+   "title": "À la une"
+  },
+  {
+   "startTime": 167.1,
+   "title": "Outils, recherche et divers"
+  },
+  {
+   "startTime": 205.89,
+   "title": "En bref"
+  },
+  {
+   "startTime": 219.86,
+   "title": "Le concept du jour"
+  },
+  {
+   "startTime": 257.98,
+   "title": "À retenir"
+  },
+  {
+   "startTime": 287.72,
+   "title": "Quiz"
+  },
+  {
+   "startTime": 325.14,
+   "title": "Conclusion"
+  }
+ ]
+}

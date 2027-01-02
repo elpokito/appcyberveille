@@ -9,12 +9,39 @@
     <atom:link href="https://elpokito.github.io/appcyberveille/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Podcast quotidien et automatique de veille en cybersécurité, en français. Résumés générés par IA à partir de sources publiques (CERT-FR, CISA, presse spécialisée) : vérifiez toujours l&#x27;information à la source.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:51:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:24:30 +0000</lastBuildDate>
     <itunes:author>CyberVeille</itunes:author>
     <itunes:image href="https://elpokito.github.io/appcyberveille/cover.png"/>
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>CyberVeille du 02/01/2027</title>
+      <guid isPermaLink="false">cyberveille-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 07:24:30 +0000</pubDate>
+      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2027-01-02/cyberveille-2027-01-02.mp3" length="2747068" type="audio/mpeg"/>
+      <itunes:duration>00:05:43</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2027-01-02.json" type="application/json+chapters"/>
+      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
+<p>Fil rouge : Chaque page web visitée sur iPhone peut déclencher un vol de session sans aucune action de l’utilisateur, il faut protéger le navigateur en priorité.</p>
+<p>• Les iPhones sous iOS 27 avec Safari sont la cible du kit d’exploitation d0wnp0ur.</p>
+<p>• Le code injecté vole les cookies de session et prend le contrôle des comptes en ligne sans aucun clic.</p>
+<p>• Maintenez le navigateur à jour et activez les protections anti‑phishing pour contrer les attaques drive‑by.</p>
+<h3>Le concept du jour</h3>
+<p>Drive‑by exploitation : La drive‑by exploitation consiste à compromettre un appareil simplement en visitant une page web malveillante, comme un piéton qui glisse sur une plaque invisible. Dans le cas d0wnp0ur, le site piraté injecte du code qui s’exécute dès l’ouverture de Safari, exploitant une faille iOS pour voler les cookies. Cette technique illustre le vecteur « Web » du MITRE ATT&amp;CK, classé sous la tactique « Exécution ». Elle rejoint les préoccupations OWASP concernant la sécurité du côté client et la protection contre les scripts malveillants.</p>
+<h3>Quiz</h3>
+<p>• Quel navigateur mobile est exploité par le kit d0wnp0ur ? → Safari sur iPhone.</p>
+<p>• Quel type d’attaque permet de voler les cookies sans interaction de l’utilisateur ? → Une drive‑by exploitation.</p>
+<h3>À la une</h3>
+<p>• <a href="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/">New iOS exploit kit &quot;d0wnp0ur&quot; targets iPhones to steal session cookies</a> — BleepingComputer</p>
+<p>• <a href="https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html">New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction</a> — The Hacker News</p>
+<h3>Outils, recherche et divers</h3>
+<p>• <a href="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html">ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates</a> — The Hacker News</p>
+<h3>En bref</h3>
+<p>• <a href="https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html">AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count</a> — The Hacker News</p>
+<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
+    </item>
     <item>
       <title>CyberVeille du 01/01/2027</title>
       <guid isPermaLink="false">cyberveille-2027-01-01</guid>
@@ -1211,50 +1238,6 @@
 <p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/">Microsoft: Recent Windows updates cause boot issues on some PCs</a> — BleepingComputer</p>
 <p>• <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/">Microsoft: November Windows updates break Autodesk cloud sync</a> — BleepingComputer</p>
 <p>• <a href="https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/">How Attackers Are Adapting ClickFix Into Longer Attack Chains</a> — BleepingComputer</p>
-<p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
-    </item>
-    <item>
-      <title>CyberVeille du 02/12/2026</title>
-      <guid isPermaLink="false">cyberveille-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 22:20:05 +0000</pubDate>
-      <enclosure url="https://github.com/elpokito/appcyberveille/releases/download/ep-2026-12-02/cyberveille-2026-12-02.mp3" length="6018745" type="audio/mpeg"/>
-      <itunes:duration>00:12:32</itunes:duration>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:chapters url="https://elpokito.github.io/appcyberveille/chapters/2026-12-02.json" type="application/json+chapters"/>
-      <description><![CDATA[<h3>L&#x27;essentiel à retenir</h3>
-<p>Fil rouge : Appliquer sans délai les correctifs critiques dès qu’ils sont publiés, surtout sur les appliances réseau qui gèrent le trafic d’entreprise.</p>
-<p>• Les appliances HPE Networking Central on‑premise sont compromises par des identifiants codés en dur ; il faut installer les correctifs immédiatement.</p>
-<p>• Les failles Android QPR2 permettent l’exécution de code à distance ; mettez à jour le smartphone dès que la mise à jour apparaît.</p>
-<p>• La vulnérabilité « Django4shell » donne un accès à distance via les formulaires GeoDjango ; migrez les projets vers les versions corrigées.</p>
-<h3>Le concept du jour</h3>
-<p>IA‑assisted exploit automation : Il s’agit d’une technique où des outils d’intelligence artificielle génèrent, adaptent et déploient automatiquement des exploits contre des cibles, comme le cadre de test CyberStrikeAI utilisé contre un fournisseur d’accès. Imaginez un robot qui, à chaque réponse du système, ajuste son attaque en temps réel, accélérant la compromission. Cette approche accélère la phase d’« Exploitation » du modèle MITRE ATT&amp;CK, correspondant à la tactique Execution.</p>
-<h3>Quiz</h3>
-<p>• Quel produit HPE doit être mis à jour immédiatement ? → Le produit Networking Central on‑premise.</p>
-<p>• Quelle vulnérabilité Django a été corrigée sous le nom « Django4shell » ? → Une exécution de code à distance via la validation des formulaires GeoDjango.</p>
-<h3>À la une</h3>
-<p>• <a href="https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html">HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access</a> — The Hacker News</p>
-<h3>Alertes et failles critiques</h3>
-<p>• <a href="https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html">Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction</a> — The Hacker News</p>
-<p>• <a href="https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html">New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation</a> — The Hacker News</p>
-<h3>Incidents et fuites de données</h3>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/">Foxconn confirms security breach after hackers demand $15 million</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/">AI pentest tool used to breach ISP’s Linux servers, steal customer data</a> — BleepingComputer</p>
-<p>• <a href="https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html">New TZRat Android Malware Silently Hijacks Phones and Streams Victims&#x27; Screens</a> — The Hacker News</p>
-<p>• <a href="https://www.zataz.com/bld-la-vitrine-dextorsion-de-silent-ransom-group/">BDL, la vitrine d’extorsion de Silent Ransom Group</a> — Zataz</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/">pCloud confirms hackers accessed encrypted password vaults</a> — BleepingComputer</p>
-<p>• <a href="https://www.zataz.com/paramount-des-pirates-pakistanais-revendiquent-un-vol-de-donnees/">Paramount : des pirates pakistanais revendiquent un vol de données</a> — Zataz</p>
-<p>• <a href="https://www.zataz.com/mattel-vise-par-une-revendication-de-cyberextorsion/">Mattel visé par une revendication de cyberextorsion</a> — Zataz</p>
-<h3>Menaces et groupes d&#x27;attaquants</h3>
-<p>• <a href="https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html">Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes</a> — The Hacker News</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/">Fake 2FA and AI apps on Microsoft Store hide backdoors</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/">UK probes suspected AI-powered cyberattack on pensions department</a> — BleepingComputer</p>
-<h3>En bref</h3>
-<p>• <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/">Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)</a> — CERT-FR Alertes</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/">Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/">Vulnérabilité dans les produits Atlassian (02 décembre 2026)</a> — CERT-FR Avis</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/">Anthropic cryptography disclosure draws backlash after RSA panic</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/">AI Agents Are Turning the Open Web Into a Checkpoint Web</a> — BleepingComputer</p>
-<p>• <a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/">Autonomous AI attack targeted Perplexity to steal cloud credentials</a> — BleepingComputer</p>
 <p>Résumés générés automatiquement par IA à partir des sources ci-dessus : vérifiez toujours l&#x27;information à la source.</p>]]></description>
     </item>
   </channel>
